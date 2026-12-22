@@ -1,0 +1,26 @@
+# Portafolio de Michelle Pérez Heredia: solo se publica lo que usa index.html
+
+# Carpetas de trabajo que no forman parte del sitio
+0 Contexto recuperado/
+0 Skills/
+0 memories old chat/
+Archivos temporales/
+Casos de exito/
+Fuentes/
+index-espacio.html
+especificacion_actualizacion_portafolio_flora_velia_celio.md
+
+# Videos originales: el sitio usa las copias comprimidas de _web y las portadas
+Assets/Redes video/*
+!Assets/Redes video/_web/
+!Assets/Redes video/LEEME.md
+Assets/Videos - Proyectos/*
+!Assets/Videos - Proyectos/Portadas/
+
+# Imágenes que ya no usa el index
+Assets/img/fi01/
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
