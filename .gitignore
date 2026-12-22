@@ -24,3 +24,6 @@ Assets/img/fi01/
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# Copia suelta del index (no se publica)
+index 2.html
