@@ -1,6 +1,6 @@
 # Redes video
 
-Reels para redes sociales, por marca. `_web` tiene la copia ligera (720 px, H.264) y la portada JPG que usa el portafolio (index.html). `No me convencen` quedó como estaba.
+Reels para redes sociales. Aquí solo queda `_web`, con la copia ligera (720 px, H.264) y la portada JPG que usa el portafolio (index.html). Los originales por marca (Gebesa MX, Gebesa USA, Gebesa Hospitality y «No me convencen») se movieron el 23 de diciembre de 2026 a `Portafolio - material\Originales de video e imagen\Redes video\`. La tabla de abajo conserva la equivalencia de nombres.
 
 | Carpeta | Nombre nuevo | Nombre original |
 |---|---|---|
