@@ -590,7 +590,7 @@ footer{padding:1rem 0 2rem;font-size:.9rem;color:var(--muted)}
 .pills button[aria-selected=true]{background:var(--accent);border-color:var(--accent);color:#fff}
 .pills button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .pan[hidden]{display:none}
-.pan>.panel,.pan>.two,.pan>.prin,.pan>.about{animation:pan-in .35s cubic-bezier(.2,.8,.2,1) both}
+.pan>.panel,.pan>.two,.pan>.prin,.pan>.about,.pan>.do,.pan>.hab{animation:pan-in .35s cubic-bezier(.2,.8,.2,1) both}
 @keyframes pan-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 /* Diseño web: archivo de carpetas */
 .cab{margin-top:1.2rem}.cab>p{max-width:64ch}
@@ -1022,10 +1022,9 @@ main:has(#contacto.on) .top>:not(.lang){display:none}
 .feat-go svg,.do-go svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .home-contact .hablamos{margin-bottom:.5rem}
 /* ---------- Sobre mí: Lo que hago ---------- */
-.do{margin-top:.4rem}
+.do{margin-top:0}
 .do-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap)}
-.do-card{display:flex;flex-direction:column;gap:.55rem;padding:1.5rem;border-radius:var(--r);text-decoration:none;color:var(--ink);transition:transform .25s var(--ease)}
-.do-card:hover{transform:translateY(-3px)}
+.do-card{display:flex;flex-direction:column;gap:.55rem;padding:1.5rem;border-radius:var(--r);color:var(--ink)}
 .do-vino{background:var(--accent);color:#fff}
 .do-rosa{background:var(--blush)}
 .do-arena{background:var(--sand)}
@@ -1050,13 +1049,20 @@ main:has(#contacto.on) .top>:not(.lang){display:none}
 .kb-only{display:none}
 @media (hover:hover) and (pointer:fine){.kb-only{display:inline}}
 .btn:active,.recruitment-contact .button:active,.pills button:active,.folders button:active,.ld-nav button:active:not(:disabled),.ld-x:active,.lb-tools button:active,.menu-btn:active,.lb-nav:active{scale:.97}
-.file-open:active,.feat-card:active,.do-card:active{scale:.99}
+.file-open:active,.feat-card:active{scale:.99}
 dialog.lb[open],dialog.ld[open]{animation:dlg-in .22s var(--ease)}
 dialog.lb[open]::backdrop,dialog.ld[open]::backdrop{animation:bd-in .22s ease-out}
 @keyframes dlg-in{from{opacity:0;transform:scale(.97)}}
 @keyframes bd-in{from{opacity:0}}
 .lb .lb-wrap{touch-action:pan-y pinch-zoom}
 .lb .lb-wrap:has(img.big){touch-action:auto}
+/* ---------- Lo que hago: habilidades ---------- */
+.hab .sec-title{margin-top:2.6rem}
+.hab-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(1.5rem,4vw,3rem)}
+.hab-list li{margin:0;padding:1rem 0 1.1rem;border-top:1px solid var(--line)}
+.hab-list b{display:block;font:800 1.08rem/1.2 var(--hd);letter-spacing:-.015em;color:var(--ink)}
+.hab-list p{margin-top:.35rem;max-width:58ch;color:var(--muted);text-wrap:pretty}
+@media (max-width:720px){.hab-list{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -1127,23 +1133,9 @@ dialog.lb[open]::backdrop,dialog.ld[open]::backdrop{animation:bd-in .22s ease-ou
           <span class="feat-media"><img src="Assets/img/sillas/sillas-familia.jpg" alt="" width="1600" height="1077" style="object-position:78% center" loading="lazy"></span>
           <span class="feat-body"><h3>Colección italiana</h3><p>Lanzamiento de producto en México y Estados Unidos.</p><span class="feat-go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span></span>
         </a>
-        <a class="feat-card" href="#google-ads">
-          <span class="feat-media chart"><svg viewBox="-50 0 900 600" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
-        <rect x="-50" y="0" width="900" height="600" rx="12" fill="#fff"/>
-        <g font-size="19" font-weight="700" fill="#5b5555"><rect x="60" y="48" width="18" height="18" rx="4" fill="#ded9d2"/><text x="88" y="63">Enero a mayo</text><rect x="268" y="48" width="18" height="18" rx="4" fill="#913d48"/><text x="296" y="63">Junio a diciembre</text></g>
-        <line x1="60" y1="470" x2="740" y2="470" stroke="#d8d1ca" stroke-width="2"/>
-        <g font-weight="800" font-size="26" fill="#17171c">
-          <rect x="80" y="332" width="70" height="138" rx="6" fill="#ded9d2"/><text x="115" y="318" text-anchor="middle">99</text>
-          <rect x="170" y="170" width="70" height="300" rx="6" fill="#913d48"/><text x="205" y="156" text-anchor="middle">216</text>
-          <rect x="340" y="230" width="70" height="240" rx="6" fill="#ded9d2"/><text x="375" y="216" text-anchor="middle">Base</text>
-          <rect x="430" y="295" width="70" height="175" rx="6" fill="#913d48"/><text x="465" y="281" text-anchor="middle">−27 %</text>
-          <rect x="600" y="231" width="70" height="239" rx="6" fill="#ded9d2"/><text x="635" y="217" text-anchor="middle">$1.74</text>
-          <rect x="690" y="170" width="40" height="300" rx="6" fill="#913d48"/><text x="710" y="156" text-anchor="middle">$2.18</text>
-        </g>
-        <g font-size="20" font-weight="700" fill="#17171c" text-anchor="middle"><text x="160" y="512">Leads al mes</text><text x="420" y="512">Costo por lead</text><text x="665" y="512">Retorno por $1 invertido</text></g>
-        <text x="60" y="566" font-size="17" fill="#5b5555">Promedio mensual · Gebesa Mueble de oficina y Hospitality</text>
-      </svg></span>
-          <span class="feat-body"><h3>Captación y rentabilidad con Google Ads</h3><p>Gestión de pauta y análisis de resultados.</p><span class="feat-go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span></span>
+        <a class="feat-card" href="#scott">
+          <span class="feat-media"><img src="Assets/img/scott/scott-lanzamiento.jpg" alt="" width="432" height="432" style="object-position:center 35%" loading="lazy"></span>
+          <span class="feat-body"><h3>Scott Sale</h3><p>Promoción nacional para generar consultas y canalizarlas a distribuidores.</p><span class="feat-go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span></span>
         </a>
       </div>
     </section>
@@ -1163,9 +1155,10 @@ dialog.lb[open]::backdrop,dialog.ld[open]::backdrop{animation:bd-in .22s ease-ou
       <span class="about-mark" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9L4.9 19.1"/></svg></span>
       <h2 class="about-statement" id="h-sobre">Me gusta entender la idea, saber cómo comunicarla y hacerla realidad.</h2>
       <div class="pills" role="tablist" aria-label="Secciones de Sobre mí">
-        <button type="button" role="tab" id="tab-sobre" aria-selected="true" aria-controls="pan-sobre">Sobre mí</button>
+        <button type="button" role="tab" id="tab-sobre" aria-selected="true" aria-controls="pan-sobre">Perfil</button>
         <button type="button" role="tab" id="tab-tray" aria-selected="false" aria-controls="pan-tray" tabindex="-1">Trayectoria</button>
         <button type="button" role="tab" id="tab-form" aria-selected="false" aria-controls="pan-form" tabindex="-1">Formación</button>
+        <button type="button" role="tab" id="tab-hago" aria-selected="false" aria-controls="pan-hago" tabindex="-1">Áreas de trabajo</button>
         <button type="button" role="tab" id="tab-como" aria-selected="false" aria-controls="pan-como" tabindex="-1">Cómo trabajo</button>
       </div>
     </div>
@@ -1183,53 +1176,6 @@ dialog.lb[open]::backdrop,dialog.ld[open]::backdrop{animation:bd-in .22s ease-ou
       </div>
     </div>
 
-      <div class="do">
-        <h3 class="sec-title">Lo que hago</h3>
-        <div class="do-grid">
-        <a class="do-card do-vino" href="#casos">
-          <svg class="do-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 100-18 9 9 0 000 18z"/><path d="M15.5 8.5l-2 5-5 2 2-5 5-2z"/></svg>
-          <h4>Estrategia de contenido y marca</h4>
-          <p>Defino qué comunicar, a quién y con qué voz en cada canal.</p>
-          <ul class="do-tags"><li>Parrillas de contenido</li><li>Guías de voz</li><li>Casos de éxito</li></ul>
-          <span class="do-go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
-        </a>
-        <a class="do-card do-rosa" href="#sillas-v2">
-          <svg class="do-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4a1 1 0 001 1h3l6 4V5L7 9H4a1 1 0 00-1 1z"/><path d="M17 8a5 5 0 010 8"/></svg>
-          <h4>Campañas, lanzamientos y eventos</h4>
-          <p>Coordino la comunicación desde la convocatoria hasta la difusión y el seguimiento.</p>
-          <ul class="do-tags"><li>Email marketing</li><li>Convocatoria</li><li>Relaciones públicas</li></ul>
-          <span class="do-go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
-        </a>
-        <a class="do-card do-arena" href="#google-ads">
-          <svg class="do-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
-          <h4>Pauta digital, medición y CRM</h4>
-          <p>Gestiono anuncios y relaciono la inversión con los leads y las ventas.</p>
-          <ul class="do-tags"><li>Google Ads</li><li>Meta Ads</li><li>HubSpot CRM</li></ul>
-          <span class="do-go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
-        </a>
-        <a class="do-card do-blanco" href="#diseno">
-          <svg class="do-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg>
-          <h4>Diseño web y materiales comerciales</h4>
-          <p>Diseño páginas y materiales de producto para facilitar la consulta y la cotización.</p>
-          <ul class="do-tags"><li>UX web</li><li>WordPress y Wix</li><li>Fichas de producto</li></ul>
-          <span class="do-go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
-        </a>
-        <a class="do-card do-arena" href="#audiovisual">
-          <svg class="do-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="14" height="14" rx="2"/><path d="M17 10l4-2v8l-4-2"/></svg>
-          <h4>Producción audiovisual</h4>
-          <p>Produzco videos desde el guion y la grabación hasta la edición.</p>
-          <ul class="do-tags"><li>Reels</li><li>Testimonios</li><li>Animación</li></ul>
-          <span class="do-go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
-        </a>
-        <a class="do-card do-rosa" href="#herramientas">
-          <svg class="do-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><path d="M12 8l1.2 2.8L16 12l-2.8 1.2L12 16l-1.2-2.8L8 12l2.8-1.2L12 8z"/></svg>
-          <h4>Gestión de proyectos e IA</h4>
-          <p>Coordino entregas y desarrollo herramientas con IA para agilizar la producción de contenido.</p>
-          <ul class="do-tags"><li>Coordinación de equipos</li><li>Plantillas</li><li>Automatización</li></ul>
-          <span class="do-go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
-        </a>
-        </div>
-      </div>
     </div>
 
     <div class="pan" id="pan-tray" role="tabpanel" aria-labelledby="tab-tray" hidden>
@@ -1306,10 +1252,55 @@ dialog.lb[open]::backdrop,dialog.ld[open]::backdrop{animation:bd-in .22s ease-ou
           <li><b>Fundamentos del marketing digital y comercio electrónico</b><em>Google · Coursera · Enero de 2025</em><span><a href="https://www.coursera.org/account/accomplishments/verify/6PUKVV8M4G55" target="_blank" rel="noopener">Ver el certificado</a>.</span></li>
         </ul></div>
         <div class="panel form"><h3>Idiomas</h3><ul>
+          <li><b>Español</b><em>Nativo</em></li>
           <li><b>Inglés</b><em>Nivel B2</em><span>Uso profesional en comunicación de marca, desarrollo de contenidos, campañas y materiales dirigidos al mercado estadounidense.</span></li>
         </ul></div>
       </div>
     </div>
+    </div>
+
+    <div class="pan" id="pan-hago" role="tabpanel" aria-labelledby="tab-hago" hidden>
+      <div class="do">
+        <h3 class="sr-only">Áreas de trabajo</h3>
+        <div class="do-grid">
+        <article class="do-card do-vino">
+          <svg class="do-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 100-18 9 9 0 000 18z"/><path d="M15.5 8.5l-2 5-5 2 2-5 5-2z"/></svg>
+          <h4>Estrategia de contenido y marca</h4>
+          <p>Defino qué comunicar, a quién y con qué voz en cada canal.</p>
+          <ul class="do-tags"><li>Parrillas de contenido</li><li>Guías de voz</li><li>Casos de éxito</li></ul>
+        </article>
+        <article class="do-card do-rosa">
+          <svg class="do-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4a1 1 0 001 1h3l6 4V5L7 9H4a1 1 0 00-1 1z"/><path d="M17 8a5 5 0 010 8"/></svg>
+          <h4>Campañas, lanzamientos y eventos</h4>
+          <p>Coordino la comunicación desde la convocatoria hasta la difusión y el seguimiento.</p>
+          <ul class="do-tags"><li>Email marketing</li><li>Convocatoria</li><li>Relaciones públicas</li></ul>
+        </article>
+        <article class="do-card do-arena">
+          <svg class="do-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
+          <h4>Pauta digital, medición y CRM</h4>
+          <p>Gestiono anuncios y relaciono la inversión con los leads y las ventas.</p>
+          <ul class="do-tags"><li>Google Ads</li><li>Meta Ads</li><li>HubSpot CRM</li></ul>
+        </article>
+        <article class="do-card do-blanco">
+          <svg class="do-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg>
+          <h4>Diseño web y materiales comerciales</h4>
+          <p>Diseño páginas y materiales de producto para facilitar la consulta y la cotización.</p>
+          <ul class="do-tags"><li>UX web</li><li>WordPress y Wix</li><li>Fichas de producto</li></ul>
+        </article>
+        <article class="do-card do-arena">
+          <svg class="do-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="14" height="14" rx="2"/><path d="M17 10l4-2v8l-4-2"/></svg>
+          <h4>Producción audiovisual</h4>
+          <p>Produzco videos desde el guion y la grabación hasta la edición.</p>
+          <ul class="do-tags"><li>Reels</li><li>Testimonios</li><li>Animación</li></ul>
+        </article>
+        <article class="do-card do-rosa">
+          <svg class="do-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><path d="M12 8l1.2 2.8L16 12l-2.8 1.2L12 16l-1.2-2.8L8 12l2.8-1.2L12 8z"/></svg>
+          <h4>Gestión de proyectos e IA</h4>
+          <p>Coordino entregas y desarrollo herramientas con IA para agilizar la producción de contenido.</p>
+          <ul class="do-tags"><li>Coordinación de equipos</li><li>Plantillas</li><li>Automatización</li></ul>
+        </article>
+        </div>
+      </div>
     </div>
 
     <div class="pan" id="pan-como" role="tabpanel" aria-labelledby="tab-como" hidden>
@@ -1320,6 +1311,17 @@ dialog.lb[open]::backdrop,dialog.ld[open]::backdrop{animation:bd-in .22s ease-ou
       <div><b>Crear procesos que puedan repetirse</b><p>Prefiero construir sistemas que el equipo pueda utilizar y mejorar, en lugar de resolver cada proyecto desde cero. Por eso trabajo con lineamientos, plantillas y procesos documentados.</p></div>
       <div><b>Aprender de los resultados</b><p>Utilizo datos y reportes para identificar qué funciona y qué necesita ajustarse. Busco que las decisiones de comunicación tengan un objetivo claro y puedan evaluarse con información confiable.</p></div>
     </div>
+      <div class="hab">
+        <h3 class="sec-title">Habilidades</h3>
+        <ul class="hab-list">
+          <li><b>Comunicación clara</b><p>Adapto el lenguaje y el nivel de detalle a quien recibe el mensaje, desde un brief para Diseño hasta un reporte para Dirección.</p></li>
+          <li><b>Colaboración entre áreas</b><p>Trabajo con equipos creativos, comerciales y externos para acordar qué debe resolver cada pieza y cómo se va a usar.</p></li>
+          <li><b>Organización y coordinación</b><p>Ordeno prioridades, acuerdo responsabilidades y doy seguimiento a las entregas para cumplir los plazos.</p></li>
+          <li><b>Adaptabilidad</b><p>Ajusto el tono y el formato de los contenidos según la marca, la audiencia, el mercado y el idioma.</p></li>
+          <li><b>Aprendizaje continuo</b><p>Cuando surge un reto nuevo, investigo, pruebo herramientas y aplico lo que aprendo para resolverlo.</p></li>
+          <li><b>Atención al detalle</b><p>Reviso textos en español e inglés y cuido que la información importante sea fácil de encontrar en cada pieza.</p></li>
+        </ul>
+      </div>
     </div>
   </section>
 
@@ -2374,17 +2376,6 @@ dialog.lb[open]::backdrop,dialog.ld[open]::backdrop{animation:bd-in .22s ease-ou
 <div class="tool-group"><h3>Inteligencia artificial</h3><div class="tool-grid"><div class="tool-item"><span class="tool-icon logo"><img src="Assets/img/iconos/claude.svg" alt="" width="22" height="22" loading="lazy"></span><span>Claude Code</span></div><div class="tool-item"><span class="tool-icon app"><img src="Assets/img/iconos/higgsfield.png" alt="" width="36" height="36" loading="lazy"></span><span>Higgsfield</span></div><div class="tool-item"><span class="tool-icon logo"><img src="Assets/img/iconos/elevenlabs.svg" alt="" width="22" height="22" loading="lazy"></span><span>ElevenLabs</span></div><div class="tool-item"><span class="tool-icon logo"><img src="Assets/img/iconos/gemini.svg" alt="" width="22" height="22" loading="lazy"></span><span>Nano Banana</span></div><div class="tool-item"><span class="tool-icon logo"><img src="Assets/img/iconos/chatgpt.svg" alt="" width="22" height="22" loading="lazy"></span><span>ChatGPT</span></div></div></div>
     </div>
 
-    <h2 class="sec-title" style="margin-top:2.4rem">Habilidades</h2>
-    <div class="skills">
-      <div><b>Comunicación clara</b><p>Escrita y verbal, con equipos creativos, comerciales y Dirección.</p></div>
-      <div><b>Coordinación</b><p>De proyectos, proveedores y grabaciones, de la planeación a la entrega.</p></div>
-      <div><b>Organización</b><p>Parrillas, calendarios y procesos documentados que el equipo puede repetir.</p></div>
-      <div><b>Colaboración multifuncional</b><p>Trabajo cotidiano con Ventas, Diseño, UI y agencias.</p></div>
-      <div><b>Adaptabilidad</b><p>Entre marcas, sectores, mercados e idiomas.</p></div>
-      <div><b>Pensamiento estratégico</b><p>Objetivo y audiencia antes que la pieza.</p></div>
-      <div><b>Orientación a resultados</b><p>Reportes y decisiones con datos.</p></div>
-      <div><b>Aprendizaje continuo</b><p>Nuevas herramientas, incluida la IA, aplicadas a necesidades concretas.</p></div>
-    </div>
   </section>
 
   <!-- ===== Contacto ===== -->
