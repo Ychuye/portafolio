@@ -912,89 +912,75 @@ main:has(#contacto.on) .top>:not(.lang){display:none}
 .blk.casos-h{padding-bottom:.4rem}.blk.casos-h h3{margin-bottom:0}.blk.casos-h+.blk.caso{border-top:0;padding-top:1.2rem}
 @media (max-width:980px){.piezas.cuatro{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:720px){.piezas.cuatro{grid-template-columns:1fr 1fr}}
-/* ---------- Diseño: pinboard + índice de marcas ---------- */
-.dz-sheet{background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(1.3rem,3.6vw,3rem);margin-top:.4rem}
-.dz-open{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.95fr) minmax(0,1.25fr);grid-template-areas:"others others work" "title title work" "context context work";gap:clamp(1rem,2vw,1.8rem) clamp(1.2rem,2.6vw,2.4rem);align-items:start}
-.dz-links{grid-area:links;display:flex;flex-direction:column;align-items:flex-start;gap:.5rem}
-.dz-links a{font:500 1.02rem/1.25 var(--bd);color:var(--ink);text-decoration:none;text-underline-offset:4px}
-.dz-links a:hover,.dz-links a:focus-visible{color:var(--accent);text-decoration:underline}
-.dz-others{grid-area:others;display:grid;grid-template-columns:repeat(5,1fr);gap:12px;align-items:center;padding-bottom:1.4rem}
-.dz-others>:nth-child(even){translate:0 22%}
-.dz-mini{display:block;border-radius:10px;overflow:hidden;transition:transform .5s var(--ease)}
-.dz-mini img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover}
-.dz-mini.v img{aspect-ratio:9/16}
-.dz-mini:hover,.dz-mini:focus-visible{transform:translateY(-4px) rotate(-1deg)}
-.dz-title{grid-area:title;align-self:end;font:520 clamp(3.4rem,8.4vw,6rem)/.92 var(--hd);letter-spacing:-.035em;margin:0;color:var(--ink)}
-.dz-context{grid-area:context;margin:0;font:400 clamp(1.02rem,1.3vw,1.15rem)/1.55 var(--bd);color:var(--muted);max-width:44ch;text-wrap:pretty}
-.dz-work{grid-area:work;margin:0;align-self:start}
-.dz-work .video{aspect-ratio:9/16;border-radius:16px;margin:0;max-height:78svh}
-.dz-work figcaption{font-size:.85rem;color:var(--muted);margin-top:.7rem}
-.dz .video .play{place-items:end start;padding:10px;background:linear-gradient(transparent 64%,rgba(0,0,0,.45))}
-.dz .video .play span{background:#fff;color:var(--ink);font-size:.8rem;line-height:1.2;text-align:left;padding:.5rem .8rem;gap:.45rem}
-.dz .video .play span svg{fill:var(--ink)}
-.dz-browse{display:grid;grid-template-columns:230px minmax(0,1fr);gap:clamp(1.6rem,3.4vw,3rem);margin-top:clamp(3rem,6vw,5rem);padding-top:clamp(1.6rem,3vw,2.4rem);border-top:1px solid var(--line);align-items:start}
-.dz-names{position:sticky;top:1.4rem;display:flex;flex-direction:column;align-items:stretch}
-.dz-grp{font:600 .82rem/1.3 var(--bd);color:var(--muted);margin:1.4rem 0 .35rem}
-.dz-grp:first-child{margin-top:0}
-.dz-tab{display:inline-flex;align-self:flex-start;align-items:baseline;gap:.45rem;width:auto;text-align:left;background:none;border:0;padding:.3rem 0;cursor:pointer;color:#6f6868;font:inherit;transition:color .2s}
-.dz-tab b{font:600 clamp(1.2rem,1.9vw,1.55rem)/1.15 var(--hd);letter-spacing:-.02em;text-decoration:underline 2px transparent;text-underline-offset:6px;transition:text-decoration-color .25s}
-.dz-tab span{font:600 .78rem/1 var(--bd);font-variant-numeric:tabular-nums}
-.dz-tab:hover{color:var(--ink)}
-.dz-tab[aria-selected="true"]{color:var(--ink)}
-.dz-tab[aria-selected="true"] b{text-decoration-color:var(--accent)}
-.dz-tab[aria-selected="true"] span{color:var(--accent)}
-.dz-tab:focus{outline:none}.dz-tab:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
-.dz-panel:focus-visible{outline:2px solid var(--accent);outline-offset:6px;border-radius:8px}
-.dz-panel[hidden]{display:none}
-.dz-banner{border-radius:12px;overflow:hidden;background:#0b0b0c;margin-bottom:1.2rem}
-.dz-banner img{display:block;width:100%;height:auto;max-height:150px;object-fit:cover}
-.dz-ph{display:flex;align-items:center;gap:1rem}
-.dz-cover{flex:none;width:76px;height:76px;border-radius:12px;overflow:hidden;background:var(--bg)}
+/* ---------- Diseño: recorrido editorial por marca ---------- */
+.dz-sheet{padding-top:clamp(.4rem,1.5vw,1.4rem)}
+.dz-open{display:grid;grid-template-columns:minmax(0,1fr) minmax(16rem,.55fr);gap:1rem clamp(1.5rem,5vw,5rem);align-items:end;padding-bottom:clamp(1.7rem,3.6vw,3.2rem)}
+.dz-title{font:800 clamp(3.2rem,6.1vw,5.6rem)/.96 var(--hd);letter-spacing:-.047em;color:var(--ink);margin:0}
+.dz-title span{color:var(--accent)}
+.dz-context{margin:0 0 .22rem;color:var(--muted);font-size:1.03rem;max-width:30ch;text-wrap:pretty}
+.dz-collection{border-top:1px solid var(--line);padding-top:clamp(1.2rem,3vw,2rem)}
+.dz-collection+.dz-collection{margin-top:clamp(.65rem,2vw,1.35rem)}
+.dz-collection-title{display:inline-block;padding:.4rem .78rem;border-radius:99px;background:var(--blush);color:var(--accent);font:750 .88rem/1.2 var(--bd);margin:0}
+.dz-story{display:grid;grid-template-columns:minmax(0,.74fr) minmax(0,2.35fr);gap:clamp(1.25rem,3.2vw,2.7rem);align-items:start;padding:clamp(1.45rem,3.5vw,2.65rem) 0;border-top:1px solid var(--line)}
+.dz-story:first-of-type{border-top:0}
+.dz-story-copy,.dz-story-content{min-width:0}
+.dz-story-copy{padding-top:.25rem}
+.dz-ph h4{font:800 clamp(1.55rem,2.65vw,2.65rem)/1.01 var(--hd);letter-spacing:-.035em;margin:0;color:var(--ink);text-wrap:balance}
+.dz-sec{font:650 .88rem/1.4 var(--bd);color:var(--accent);margin:.55rem 0 0}
+.dz-desc p{margin:.75rem 0 0;color:var(--muted);font-size:.96rem;line-height:1.5;text-wrap:pretty}
+.dz-cover{width:clamp(2.85rem,5vw,4.45rem);aspect-ratio:1;border-radius:10px;overflow:hidden;background:var(--bg);margin-bottom:.85rem}
 .dz-cover img{width:100%;height:100%;object-fit:cover;display:block}
-.dz-ph h3{font:800 clamp(1.8rem,3.4vw,2.6rem)/1 var(--hd);letter-spacing:-.03em;margin:0;color:var(--ink)}
-.dz-sec{font:600 .95rem/1.4 var(--bd);color:var(--accent);margin:.35rem 0 0}
-.dz-desc p{margin:.9rem 0 0;color:var(--muted);max-width:64ch;text-wrap:pretty}
-.dz-panel .ficha{margin-top:1.2rem}
-.dz-site{margin-top:1.3rem}
-.dz-site-h{font:600 .85rem/1.3 var(--bd);color:var(--muted);margin:0 0 .6rem}
-.dz-site .cab-grid.web-solo{max-width:280px}
-.dz-wall{columns:3 170px;column-gap:12px;margin-top:1.6rem}
-.dz-wall>*{display:block;width:100%;break-inside:avoid;margin:0 0 12px}
-.dz-wall .zoom{border-radius:10px;transition:transform .45s var(--ease)}
-.dz-wall .zoom img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border:1px solid var(--line);border-radius:10px}
-.dz-wall .zoom.vert img{aspect-ratio:9/16}
-.dz-wall .zoom.libre img{aspect-ratio:auto}
-.dz-wall .zoom .lupa{opacity:0;transition:opacity .25s}
-.dz-wall .zoom:hover .lupa,.dz-wall .zoom:focus-visible .lupa,.dz-wall .zoom.libre .lupa{opacity:1}
-.dz-wall .zoom:hover{transform:translateY(-3px)}
-.dz-wall .video{aspect-ratio:9/16;border-radius:10px}
-.dz-web{margin-top:clamp(3rem,6vw,5rem);padding-top:clamp(1.6rem,3vw,2.4rem);border-top:1px solid var(--line)}
+.dz-banner{max-width:12rem;margin-bottom:.9rem}
+.dz-banner img{display:block;width:100%;height:auto;border-radius:6px}
+.dz-feature,.dz-strip{display:grid;gap:clamp(.35rem,1.1vw,.78rem);min-width:0}
+.dz-feature{grid-template-columns:repeat(3,minmax(0,1fr))}
+.dz-strip{grid-template-columns:repeat(auto-fill,minmax(clamp(54px,5.65vw,76px),1fr));margin-top:clamp(.4rem,1vw,.7rem)}
+.dz-wall button{min-width:0;min-height:0;display:block;margin:0;border-radius:10px;overflow:hidden;background:var(--sand)}
+.dz-feature .zoom{aspect-ratio:1}
+.dz-feature .video{aspect-ratio:4/5}
+.dz-feature .zoom.libre{aspect-ratio:4/5;background:var(--panel);border:1px solid var(--line)}
+.dz-strip .video,.dz-strip .zoom{aspect-ratio:1;border-radius:7px}
+.dz-wall .zoom img,.dz-wall .video img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .3s var(--ease)}
+.dz-feature .zoom.libre img{object-fit:contain}
+.dz-wall button:hover img{transform:scale(1.035)}
+.dz-wall .zoom .lupa{opacity:0;transition:opacity .2s}
+.dz-feature .zoom:hover .lupa,.dz-feature .zoom:focus-visible .lupa,.dz-feature .zoom.libre .lupa{opacity:1}
+.dz-strip .zoom .lupa{display:none}
+.dz-wall .video .play{place-items:end start;padding:.45rem;background:linear-gradient(transparent 64%,rgba(0,0,0,.42))}
+.dz-wall .video .play span{background:#fff;color:var(--ink);border-radius:50%;font-size:0;gap:0;padding:.4rem}
+.dz-wall .video .play span svg{fill:var(--ink);flex:none}
+.dz-strip .video .play{padding:.28rem}
+.dz-strip .video .play span{border-radius:50%;font-size:0;padding:.22rem;gap:0}
+.dz-strip .video .play span svg{width:.7rem;height:.7rem}
+.dz-site{margin-top:1.15rem}
+.dz-site-h{font:650 .86rem/1.3 var(--bd);color:var(--muted);margin:0 0 .5rem}
+.dz-site .cab-grid.web-solo{max-width:265px}
+.dz-web{margin-top:clamp(1.4rem,3vw,2.4rem);padding-top:clamp(1.6rem,3vw,2.4rem);border-top:1px solid var(--line)}
 .dz-web-h h3{font:800 clamp(1.8rem,3.4vw,2.6rem)/1 var(--hd);letter-spacing:-.03em;margin:0}
 .dz-web-h p:not(.dz-sec){margin:.9rem 0 0;color:var(--muted);max-width:64ch}
 .dz-web .steps{padding-left:0;margin-top:1.4rem}
-#diseno .dz-tab,#diseno .dz-web{scroll-margin-top:1.4rem}
-@media (hover:none){.dz-wall .zoom .lupa{display:none}.dz-wall .zoom.libre .lupa{display:block}}
-@media (prefers-reduced-motion:reduce){.dz-mini,.dz-wall .zoom,.dz-tab b{transition:none}.dz-mini:hover,.dz-wall .zoom:hover{transform:none}}
-@media (max-width:980px){#diseno .dz-tab,#diseno .dz-web{scroll-margin-top:5rem}}
+.dz-story,.dz-story-content,.dz-series,.dz-web,.dz-ph h4{scroll-margin-top:1.4rem}
+.dz-player{border:0;background:var(--ink);color:#fff;border-radius:14px;padding:.65rem;max-width:calc(100vw - 1.25rem);max-height:calc(100svh - 1.25rem);overflow:auto}
+.dz-player::backdrop{background:rgba(23,23,28,.86)}
+.dz-player-head{display:flex;align-items:center;justify-content:space-between;gap:.8rem;margin:0 0 .55rem}
+.dz-player-head h3{font:700 1rem/1.2 var(--hd);margin:0;color:#fff}
+.dz-player-close{width:2.35rem;height:2.35rem;border:0;border-radius:50%;background:var(--blush);color:var(--ink);cursor:pointer;font-size:1.3rem;line-height:1}
+.dz-player video{display:block;width:min(78vw,410px);max-height:79svh;object-fit:contain;background:#000;border-radius:8px}
+@media (hover:none){.dz-feature .zoom .lupa{display:none}.dz-feature .zoom.libre .lupa{display:block}}
+@media (prefers-reduced-motion:reduce){.dz-wall img,.dz-wall .lupa{transition:none}.dz-wall button:hover img{transform:none}}
+@media (max-width:980px){.dz-story,.dz-story-content,.dz-series,.dz-web,.dz-ph h4{scroll-margin-top:5rem}}
 @media (max-width:760px){
-.dz-sheet{border-radius:18px}
-.dz-open{grid-template-columns:minmax(0,1fr);grid-template-areas:"title" "context" "work" "others"}
-.dz-links{flex-direction:row;flex-wrap:wrap;gap:.35rem 1rem}
-.dz-links a{font-size:.95rem}
-.dz-title{font-size:clamp(3.2rem,17vw,4.6rem);margin-top:.6rem}
-.dz-work .video{max-height:none}
-.dz-others{grid-template-columns:repeat(5,1fr);gap:8px;padding-bottom:0;align-items:end}
-.dz-others>:nth-child(even){translate:none}
-.dz-browse{grid-template-columns:minmax(0,1fr);gap:1.2rem}
-.dz-names{top:3.9rem;z-index:4;flex-direction:row;overflow-x:auto;gap:1.1rem;background:#fff;margin:0 calc(clamp(1.3rem,3.6vw,3rem)*-1);padding:.7rem clamp(1.3rem,3.6vw,3rem);border-bottom:1px solid var(--line);scrollbar-width:none}
-.dz-names::-webkit-scrollbar{display:none}
-.dz-grp{display:none}
-.dz-tab{width:auto;flex:none;white-space:nowrap;padding:.2rem 0}
-.dz-tab b{font-size:1.1rem}
-.dz-wall{columns:2;column-gap:10px}
-.dz-wall>*{margin-bottom:10px}
-.dz-ph h3{font-size:2rem}
-.dz-cover{width:60px;height:60px}
+.dz-open,.dz-story{grid-template-columns:minmax(0,1fr);gap:.85rem}
+.dz-title{font-size:clamp(2.8rem,11.5vw,4.8rem)}
+.dz-story{padding:1.5rem 0}
+.dz-story-copy{padding:0}
+.dz-ph{display:flex;align-items:center;gap:.7rem}
+.dz-cover{width:3rem;flex:none;margin:0}
+.dz-banner{max-width:9rem;margin-bottom:.55rem}
+.dz-sec{margin-top:.28rem}
+.dz-desc p{margin-top:.48rem;font-size:.9rem}
+.dz-feature .video .play span{font-size:0;gap:0;padding:.27rem;border-radius:50%}
+.dz-feature .video .play span svg{width:.88rem;height:.88rem}
 }
 
 /* ---------- Inicio: portada, proyectos destacados y contacto ---------- */
@@ -1063,6 +1049,143 @@ dialog.lb[open]::backdrop,dialog.ld[open]::backdrop{animation:bd-in .22s ease-ou
 .hab-list b{display:block;font:800 1.08rem/1.2 var(--hd);letter-spacing:-.015em;color:var(--ink)}
 .hab-list p{margin-top:.35rem;max-width:58ch;color:var(--muted);text-wrap:pretty}
 @media (max-width:720px){.hab-list{grid-template-columns:1fr}}
+.v2-cat{margin-top:1.4rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem;color:var(--muted);max-width:52ch}
+/* ---------- Colección italiana: mismos fondos que los demás casos ---------- */
+#sillas-v2 .v2-dark,#sillas-v2 .v2-email,#sillas-v2 .v2-mrl,#sillas-v2 .v2-training{background:var(--panel);color:var(--ink);border:0}
+#sillas-v2 .v2-dark .v2-k{color:var(--muted)}
+#sillas-v2 .v2-dark-lead{color:var(--muted)}
+#sillas-v2 .v2-list{border-top-color:var(--line)}
+#sillas-v2 .v2-list li{border-bottom-color:var(--line)}
+#sillas-v2 .v2-list span{color:var(--accent)}
+#sillas-v2 .v2-list p{color:var(--muted)}
+#sillas-v2 .v2-stage{background:var(--bg)}
+/* ---------- Presentación ---------- */
+.home-top{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem}
+.deck-open{display:inline-flex;align-items:center;gap:.45rem;min-height:34px;padding:.4rem .9rem;border:1.5px solid var(--accent);border-radius:99px;background:transparent;color:var(--accent);font:700 .82rem/1 var(--bd);cursor:pointer;transition:background .2s,color .2s}
+.deck-open svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.deck-open:hover{background:var(--accent);color:#fff}
+.deck-open:active{scale:.97}
+.deck-open:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+dialog.deck{border:0;padding:0;margin:0;width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;background:var(--bg);color:var(--ink);overflow:hidden}
+dialog.deck::backdrop{background:rgba(23,23,28,.6)}
+dialog.deck[open]{animation:dlg-in .22s var(--ease)}
+.deck-in{display:grid;grid-template-rows:auto minmax(0,1fr) auto;height:100%;padding:clamp(.8rem,2vw,1.4rem) clamp(1rem,3vw,2.4rem);gap:clamp(.6rem,1.6vw,1rem)}
+.deck-bar{display:flex;align-items:center;gap:1rem}
+.deck-count{font:700 .9rem/1 var(--bd);font-variant-numeric:tabular-nums;min-width:4.2rem}
+.deck-prog{flex:1;height:4px;border-radius:99px;background:var(--line);overflow:hidden}
+.deck-prog i{display:block;height:100%;background:var(--accent);transform-origin:left;transform:scaleX(.0476);transition:transform .3s var(--ease)}
+.deck-x,.deck-nav button{display:inline-flex;align-items:center;gap:.45rem;min-height:44px;padding:.55rem 1.1rem;border-radius:99px;border:1.5px solid var(--ink);background:var(--panel);color:var(--ink);font:700 .9rem/1 var(--bd);cursor:pointer}
+.deck-nav button svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.deck-next{background:var(--accent)!important;border-color:var(--accent)!important;color:#fff!important}
+.deck-nav button:disabled{opacity:.35;cursor:default}
+.deck-x:active,.deck-nav button:active:not(:disabled){scale:.97}
+.deck-x:focus-visible,.deck-nav button:focus-visible,.s-link:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.deck-nav{display:flex;justify-content:space-between;gap:1rem}
+.deck-stage{display:grid;place-items:center;min-height:0;touch-action:pan-y}
+.slide{container-type:inline-size;width:min(100%,calc((100dvh - 11rem)*16/9));aspect-ratio:16/9;background:var(--panel);border-radius:var(--r);padding:clamp(1.4rem,4.2cqi,3.4rem);display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(1rem,3.6cqi,3rem);align-items:center;overflow:hidden}
+.slide[hidden]{display:none}
+.slide h2{font-weight:800;font-size:clamp(1.5rem,4.4cqi,3.4rem);line-height:1.02;letter-spacing:-.025em;text-wrap:balance}
+.s-txt{display:flex;flex-direction:column;gap:clamp(.5rem,1.3cqi,1rem);min-width:0}
+.s-txt p{font-size:clamp(.92rem,1.75cqi,1.25rem);line-height:1.5;max-width:52ch;text-wrap:pretty}
+.slide .s-lead{font-size:clamp(1rem,2cqi,1.4rem);color:var(--muted)}
+.s-tag{align-self:flex-start;font:700 clamp(.75rem,1.2cqi,.9rem)/1 var(--bd)!important;color:var(--accent);background:var(--blush);padding:.45rem .85rem;border-radius:99px}
+.s-k{font:700 clamp(.78rem,1.3cqi,.95rem)/1.2 var(--bd)!important;color:var(--muted)}
+.s-sub{font:600 clamp(1rem,2.1cqi,1.5rem)/1.25 var(--hd)!important;color:var(--accent)}
+.s-hl{font-weight:700;color:var(--ink);background:var(--blush);padding:.6rem .85rem;border-radius:10px}
+.s-cap{font-size:clamp(.82rem,1.4cqi,1rem)!important;color:var(--muted)}
+.s-cap b{color:var(--ink);margin-right:.35rem}
+.s-note{font-size:clamp(.78rem,1.3cqi,.92rem)!important;color:var(--muted);line-height:1.45!important}
+.s-data{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.6rem,1.6cqi,1.2rem)}
+.s-data.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.s-data li{margin:0;padding-top:.6rem;border-top:2px solid var(--accent)}
+.s-data b{display:block;font:800 clamp(1.15rem,2.9cqi,2.3rem)/1.05 var(--hd);letter-spacing:-.02em;color:var(--accent);font-variant-numeric:tabular-nums}
+.s-data span{display:block;margin-top:.35rem;font-size:clamp(.8rem,1.4cqi,1rem);line-height:1.35;color:var(--ink)}
+.s-link{align-self:flex-start;display:inline-flex;align-items:center;gap:.4rem;font:700 clamp(.9rem,1.55cqi,1.08rem)/1 var(--bd);color:var(--accent);text-decoration:none;padding:.35rem 0;border-bottom:1.5px solid currentColor}
+.s-link svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.s-links{display:flex;flex-wrap:wrap;gap:.6rem 1.6rem}
+.s-vis{margin:0;height:100%;min-height:0;display:flex;flex-direction:column;gap:.5rem}
+.s-vis img{display:block;width:100%;flex:1;min-height:0;object-fit:cover;border-radius:12px;background:var(--sand)}
+.s-vis figcaption{font-size:clamp(.76rem,1.25cqi,.9rem);color:var(--muted)}
+.s-vis.two,.s-vis.three{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.5rem,1.4cqi,1rem)}
+.s-vis.stack{display:flex;flex-direction:column;gap:clamp(.5rem,1.4cqi,1rem)}
+.s-vis.stack figure{margin:0;flex:1;min-height:0;display:flex}
+.s-vis.stack figure img{object-position:center top}
+.s-vis.mosaic{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(.5rem,1.4cqi,1rem)}
+.s-vis.mosaic figure:first-child{grid-column:1/-1}
+.s-vis.two figure,.s-vis.mosaic figure{min-width:0;margin:0;min-height:0;display:flex;flex-direction:column;gap:.4rem}
+.s-portrait{height:100%;aspect-ratio:1;width:auto;max-width:100%;justify-self:end}
+.s-portrait img{border:1px solid var(--line);background:#fff}
+.s-chart{justify-content:center}
+.s-chart svg{display:block;width:100%;height:100%;max-height:100%;font-family:var(--bd)}
+.s-side{display:flex;flex-direction:column;gap:clamp(.6rem,1.4cqi,1rem)}
+.s-facts{list-style:none;margin:0 0 .6rem;padding:0}
+.s-facts li{margin:0;padding:clamp(.5rem,1.2cqi,.85rem) 0;border-top:1px solid var(--line);font:800 clamp(1rem,2.2cqi,1.6rem)/1.15 var(--hd);letter-spacing:-.015em}
+.s-facts li:first-child{border-top:2px solid var(--accent)}
+.s-path{font:600 clamp(.95rem,1.8cqi,1.3rem)/1.3 var(--hd)!important}
+.s-path i{font-style:normal;color:var(--accent);margin:0 .3rem}
+.s-chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.45rem}
+.s-chips li{margin:0;font:600 clamp(.75rem,1.2cqi,.9rem)/1 var(--bd);padding:.5rem .8rem;border-radius:99px;background:var(--sand)}
+.slide.s-full{grid-template-columns:1fr;align-content:center}
+.s-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.5rem,1.4cqi,1rem)}
+.s-grid li{margin:0;display:flex;flex-direction:column;gap:clamp(.6rem,1.8cqi,1.4rem);padding:clamp(.9rem,2.2cqi,1.6rem);border-radius:14px;font:800 clamp(.95rem,1.9cqi,1.4rem)/1.15 var(--hd);letter-spacing:-.015em;min-height:clamp(5rem,13cqi,10rem)}
+.s-grid .do-vino{background:var(--accent);color:#fff}.s-grid .do-rosa{background:var(--blush)}.s-grid .do-arena{background:var(--sand)}.s-grid .do-blanco{background:var(--panel);border:1px solid var(--line)}
+.s-ico{width:clamp(24px,3.2cqi,36px);height:clamp(24px,3.2cqi,36px);stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;color:var(--accent)}
+.s-grid .do-vino .s-ico{color:#fff}
+.s-end{justify-items:start;background:var(--accent);color:#fff}
+.s-end .s-k,.s-end .s-lead{color:rgba(255,255,255,.8)!important}
+.s-btns{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:.6rem}
+.s-end .btn{background:#fff;color:var(--accent)}
+.s-end .btn.w{background:transparent;color:#fff;border-color:#fff}
+@media (max-width:760px),(max-aspect-ratio:1/1){
+.slide{width:100%;height:100%;aspect-ratio:auto;grid-template-columns:1fr;align-content:start;align-items:start;overflow:auto;overscroll-behavior:contain;padding:1.4rem 1.2rem}
+.slide h2{font-size:clamp(1.7rem,8cqi,2.4rem)}
+.s-txt p{font-size:1rem}
+.slide .s-lead{font-size:1.1rem}
+.s-data{grid-template-columns:1fr}
+.s-data.two{grid-template-columns:1fr}
+.s-data b{font-size:1.6rem}
+.s-data span{font-size:.92rem}
+.s-vis{height:auto}
+.s-vis img{flex:none;height:auto;max-height:46vh;aspect-ratio:4/3}
+.s-vis.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.s-vis.mosaic{grid-template-rows:auto auto}
+.s-vis.stack figure img{max-height:34vh}
+.s-portrait{width:min(100%,320px);justify-self:start}
+.s-portrait img{aspect-ratio:1}
+.s-chart svg{height:auto}
+.s-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.s-grid li{font-size:1.02rem;min-height:0}
+.s-facts li{font-size:1.2rem}
+.slide.s-full{align-content:start}
+.s-end{align-content:center!important}
+.deck-nav button{flex:1;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){.deck-prog i{transition:none}}
+/* Presentación: láminas de diseño y herramientas */
+.slide.s-art{grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr)}
+.s-arts{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:clamp(.6rem,1.6cqi,1.2rem);height:100%;min-height:0;align-items:center}
+.s-arts figure{margin:0;height:100%;min-height:0;min-width:0;display:flex;flex-direction:column;justify-content:center;gap:.45rem}
+.s-arts img{display:block;width:100%;height:auto;max-height:100%;min-height:0;object-fit:contain;flex:0 1 auto;border-radius:6px}
+.s-arts figcaption{font:600 clamp(.76rem,1.25cqi,.92rem)/1.3 var(--bd);color:var(--muted)}
+.s-arts.rows{grid-auto-flow:row;grid-auto-rows:minmax(0,1fr);grid-auto-columns:auto}
+.s-arts.mix{grid-auto-flow:row;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:minmax(0,1fr) minmax(0,1fr)}
+.s-arts.mix .wide{grid-column:1/-1;grid-row:2}
+.s-arts.rows img,.s-arts.mix .wide img{width:auto;max-width:100%;align-self:flex-start;border:1px solid var(--line)}
+.s-tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1rem,2.6cqi,2.2rem);margin-top:clamp(.6rem,1.6cqi,1.2rem)}
+.s-tools h3{font:800 clamp(1rem,1.9cqi,1.35rem)/1.15 var(--hd);letter-spacing:-.015em;padding-top:.6rem;border-top:2px solid var(--accent);margin-bottom:clamp(.6rem,1.4cqi,1rem)}
+.s-tools ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.45rem}
+.s-tools li{margin:0;display:inline-flex;align-items:center;gap:.45rem;min-height:2.2rem;padding:.35rem .75rem;border:1px solid var(--line);border-radius:99px;background:var(--bg);font:600 clamp(.8rem,1.35cqi,.98rem)/1.1 var(--bd)}
+.s-tools li img{width:20px;height:20px;object-fit:contain;flex:none}
+@media (max-width:760px),(max-aspect-ratio:1/1){
+.slide.s-art{grid-template-columns:1fr}
+.s-arts,.s-arts.rows,.s-arts.mix{grid-auto-flow:row;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none;grid-auto-rows:auto;height:auto}
+.s-arts.tall{grid-template-columns:repeat(3,minmax(0,1fr))}
+.s-arts.tall.fichas{grid-template-columns:repeat(2,minmax(0,1fr))}
+.s-arts.rows figure,.s-arts.mix .wide{grid-column:1/-1;grid-row:auto}
+.s-arts figure{height:auto}
+.s-arts img,.s-arts.rows img,.s-arts.mix .wide img{width:100%;max-height:none}
+.s-tools{grid-template-columns:1fr}
+}
 </style>
 </head>
 <body>
@@ -1110,7 +1233,7 @@ dialog.lb[open]::backdrop,dialog.ld[open]::backdrop{animation:bd-in .22s ease-ou
   <section class="view on" id="inicio" aria-labelledby="h-inicio">
     <div class="home-hero">
       <div class="home-txt">
-        <p class="home-tag">Portafolio 2027</p>
+        <div class="home-top"><p class="home-tag">Portafolio 2027</p><button type="button" class="deck-open" id="deck-open"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M10 8.5v5l4-2.5z"/><path d="M8 21h8M12 17v4"/></svg>Ver presentación</button></div>
         <h1 id="h-inicio">Michelle Pérez Heredia</h1>
         <p class="home-role">Estrategia de contenido y comunicación de marca</p>
         <p class="lead">Planeo campañas, produzco contenidos y uso los datos para decidir qué ajustar.</p>
@@ -1668,41 +1791,47 @@ dialog.lb[open]::backdrop,dialog.ld[open]::backdrop{animation:bd-in .22s ease-ou
         <span class="v2-k">02 · Responsabilidades</span>
         <h2 id="v2-rol" class="v2-title">Mi participación</h2>
         <p class="v2-dark-lead">Implementé la comunicación del lanzamiento a partir de la dirección creativa de Diana Moreno.</p>
-        <p class="v2-credit"><b>Dirección creativa:</b> Diana Moreno.</p>
       </div>
       <ol class="v2-list">
-        <li><span>01</span><div><h3>Implementación en México y Estados Unidos</h3><p>Adapté la comunicación a los canales y públicos de cada mercado.</p></div></li>
-        <li><span>02</span><div><h3>Desarrollo de contenidos</h3><p>Llevé el concepto creativo a piezas digitales y comerciales.</p></div></li>
-        <li><span>03</span><div><h3>Email marketing</h3><p>Preparé mailings, newsletters y correos de seguimiento.</p></div></li>
-        <li><span>04</span><div><h3>Producción audiovisual</h3><p>Realicé el video de lanzamiento y los videos de armado para capacitación.</p></div></li>
-        <li><span>05</span><div><h3>Coordinación de capacitación</h3><p>Coordiné la grabación de las capacitaciones para el equipo nacional de ventas en México.</p></div></li>
-        <li><span>06</span><div><h3>Gestión de recursos en My Resource Library</h3><p>Coordiné con el equipo de My Resource Library la incorporación de los materiales del lanzamiento a la biblioteca de Gebesa.</p></div></li>
-        <li><span>07</span><div><h3>Relaciones públicas</h3><p>Gestioné la publicación del comunicado de la colección en My Resource Library para el mercado norteamericano.</p></div></li>
+        <li><span>01</span><div><h3>Redacción de campaña</h3><p>Redacté los textos de redes sociales, los correos, el catálogo y los contenidos del lanzamiento para My Resource Library.</p></div></li>
+        <li><span>02</span><div><h3>Adaptación por mercado</h3><p>Ajusté los mensajes y formatos a los canales de México y Estados Unidos.</p></div></li>
+        <li><span>03</span><div><h3>Email marketing</h3><p>Organicé la secuencia de correos de presentación y seguimiento.</p></div></li>
+        <li><span>04</span><div><h3>Producción audiovisual</h3><p>Realicé el video de lanzamiento, los teasers y los videos de armado.</p></div></li>
+        <li><span>05</span><div><h3>Gestión de recursos</h3><p>Coordiné la carga de los materiales en la biblioteca de Gebesa en My Resource Library.</p></div></li>
+        <li><span>06</span><div><h3>Relaciones públicas</h3><p>Gestioné la publicación del comunicado para el mercado norteamericano.</p></div></li>
+        <li><span>07</span><div><h3>Capacitación comercial</h3><p>Coordiné la grabación de las sesiones para el equipo comercial en México.</p></div></li>
       </ol>
     </section>
 
+
+
+
     <section class="v2-sec" id="sillas-v2-trabajo" aria-labelledby="v2-work">
-      <div class="v2-head"><div><span class="v2-k">03 · Trabajo seleccionado</span><h2 id="v2-work" class="v2-title">El trabajo, contado a través de las piezas.</h2></div><p class="muted">Una selección de los materiales que muestran cómo se llevó el lanzamiento a la práctica.</p></div>
+      <div class="v2-head"><div><span class="v2-k">03 · Producción audiovisual</span><h2 id="v2-work" class="v2-title">Video de lanzamiento</h2></div></div>
       <article class="v2-work">
         <button class="video" type="button" data-yt="I5cs3jN6sR4" aria-label="Reproducir el video de lanzamiento de Flora, Velia y Celio">
           <img src="Assets/img/sillas/sillas-video.jpg" alt="Fotograma del video de lanzamiento: detalle del mecanismo y la base de una silla sobre fondo verde" width="1280" height="720" loading="lazy">
           <span class="play icon"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg></span></span>
         </button>
         <div>
-          <span class="v2-k">01 · Producción audiovisual</span>
-          <h3 class="v2-h3">Una primera impresión en movimiento.</h3>
-          <p>Realicé el video de lanzamiento como parte de la comunicación de la nueva línea de sillería, para llevar el mensaje de producto a un formato audiovisual. También los teasers en horizontal y vertical para redes y sitio.</p>
+          <p>Los teasers se adaptaron a formatos horizontal y vertical para el sitio y las redes sociales.</p>
         </div>
       </article>
     </section>
-
+    <section class="v2-sec" aria-labelledby="v2-mk">
+      <div class="v2-head"><div><span class="v2-k">04 · Adaptación por mercado</span><h3 id="v2-mk" class="v2-h3">Sitio y redes por mercado</h3></div></div>
+      <div class="v2-markets">
+        <article><img src="Assets/img/sillas/sillas-lanzamiento.jpg" alt="Banner de lanzamiento con las tres sillas en sus escenarios" width="1400" height="788" loading="lazy"><div><h3>México</h3><p>La colección se presentó en el sitio y en redes con el mensaje «Diseño italiano, hecho por Gebesa».</p></div><span class="v2-k">MX · ES</span></article>
+        <article><img src="Assets/img/sillas/sillas-flora-post.jpg" alt="Publicación de lanzamiento de Flora con la frase La bella vita, at work" width="800" height="1000" loading="lazy"><div><h3>Estados Unidos</h3><p>Los contenidos en inglés dirigieron a representantes y distribuidores a las fichas técnicas y al configurador.</p></div><span class="v2-k">US · EN</span></article>
+      </div>
+    </section>
     <section class="v2-sec v2-email v2-two" aria-labelledby="v2-mail">
       <div>
-        <span class="v2-k">02 · Email marketing</span>
-        <h3 id="v2-mail" class="v2-h3">El mensaje, directo a la bandeja de entrada.</h3>
-        <p>Desarrollé mailings y newsletters para comunicar el lanzamiento a representantes y distribuidores, y trabajé en contenidos de continuidad para mantener los productos presentes después de su presentación.</p>
-        <p class="v2-note">Piezas: correos de lanzamiento y mecanismos, aviso de sillas en camino y una serie de seis correos de seguimiento, una silla a la vez.</p>
+        <span class="v2-k">05 · Email marketing</span>
+        <h3 id="v2-mail" class="v2-h3">Correos y catálogo</h3>
+        <p>Los correos de lanzamiento presentaron la colección y sus mecanismos. La serie de seguimiento profundizó en las diferencias entre los modelos, los acabados y el uso del configurador.</p>
         <button class="btn v2-mails-btn" type="button" data-gallery="g-sillas-mails" data-idx="0">Ver los ocho correos</button>
+        <p class="v2-cat">El catálogo reunió la información de los modelos y sus características para consulta comercial.</p>
       </div>
       <figure class="v2-stage" aria-label="Tres correos de la campaña">
         <button class="v2-card c1" type="button" data-gallery="g-sillas-mails" data-idx="0" aria-label="Abrir el correo de mecanismos y recorrer los ocho correos"><img src="Assets/img/mailings/sillas-mecanismos-th.jpg" alt="Primera pantalla del correo de mecanismos: las tres sillas sobre rocas y el titular Three mechanisms, three levels of ergonomic technology" width="720" height="900" loading="lazy"></button>
@@ -1722,41 +1851,32 @@ dialog.lb[open]::backdrop,dialog.ld[open]::backdrop{animation:bd-in .22s ease-ou
       <li data-full="Assets/img/mailings/sillas-m6-guia.jpg" data-cap="M6 · Guía rápida · Which chair for which project?" data-alt="Primera pantalla del correo M6: Which chair for which project, con Flora a todo lo ancho"></li>
       </ul>
     </section>
-
-    <section class="v2-sec" aria-labelledby="v2-mk">
-      <div class="v2-head"><div><span class="v2-k">03 · Adaptación de contenidos</span><h3 id="v2-mk" class="v2-h3">Una colección. Dos mercados.</h3></div><p class="muted">La comunicación se desarrolló para México y Estados Unidos, con los mensajes adaptados a sus canales y a su contexto comercial.</p></div>
-      <div class="v2-markets">
-        <article><img src="Assets/img/sillas/sillas-lanzamiento.jpg" alt="Banner de lanzamiento con las tres sillas en sus escenarios" width="1400" height="788" loading="lazy"><div><h3>México</h3><p>Sitio y redes en español. El mensaje: «Diseño italiano, hecho por Gebesa».</p></div><span class="v2-k">MX · ES</span></article>
-        <article><img src="Assets/img/sillas/sillas-flora-post.jpg" alt="Publicación de lanzamiento de Flora con la frase La bella vita, at work" width="800" height="1000" loading="lazy"><div><h3>Estados Unidos</h3><p>Redes, sitio y correos en inglés para reps y dealers, con acceso al configurador y a las fichas técnicas.</p></div><span class="v2-k">US · EN</span></article>
-      </div>
-    </section>
-
     <section class="v2-sec v2-mrl" id="sillas-v2-mrl" aria-labelledby="v2-mrl-t">
-      <span class="v2-k">04 · Gestión de recursos y relaciones públicas</span>
+      <span class="v2-k">06 · Gestión de recursos y relaciones públicas</span>
       <h2 id="v2-mrl-t" class="v2-title">My Resource Library</h2>
       <div class="v2-mrl-blk">
         <div>
-          <h3 id="v2-mrl" class="v2-h3">Presencia donde se investiga, se aprende y se especifica</h3>
-          <p>Coordiné con el equipo de My Resource Library la incorporación de los materiales del lanzamiento a la biblioteca de Gebesa. La plataforma reúne recursos que arquitectos, diseñadores, representantes y distribuidores consultan para comparar productos y especificar mobiliario. También permite que estudiantes de arquitectura y diseño conozcan la marca desde su formación.</p>
+          <h3 id="v2-mrl" class="v2-h3">Biblioteca de recursos de Gebesa</h3>
+          <p>La biblioteca reúne materiales que arquitectos, diseñadores, representantes y distribuidores consultan para especificar mobiliario. La plataforma también permite que estudiantes de arquitectura y diseño conozcan la marca desde su formación.</p>
         </div>
         <figure class="v2-shot"><img src="Assets/img/sillas/sillas-mrl.jpg" alt="Captura de los recursos de Gebesa en My Resource Library: brochure, catálogo de acabados, garantía y las categorías de producto, con la silla Flora en la portada" width="1400" height="875" loading="lazy"><figcaption class="cap">My Resource Library · Presencia y recursos de Gebesa</figcaption></figure>
       </div>
       <div class="v2-mrl-blk v2-mrl-press" id="sillas-v2-press">
         <figure class="v2-shot"><img src="Assets/img/sillas/sillas-press-mrl.jpg" alt="Comunicado del lanzamiento publicado en My Resource Library" width="1280" height="860" loading="lazy"><figcaption class="cap">Publicación en My Resource Library · 22 de octubre de 2026</figcaption></figure>
         <div>
-          <h3 id="v2-press" class="v2-h3">Una historia de producto pensada para la industria</h3>
-          <p>Gestioné la publicación del comunicado en el canal editorial de MRL para presentar la colección a profesionales del mobiliario en Norteamérica. El comunicado conectó el diseño italiano con la fabricación mexicana y explicó qué distingue a cada modelo, con información sobre mecanismos, configuraciones, materiales y garantías.</p>
+          <h3 id="v2-press" class="v2-h3">Comunicado de prensa</h3>
+          <p>El comunicado presentó la colección a profesionales del mobiliario en Norteamérica y explicó las diferencias entre los modelos, como sus mecanismos, configuraciones y garantías.</p>
           <p class="v2-meta-line">22 de octubre de 2026 · Inglés</p>
-          <p><a class="btn w" href="https://home.myresourcelibrary.com/italian-design-gebesa-craftsmanship-meet-flora-velia-and-celio/" target="_blank" rel="noopener noreferrer">Leer el comunicado ↗</a></p>
+          <p><a class="btn w" href="https://home.myresourcelibrary.com/italian-design-gebesa-craftsmanship-meet-flora-velia-and-celio/" target="_blank" rel="noopener noreferrer">Leer el comunicado <span aria-hidden="true">↗</span></a></p>
         </div>
       </div>
     </section>
 
     <section class="v2-sec v2-training v2-two" aria-labelledby="v2-cap">
       <div>
-        <span class="v2-k">05 · Comunicación interna</span>
+        <span class="v2-k">07 · Comunicación interna</span>
         <h3 id="v2-cap" class="v2-h3">Capacitación comercial</h3>
-        <p>Realicé los videos de armado de Velia y Celio con subtítulos y coordiné la grabación de las capacitaciones para el equipo de ventas en todo México.</p>
+        <p>Los videos subtitulados de armado de Velia y Celio y las grabaciones de capacitación quedaron como recursos de consulta para el equipo comercial en México.</p>
       </div>
       <div class="v2-mosaic">
         <figure><img src="Assets/img/sillas/sillas-armado.jpg" alt="Cuadro del video de armado: una persona muestra la estructura interna del respaldo de una silla, con subtítulos en español" width="800" height="450" loading="lazy"><figcaption class="cap">Video de armado de Velia, uso interno.</figcaption></figure>
@@ -1764,9 +1884,9 @@ dialog.lb[open]::backdrop,dialog.ld[open]::backdrop{animation:bd-in .22s ease-ou
     </section>
 
     <section class="v2-sec v2-two" aria-labelledby="v2-res">
-      <div><span class="v2-k">06 · Resultados</span><h2 id="v2-res" class="v2-title">Resultados</h2></div>
+      <div><span class="v2-k">08 · Resultados</span><h2 id="v2-res" class="v2-title">Resultados</h2></div>
       <div class="v2-copy">
-        <p class="v2-lead">La colección se presentó en México y Estados Unidos y tuvo continuidad con seis correos de seguimiento. Los materiales de consulta y el comunicado quedaron disponibles en My Resource Library. El equipo comercial en México contó con videos de armado y grabaciones de capacitación para repasar las características de la colección.</p>
+        <p class="v2-lead">El lanzamiento tuvo continuidad con seis correos de seguimiento. Los recursos de producto quedaron disponibles para consulta comercial y capacitación después de la presentación inicial.</p>
       </div>
     </section>
 
@@ -2047,105 +2167,139 @@ dialog.lb[open]::backdrop,dialog.ld[open]::backdrop{animation:bd-in .22s ease-ou
   <section class="view redes dz" id="diseno" aria-labelledby="h-diseno">
     <div class="dz-sheet">
     <header class="dz-open">
-      <div class="dz-others">
-        <a class="dz-mini v" href="#hosp-reels"><img src="Assets/thumbs/fomcore-crea-tu-combo-s.webp" alt="Portada del reel «Crea tu combo con Fomcore» para Gebesa Hospitality" width="405" height="720" loading="lazy"></a>
-        <a class="dz-mini" href="#fumex"><img src="Assets/thumbs/fumex-02-s.webp" alt="Publicación de Fumex: hogar seguro y libre de plagas" width="432" height="432" loading="lazy"></a>
-        <a class="dz-mini" href="#uva-viva"><img src="Assets/thumbs/uvaviva-04-s.webp" alt="Publicación navideña de Uva Viva con una botella de vino" width="432" height="432" loading="lazy"></a>
-        <a class="dz-mini v" href="#hosp-reels"><img src="Assets/thumbs/grcc-alfred-tipografia-s.webp" alt="Portada del reel de la silla Alfred en un restaurante" width="405" height="720" loading="lazy"></a>
-        <a class="dz-mini" href="#taxid"><img src="Assets/thumbs/taxid-01-s.webp" alt="Publicación de taxID.mx con promoción de paquete fiscal" width="432" height="432" loading="lazy"></a>
-      </div>
-      <h2 class="dz-title" id="h-diseno">Diseño</h2>
-      <p class="dz-context">Piezas para redes de Gebesa y de las marcas que atendí en la agencia FI01.</p>
-      <figure class="dz-work">
-        <button class="video vid" type="button" data-src="Assets/Redes%20video/_web/sustos-en-la-oficina.mp4" aria-label="Reproducir el reel Sustos en la oficina"><img src="Assets/Redes%20video/_web/sustos-en-la-oficina.jpg" alt="Decoración de Halloween con frases terroríficas en la oficina" width="720" height="1280" loading="lazy"><span class="play"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Sustos en la oficina</span></span></button>
-        <figcaption>Sustos en la oficina · reel para Gebesa México</figcaption>
-      </figure>
+      <h2 class="dz-title" id="h-diseno">Diseño <span>por marca</span></h2>
+      <p class="dz-context">Reels, piezas para redes, fichas de producto y sitios web.</p>
     </header>
 
-    <section class="dz-browse" aria-label="Piezas por marca">
-      <div class="dz-names" role="tablist" aria-label="Marcas" aria-orientation="vertical">
-        <p class="dz-grp" aria-hidden="true">Gebesa</p>
-        <button type="button" role="tab" class="dz-tab" id="diseno-gebesa" aria-controls="dzp-diseno-gebesa" aria-selected="false" tabindex="-1"><b>Gebesa México</b><span><span class="sr-only">, </span>11<span class="sr-only"> piezas</span></span></button>
-        <button type="button" role="tab" class="dz-tab" id="gebesa-usa" aria-controls="dzp-gebesa-usa" aria-selected="false" tabindex="-1"><b>Gebesa USA</b><span><span class="sr-only">, </span>3<span class="sr-only"> piezas</span></span></button>
-        <button type="button" role="tab" class="dz-tab" id="hosp-reels" aria-controls="dzp-hosp-reels" aria-selected="false" tabindex="-1"><b>Gebesa Hospitality</b><span><span class="sr-only">, </span>7<span class="sr-only"> piezas</span></span></button>
-        <button type="button" role="tab" class="dz-tab" id="fichas-gebesa" aria-controls="dzp-fichas-gebesa" aria-selected="false" tabindex="-1"><b>Fichas de producto</b><span><span class="sr-only">, </span>3<span class="sr-only"> piezas</span></span></button>
-        <p class="dz-grp" aria-hidden="true">Agencia FI01</p>
-        <button type="button" role="tab" class="dz-tab" id="fumex" aria-controls="dzp-fumex" aria-selected="false" tabindex="-1"><b>Fumex</b><span><span class="sr-only">, </span>12<span class="sr-only"> piezas</span></span></button>
-        <button type="button" role="tab" class="dz-tab" id="taxid" aria-controls="dzp-taxid" aria-selected="false" tabindex="-1"><b>taxID.mx</b><span><span class="sr-only">, </span>9<span class="sr-only"> piezas</span></span></button>
-        <button type="button" role="tab" class="dz-tab" id="mexhealth" aria-controls="dzp-mexhealth" aria-selected="false" tabindex="-1"><b>Mexhealth</b><span><span class="sr-only">, </span>9<span class="sr-only"> piezas</span></span></button>
-        <button type="button" role="tab" class="dz-tab" id="uva-viva" aria-controls="dzp-uva-viva" aria-selected="false" tabindex="-1"><b>Uva Viva</b><span><span class="sr-only">, </span>5<span class="sr-only"> piezas</span></span></button>
-        <button type="button" role="tab" class="dz-tab" id="higareda" aria-controls="dzp-higareda" aria-selected="false" tabindex="-1"><b>Eduardo Higareda</b><span><span class="sr-only">, </span>7<span class="sr-only"> piezas</span></span></button>
-      </div>
-      <div class="dz-panels">
-        <div class="dz-panel" role="tabpanel" id="dzp-diseno-gebesa" aria-labelledby="diseno-gebesa" tabindex="0" hidden>
-          <div class="dz-ph"><div><h3 id="redes-mx">Gebesa México</h3><p class="dz-sec">Mobiliario de oficina</p></div></div>
-          <div class="dz-desc"><p>Reels de producto, de temporada y con IA. Guion, grabación, edición y portada.</p></div>
+    <div class="dz-series" id="marcas-diseno">
+      <section class="dz-collection" aria-labelledby="dz-gebesa">
+        <h3 class="dz-collection-title" id="dz-gebesa">Gebesa</h3>
+      <article class="dz-story" id="diseno-gebesa" aria-labelledby="redes-mx">
+        <header class="dz-story-copy">
+          <div class="dz-ph"><div><h4 id="redes-mx">Gebesa México</h4><p class="dz-sec">Mobiliario de oficina</p></div></div>
+          <div class="dz-desc"><p>Produje reels de producto y de temporada, desde el guion hasta la edición y la portada.</p></div>
+        </header>
+        <div class="dz-story-content" id="dzp-diseno-gebesa">
           <div class="dz-wall">
+          <div class="dz-feature">
+            <button class="video vid" type="button" data-src="Assets/Redes%20video/_web/smoked-glass.mp4" aria-label="Reproducir el reel Smoked glass"><img src="Assets/thumbs/smoked-glass-m.webp" alt="Oficina con mamparas de cristal ahumado y el texto «Smoked glass by Gebesa»" width="720" height="1280" loading="lazy"><span class="play"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Smoked glass</span></span></button>
             <button class="video vid" type="button" data-src="Assets/Redes%20video/_web/silla-sky-presentacion.mp4" aria-label="Reproducir el reel Silla Sky"><img src="Assets/thumbs/silla-sky-presentacion-m.webp" alt="Un asesor de Gebesa presenta la silla Sky en el showroom" width="720" height="1280" loading="lazy"><span class="play"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Silla Sky</span></span></button>
+            <button class="video vid" type="button" data-src="Assets/Redes%20video/_web/mayo-hero-product.mp4" aria-label="Reproducir el reel Producto del mes"><img src="Assets/thumbs/mayo-hero-product-m.webp" alt="Sofá lounge junto a un ventanal, producto destacado de mayo" width="720" height="1280" loading="lazy"><span class="play"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Producto del mes</span></span></button>
+          </div>
+          <div class="dz-strip">
             <button class="video vid" type="button" data-src="Assets/Redes%20video/_web/archiveros-horizontales-1.2.mp4" aria-label="Reproducir el reel Archiveros horizontales"><img src="Assets/thumbs/archiveros-horizontales-1.2-m.webp" alt="Un asesor de Gebesa muestra la línea de archiveros horizontales" width="720" height="1280" loading="lazy"><span class="play"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Archiveros horizontales</span></span></button>
             <button class="video vid" type="button" data-src="Assets/Redes%20video/_web/sistema-de-almacenamiento-3.1.mp4" aria-label="Reproducir el reel Sistema de almacenamiento"><img src="Assets/thumbs/sistema-de-almacenamiento-3.1-m.webp" alt="Un asesor de Gebesa explica el sistema de almacenamiento de dos y cuatro gavetas" width="720" height="1280" loading="lazy"><span class="play"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Sistema de almacenamiento</span></span></button>
             <button class="video vid" type="button" data-src="Assets/Redes%20video/_web/mueve-tu-dedo-espacio-ideal-14-12-26.mp4" aria-label="Reproducir el reel Construye tu espacio"><img src="Assets/thumbs/mueve-tu-dedo-espacio-ideal-14-12-26-m.webp" alt="Animación «Mueve tu dedo al ritmo y construye tu espacio ideal» con renders de lounge y recepción" width="720" height="1280" loading="lazy"><span class="play"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Construye tu espacio</span></span></button>
-            <button class="video vid" type="button" data-src="Assets/Redes%20video/_web/smoked-glass.mp4" aria-label="Reproducir el reel Smoked glass"><img src="Assets/thumbs/smoked-glass-m.webp" alt="Oficina con mamparas de cristal ahumado y el texto «Smoked glass by Gebesa»" width="720" height="1280" loading="lazy"><span class="play"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Smoked glass</span></span></button>
             <button class="video vid" type="button" data-src="Assets/Redes%20video/_web/silla-detalles-oscuro-0415.mp4" aria-label="Reproducir el reel Detalles de silla"><img src="Assets/thumbs/silla-detalles-oscuro-0415-m.webp" alt="Acercamientos a la base y los brazos de una silla ejecutiva sobre fondo oscuro" width="720" height="1280" loading="lazy"><span class="play"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Detalles de silla</span></span></button>
             <button class="video vid" type="button" data-src="Assets/Redes%20video/_web/silla-siluetas-05-11-26.mp4" aria-label="Reproducir el reel Siluetas"><img src="Assets/thumbs/silla-siluetas-05-11-26-m.webp" alt="Siluetas de sillas ejecutivas en penumbra" width="720" height="1280" loading="lazy"><span class="play"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Siluetas</span></span></button>
-            <button class="video vid" type="button" data-src="Assets/Redes%20video/_web/mayo-hero-product.mp4" aria-label="Reproducir el reel Producto del mes"><img src="Assets/thumbs/mayo-hero-product-m.webp" alt="Sofá lounge junto a un ventanal, producto destacado de mayo" width="720" height="1280" loading="lazy"><span class="play"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Producto del mes</span></span></button>
             <button class="video vid" type="button" data-src="Assets/Redes%20video/_web/sesion-de-fotos-showroom-fantasma.mp4" aria-label="Reproducir el reel Sesión de fotos"><img src="Assets/thumbs/sesion-de-fotos-showroom-fantasma-m.webp" alt="Un fantasma con sábana posa en el showroom: «Hicimos una sesión de fotos en showroom»" width="720" height="1280" loading="lazy"><span class="play"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Sesión de fotos</span></span></button>
             <button class="video vid" type="button" data-src="Assets/Redes%20video/_web/stranger-things-oficina.mp4" aria-label="Reproducir el reel Stranger Things"><img src="Assets/thumbs/stranger-things-oficina-m.webp" alt="Oficina con nubes rojas de tormenta por la ventana, al estilo de Stranger Things" width="720" height="1280" loading="lazy"><span class="play"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Stranger Things</span></span></button>
             <button class="video vid" type="button" data-src="Assets/Redes%20video/_web/navidad-esfera.mp4" aria-label="Reproducir el reel Navidad"><img src="Assets/thumbs/navidad-esfera-m.webp" alt="Esfera de nieve con una oficina Gebesa adentro sobre fondo rojo" width="720" height="1280" loading="lazy"><span class="play"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Navidad</span></span></button>
           </div>
-        </div>
-        <div class="dz-panel" role="tabpanel" id="dzp-gebesa-usa" aria-labelledby="gebesa-usa" tabindex="0" hidden>
-          <div class="dz-ph"><div><h3 id="redes-usa">Gebesa USA</h3><p class="dz-sec">Mobiliario de oficina · Estados Unidos</p></div></div>
-          <div class="dz-desc"><p>Versiones en inglés para la cuenta de Estados Unidos.</p></div>
-          <div class="dz-wall">
-            <button class="video vid" type="button" data-src="Assets/Redes%20video/_web/photoshoot-showroom-ghost-en.mp4" aria-label="Reproducir el reel Photoshoot"><img src="Assets/thumbs/photoshoot-showroom-ghost-en-m.webp" alt="Versión en inglés de la sesión de fotos con el fantasma en el showroom" width="720" height="1280" loading="lazy"><span class="play"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Photoshoot</span></span></button>
-            <button class="video vid" type="button" data-src="Assets/Redes%20video/_web/ori-screen-en.mp4" aria-label="Reproducir el reel Ori Screen"><img src="Assets/thumbs/ori-screen-en-m.webp" alt="Ori Screen: pantalla divisoria hecha con PET reciclado, en inglés" width="720" height="1280" loading="lazy"><span class="play"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Ori Screen</span></span></button>
-            <button class="video vid" type="button" data-src="Assets/Redes%20video/_web/ring-great-stories-en-360p.mp4" aria-label="Reproducir el reel Great stories"><img src="Assets/thumbs/ring-great-stories-en-360p-m.webp" alt="Caja de anillo abierta con una oficina adentro: «Where great stories find their space»" width="720" height="1280" loading="lazy"><span class="play"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Great stories</span></span></button>
           </div>
         </div>
-        <div class="dz-panel" role="tabpanel" id="dzp-hosp-reels" aria-labelledby="hosp-reels" tabindex="0" hidden>
-          <div class="dz-ph"><div><h3 id="redes-hosp">Gebesa Hospitality</h3><p class="dz-sec">Hoteles, restaurantes y lobbies</p></div></div>
-          <div class="dz-desc"><p>Voz, reglas visuales, parrilla mensual y reels de @gebesahospitality.</p></div>
+      </article>
+      <article class="dz-story" id="gebesa-usa" aria-labelledby="redes-usa">
+        <header class="dz-story-copy">
+          <div class="dz-ph"><div><h4 id="redes-usa">Gebesa USA</h4><p class="dz-sec">Mobiliario de oficina · Estados Unidos</p></div></div>
+          <div class="dz-desc"><p>Adapté al inglés piezas de producto y reels del showroom para la cuenta de Estados Unidos.</p></div>
+        </header>
+        <div class="dz-story-content" id="dzp-gebesa-usa">
           <div class="dz-wall">
-            <button class="video vid" type="button" data-src="Assets/Redes%20video/_web/grcc-bennet-familia.mp4" aria-label="Reproducir el reel Bennet"><img src="Assets/thumbs/grcc-bennet-familia-m.webp" alt="Silla Bennet de madera oscura con asiento gris sobre fondo claro" width="720" height="1280" loading="lazy"><span class="play"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Bennet</span></span></button>
-            <button class="video vid" type="button" data-src="Assets/Redes%20video/_web/grcc-ferdinand-cafeteria.mp4" data-muted="1" aria-label="Reproducir el reel Ferdinand"><img src="Assets/thumbs/grcc-ferdinand-cafeteria-m.webp" alt="Silla Ferdinand con asiento azul y patas celestes, con flechas de carrusel a los lados" width="720" height="1280" loading="lazy"><span class="play"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Ferdinand</span></span></button>
+          <div class="dz-feature">
+            <button class="video vid" type="button" data-src="Assets/Redes%20video/_web/ring-great-stories-en-360p.mp4" aria-label="Reproducir el reel Great stories"><img src="Assets/thumbs/ring-great-stories-en-360p-m.webp" alt="Caja de anillo abierta con una oficina adentro: «Where great stories find their space»" width="720" height="1280" loading="lazy"><span class="play"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Great stories</span></span></button>
+            <button class="video vid" type="button" data-src="Assets/Redes%20video/_web/ori-screen-en.mp4" aria-label="Reproducir el reel Ori Screen"><img src="Assets/thumbs/ori-screen-en-m.webp" alt="Ori Screen: pantalla divisoria hecha con PET reciclado, en inglés" width="720" height="1280" loading="lazy"><span class="play"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Ori Screen</span></span></button>
+            <button class="video vid" type="button" data-src="Assets/Redes%20video/_web/photoshoot-showroom-ghost-en.mp4" aria-label="Reproducir el reel Photoshoot"><img src="Assets/thumbs/photoshoot-showroom-ghost-en-m.webp" alt="Versión en inglés de la sesión de fotos con el fantasma en el showroom" width="720" height="1280" loading="lazy"><span class="play"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Photoshoot</span></span></button>
+          </div>
+          </div>
+        </div>
+      </article>
+      <article class="dz-story" id="hosp-reels" aria-labelledby="redes-hosp">
+        <header class="dz-story-copy">
+          <div class="dz-ph"><div><h4 id="redes-hosp">Gebesa Hospitality</h4><p class="dz-sec">Hoteles, restaurantes y lobbies</p></div></div>
+          <div class="dz-desc"><p>Definí el tono y las pautas visuales, planeé la parrilla mensual y produje los reels de la cuenta.</p></div>
+        </header>
+        <div class="dz-story-content" id="dzp-hosp-reels">
+          <div class="dz-wall">
+          <div class="dz-feature">
             <button class="video vid" type="button" data-src="Assets/Redes%20video/_web/grcc-alfred-tipografia.mp4" aria-label="Reproducir el reel Silla Alfred"><img src="Assets/thumbs/grcc-alfred-tipografia-m.webp" alt="Banco alto Alfred en terracota y negro sobre letras GRCC en blanco" width="720" height="1280" loading="lazy"><span class="play"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Silla Alfred</span></span></button>
+            <button class="video vid" type="button" data-src="Assets/Redes%20video/_web/grcc-ferdinand-cafeteria.mp4" data-muted="1" aria-label="Reproducir el reel Ferdinand"><img src="Assets/thumbs/grcc-ferdinand-cafeteria-m.webp" alt="Silla Ferdinand con asiento azul y patas celestes, con flechas de carrusel a los lados" width="720" height="1280" loading="lazy"><span class="play"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Ferdinand</span></span></button>
+            <button class="video vid" type="button" data-src="Assets/Redes%20video/_web/fomcore-crea-tu-combo.mp4" aria-label="Reproducir el reel Crea tu combo"><img src="Assets/thumbs/fomcore-crea-tu-combo-m.webp" alt="Piezas de espuma Fomcore de colores formando una flor: «Crea tu combo con Fomcore»" width="720" height="1280" loading="lazy"><span class="play"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Crea tu combo</span></span></button>
+          </div>
+          <div class="dz-strip">
+            <button class="video vid" type="button" data-src="Assets/Redes%20video/_web/grcc-bennet-familia.mp4" aria-label="Reproducir el reel Bennet"><img src="Assets/thumbs/grcc-bennet-familia-m.webp" alt="Silla Bennet de madera oscura con asiento gris sobre fondo claro" width="720" height="1280" loading="lazy"><span class="play"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Bennet</span></span></button>
             <button class="video vid" type="button" data-src="Assets/Redes%20video/_web/activa-tu-recepcion.mp4" aria-label="Reproducir el reel Activa tu recepción"><img src="Assets/thumbs/activa-tu-recepcion-m.webp" alt="Recepción con mostrador de madera, sofás verde menta y cuadros, ya con todas las capas activadas" width="720" height="1280" loading="lazy"><span class="play"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Activa tu recepción</span></span></button>
             <button class="video vid" type="button" data-src="Assets/Redes%20video/_web/grcc-ferdinand-acabados-A.mp4" aria-label="Reproducir el reel Ferdinand"><img src="Assets/thumbs/grcc-ferdinand-acabados-A-m.webp" alt="Silla Ferdinand rosa frente a un muro rojo, con el logo Gebesa x GRC arriba" width="720" height="1280" loading="lazy"><span class="play"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Ferdinand</span></span></button>
-            <button class="video vid" type="button" data-src="Assets/Redes%20video/_web/fomcore-crea-tu-combo.mp4" aria-label="Reproducir el reel Crea tu combo"><img src="Assets/thumbs/fomcore-crea-tu-combo-m.webp" alt="Piezas de espuma Fomcore de colores formando una flor: «Crea tu combo con Fomcore»" width="720" height="1280" loading="lazy"><span class="play"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Crea tu combo</span></span></button>
             <button class="video vid" type="button" data-src="Assets/Redes%20video/_web/fomcore-modular-animacion.mp4" aria-label="Reproducir el reel Modular Fomcore"><img src="Assets/thumbs/fomcore-modular-animacion-m.webp" alt="Animación de módulos de espuma Fomcore en terracota, azul y mostaza" width="720" height="1280" loading="lazy"><span class="play"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Modular Fomcore</span></span></button>
           </div>
+          </div>
         </div>
-        <div class="dz-panel" role="tabpanel" id="dzp-fichas-gebesa" aria-labelledby="fichas-gebesa" tabindex="0" hidden>
-          <div class="dz-ph"><div><h3 id="redes-fichas">Fichas de producto</h3><p class="dz-sec">Showroom de Gebesa en Miami</p></div></div>
-          <div class="dz-desc"><p>Fichas en inglés para el showroom de Miami: contenido, jerarquía y estructura visual.</p></div>
+      </article>
+      <article class="dz-story dz-story--sheets" id="fichas-gebesa" aria-labelledby="redes-fichas">
+        <header class="dz-story-copy">
+          <div class="dz-ph"><div><h4 id="redes-fichas">Fichas para showroom</h4><p class="dz-sec">Gebesa · Miami</p></div></div>
+          <div class="dz-desc"><p>Rediseñé fichas en inglés para que las características y variantes de cada producto se pudieran consultar de un vistazo.</p></div>
+        </header>
+        <div class="dz-story-content" id="dzp-fichas-gebesa">
           <div class="dz-wall">
+          <div class="dz-feature">
             <button class="zoom libre" type="button" data-full="Assets/img/fichas/ficha-stool-antes.jpg" data-cap="Fabrizia Bar Stool · ficha original, antes del rediseño"><img src="Assets/thumbs/ficha-stool-antes-m.webp" alt="Ficha original de Fabrizia Bar Stool con especificaciones, argumentos de venta y accesorios en texto corrido" width="900" height="1389" loading="lazy"><span class="lupa">Antes</span></button>
             <button class="zoom libre" type="button" data-full="Assets/img/fichas/ficha-stool-despues.jpg" data-cap="Fabrizia Bar Stool · ficha rediseñada"><img src="Assets/thumbs/ficha-stool-despues-m.webp" alt="Ficha rediseñada de Fabrizia Bar Stool con imagen grande, altura del asiento, base cromada y reposapiés" width="900" height="1391" loading="lazy"><span class="lupa">Después</span></button>
             <button class="zoom libre" type="button" data-full="Assets/img/fichas/ficha-ori.jpg" data-cap="Ori Screen · ficha final con los acabados Agate Gray y Smoke Gray"><img src="Assets/thumbs/ficha-ori-m.webp" alt="Ficha de Ori Screen con la absorción acústica como apertura y dos renders de acabados lado a lado" width="900" height="1391" loading="lazy"><span class="lupa">Ampliar</span></button>
           </div>
+          </div>
         </div>
-        <div class="dz-panel" role="tabpanel" id="dzp-fumex" aria-labelledby="fumex" tabindex="0" hidden>
-          <div class="dz-ph"><div class="dz-cover"><img src="Assets/thumbs/fumex-cover-c.webp" alt="Portada de Fumex: logotipo sobre una casa con jardín en otoño" width="1308" height="1728" loading="lazy"></div><div><h3 id="h-fumex">Fumex</h3><p class="dz-sec">Fumigaciones de México</p></div></div>
-          <div class="dz-desc"><p>Publicaciones y reels. Guion, grabación y edición de los reels.</p></div>
+      </article>
+      </section>
+      <section class="dz-collection" aria-labelledby="dz-fi01">
+        <h3 class="dz-collection-title" id="dz-fi01">Agencia FI01</h3>
+      <article class="dz-story" id="fumex" aria-labelledby="h-fumex">
+        <header class="dz-story-copy">
+          <div class="dz-ph"><div class="dz-cover"><img src="Assets/thumbs/fumex-cover-c.webp" alt="Portada de Fumex: logotipo sobre una casa con jardín en otoño" width="1308" height="1728" loading="lazy"></div><div><h4 id="h-fumex">Fumex</h4><p class="dz-sec">Fumigaciones de México</p></div></div>
+          <div class="dz-desc"><p>Diseñé publicaciones para hogares y negocios y produje los reels de la marca.</p></div>
+        </header>
+        <div class="dz-story-content" id="dzp-fumex">
           <div class="dz-wall">
-            <button class="zoom" type="button" data-full="Assets/img/diseno/fumex-01.jpg" data-cap="Fumex · publicación para redes"><img src="Assets/thumbs/fumex-01-m.webp" alt="Publicación de Fumex: «Protege a tu familia de plagas»" width="432" height="432" loading="lazy"><span class="lupa">Ampliar</span></button>
+          <div class="dz-feature">
             <button class="zoom" type="button" data-full="Assets/img/diseno/fumex-02.jpg" data-cap="Fumex · publicación para redes"><img src="Assets/thumbs/fumex-02-m.webp" alt="Publicación de Fumex: «Hogar seguro y libre de plagas»" width="432" height="432" loading="lazy"><span class="lupa">Ampliar</span></button>
-            <button class="zoom" type="button" data-full="Assets/img/diseno/fumex-03.jpg" data-cap="Fumex · publicación para redes"><img src="Assets/thumbs/fumex-03-m.webp" alt="Publicación de Fumex para oficinas: «Un ambiente impecable para un trabajo impecable»" width="432" height="432" loading="lazy"><span class="lupa">Ampliar</span></button>
             <button class="zoom" type="button" data-full="Assets/img/diseno/fumex-04.jpg" data-cap="Fumex · publicación para redes"><img src="Assets/thumbs/fumex-04-m.webp" alt="Publicación de Fumex con un hombre frente a una cucaracha gigante: «Despedirse de las plagas es más fácil de lo que piensas»" width="432" height="432" loading="lazy"><span class="lupa">Ampliar</span></button>
+            <button class="zoom" type="button" data-full="Assets/img/diseno/fumex-09.jpg" data-cap="Fumex · publicación para redes"><img src="Assets/thumbs/fumex-09-m.webp" alt="Publicación de Fumex con una cocina industrial: «Tu empresa sin plagas»" width="432" height="432" loading="lazy"><span class="lupa">Ampliar</span></button>
+          </div>
+          <div class="dz-strip">
+            <button class="zoom" type="button" data-full="Assets/img/diseno/fumex-01.jpg" data-cap="Fumex · publicación para redes"><img src="Assets/thumbs/fumex-01-m.webp" alt="Publicación de Fumex: «Protege a tu familia de plagas»" width="432" height="432" loading="lazy"><span class="lupa">Ampliar</span></button>
+            <button class="zoom" type="button" data-full="Assets/img/diseno/fumex-03.jpg" data-cap="Fumex · publicación para redes"><img src="Assets/thumbs/fumex-03-m.webp" alt="Publicación de Fumex para oficinas: «Un ambiente impecable para un trabajo impecable»" width="432" height="432" loading="lazy"><span class="lupa">Ampliar</span></button>
             <button class="zoom" type="button" data-full="Assets/img/diseno/fumex-05.jpg" data-cap="Fumex · publicación para redes"><img src="Assets/thumbs/fumex-05-m.webp" alt="Publicación de Fumex para bodegas: «La protección que tus productos merecen»" width="432" height="432" loading="lazy"><span class="lupa">Ampliar</span></button>
             <button class="zoom" type="button" data-full="Assets/img/diseno/fumex-06.jpg" data-cap="Fumex · publicación para redes"><img src="Assets/thumbs/fumex-06-m.webp" alt="Publicación de Fumex para cocinas: «Encárgate de la cocina, nosotros de los pequeños asuntos»" width="432" height="432" loading="lazy"><span class="lupa">Ampliar</span></button>
             <button class="zoom" type="button" data-full="Assets/img/diseno/fumex-07.jpg" data-cap="Fumex · publicación para redes"><img src="Assets/thumbs/fumex-07-m.webp" alt="Publicación de Fumex sobre control de plagas para restaurantes" width="432" height="432" loading="lazy"><span class="lupa">Ampliar</span></button>
             <button class="zoom" type="button" data-full="Assets/img/diseno/fumex-08.jpg" data-cap="Fumex · publicación para redes"><img src="Assets/thumbs/fumex-08-m.webp" alt="Promoción de Buen Fin de Fumex: 20 % de descuento en el primer servicio y 10 % en el refuerzo" width="432" height="432" loading="lazy"><span class="lupa">Ampliar</span></button>
-            <button class="zoom" type="button" data-full="Assets/img/diseno/fumex-09.jpg" data-cap="Fumex · publicación para redes"><img src="Assets/thumbs/fumex-09-m.webp" alt="Publicación de Fumex con una cocina industrial: «Tu empresa sin plagas»" width="432" height="432" loading="lazy"><span class="lupa">Ampliar</span></button>
             <button class="zoom vert" type="button" data-full="Assets/img/diseno/fumex-reels-01.jpg" data-cap="Fumex · reel"><img src="Assets/thumbs/fumex-reels-01-m.webp" alt="Reel de Fumex: un técnico con playera de la marca presenta la primera recomendación" width="406" height="720" loading="lazy"><span class="lupa">Ampliar</span></button>
             <button class="zoom vert" type="button" data-full="Assets/img/diseno/fumex-reels-02.jpg" data-cap="Fumex · reel"><img src="Assets/thumbs/fumex-reels-02-m.webp" alt="Reel de Fumex con el subtítulo «Sé consciente del entorno que te rodea»" width="406" height="720" loading="lazy"><span class="lupa">Ampliar</span></button>
             <button class="zoom vert" type="button" data-full="Assets/img/diseno/fumex-reels-03.jpg" data-cap="Fumex · reel"><img src="Assets/thumbs/fumex-reels-03-m.webp" alt="Reel de Fumex con recomendaciones para mantener la bodega libre de plagas" width="406" height="720" loading="lazy"><span class="lupa">Ampliar</span></button>
           </div>
+          </div>
         </div>
-        <div class="dz-panel" role="tabpanel" id="dzp-taxid" aria-labelledby="taxid" tabindex="0" hidden>
-          <div class="dz-ph"><div class="dz-cover"><img src="Assets/thumbs/taxid-cover-c.webp" alt="Portada de taxID.mx: logotipo sobre una tableta con gráficas" width="1308" height="1728" loading="lazy"></div><div><h3 id="h-taxid">taxID.mx</h3><p class="dz-sec">Servicios fiscales y papeles de trabajo</p></div></div>
-          <div class="dz-desc"><p>Sitio bilingüe y publicaciones para contadores y empresas.</p></div>
+      </article>
+      <article class="dz-story" id="taxid" aria-labelledby="h-taxid">
+        <header class="dz-story-copy">
+          <div class="dz-ph"><div class="dz-cover"><img src="Assets/thumbs/taxid-cover-c.webp" alt="Portada de taxID.mx: logotipo sobre una tableta con gráficas" width="1308" height="1728" loading="lazy"></div><div><h4 id="h-taxid">taxID.mx</h4><p class="dz-sec">Servicios fiscales y papeles de trabajo</p></div></div>
+          <div class="dz-desc"><p>Diseñé y construí un sitio bilingüe y preparé piezas para comunicar sus servicios fiscales.</p></div>
+        </header>
+        <div class="dz-story-content" id="dzp-taxid">
+          <div class="dz-wall">
+          <div class="dz-feature">
+            <button class="zoom" type="button" data-full="Assets/img/diseno/taxid-01.jpg" data-cap="taxID.mx · publicación para redes"><img src="Assets/thumbs/taxid-01-m.webp" alt="Promoción de taxID.mx: toda la tienda de $60,000 a $11,999" width="480" height="480" loading="lazy"><span class="lupa">Ampliar</span></button>
+            <button class="zoom" type="button" data-full="Assets/img/diseno/taxid-02.jpg" data-cap="taxID.mx · publicación para redes"><img src="Assets/thumbs/taxid-02-m.webp" alt="Invitación de taxID.mx a un webinar: «Tu inversión en Odoo vale la pena»" width="480" height="480" loading="lazy"><span class="lupa">Ampliar</span></button>
+            <button class="zoom" type="button" data-full="Assets/img/diseno/taxid-09.jpg" data-cap="taxID.mx · publicación para redes"><img src="Assets/thumbs/taxid-09-m.webp" alt="Invitación de taxID.mx a un webinar: «¿El SAT te canceló los sellos digitales?»" width="480" height="480" loading="lazy"><span class="lupa">Ampliar</span></button>
+          </div>
+          <div class="dz-strip">
+            <button class="zoom" type="button" data-full="Assets/img/diseno/taxid-03.jpg" data-cap="taxID.mx · publicación para redes"><img src="Assets/thumbs/taxid-03-m.webp" alt="Promoción patria de taxID.mx con una pintura histórica: 15 % de descuento con cupón" width="480" height="480" loading="lazy"><span class="lupa">Ampliar</span></button>
+            <button class="zoom" type="button" data-full="Assets/img/diseno/taxid-04.jpg" data-cap="taxID.mx · publicación para redes"><img src="Assets/thumbs/taxid-04-m.webp" alt="Publicación de taxID.mx sobre papeles de trabajo en Excel y Word para contadores" width="480" height="480" loading="lazy"><span class="lupa">Ampliar</span></button>
+            <button class="zoom" type="button" data-full="Assets/img/diseno/taxid-05.jpg" data-cap="taxID.mx · publicación para redes"><img src="Assets/thumbs/taxid-05-m.webp" alt="Publicación de taxID.mx: «El paquete fiscal más completo»" width="480" height="480" loading="lazy"><span class="lupa">Ampliar</span></button>
+            <button class="zoom" type="button" data-full="Assets/img/diseno/taxid-06.jpg" data-cap="taxID.mx · publicación para redes"><img src="Assets/thumbs/taxid-06-m.webp" alt="Publicación de taxID.mx: «Optimiza tus obligaciones fiscales»" width="480" height="480" loading="lazy"><span class="lupa">Ampliar</span></button>
+            <button class="zoom" type="button" data-full="Assets/img/diseno/taxid-07.jpg" data-cap="taxID.mx · publicación para redes"><img src="Assets/thumbs/taxid-07-m.webp" alt="Publicación de taxID.mx sobre su especialidad en precios de transferencia" width="480" height="480" loading="lazy"><span class="lupa">Ampliar</span></button>
+            <button class="zoom" type="button" data-full="Assets/img/diseno/taxid-08.jpg" data-cap="taxID.mx · publicación para redes"><img src="Assets/thumbs/taxid-08-m.webp" alt="Publicación de taxID.mx sobre la solicitud de saldos a favor de IVA" width="480" height="480" loading="lazy"><span class="lupa">Ampliar</span></button>
+          </div>
+          </div>
           <div class="dz-site"><p class="dz-site-h">Sitio web</p><div class="cab-grid web-solo">
   <article class="file" data-f="fi01" data-desk="Assets/Landings/web/taxid-escritorio.jpg" data-mob="Assets/Landings/web/taxid-movil.jpg" data-site="taxid.mx">
     <span class="file-tab"><b>Sitio bilingüe</b><i>01</i></span>
@@ -2161,63 +2315,77 @@ dialog.lb[open]::backdrop,dialog.ld[open]::backdrop{animation:bd-in .22s ease-ou
     </div>
   </article>
       </div></div>
-          <div class="dz-wall">
-            <button class="zoom" type="button" data-full="Assets/img/diseno/taxid-01.jpg" data-cap="taxID.mx · publicación para redes"><img src="Assets/thumbs/taxid-01-m.webp" alt="Promoción de taxID.mx: toda la tienda de $60,000 a $11,999" width="480" height="480" loading="lazy"><span class="lupa">Ampliar</span></button>
-            <button class="zoom" type="button" data-full="Assets/img/diseno/taxid-02.jpg" data-cap="taxID.mx · publicación para redes"><img src="Assets/thumbs/taxid-02-m.webp" alt="Invitación de taxID.mx a un webinar: «Tu inversión en Odoo vale la pena»" width="480" height="480" loading="lazy"><span class="lupa">Ampliar</span></button>
-            <button class="zoom" type="button" data-full="Assets/img/diseno/taxid-03.jpg" data-cap="taxID.mx · publicación para redes"><img src="Assets/thumbs/taxid-03-m.webp" alt="Promoción patria de taxID.mx con una pintura histórica: 15 % de descuento con cupón" width="480" height="480" loading="lazy"><span class="lupa">Ampliar</span></button>
-            <button class="zoom" type="button" data-full="Assets/img/diseno/taxid-04.jpg" data-cap="taxID.mx · publicación para redes"><img src="Assets/thumbs/taxid-04-m.webp" alt="Publicación de taxID.mx sobre papeles de trabajo en Excel y Word para contadores" width="480" height="480" loading="lazy"><span class="lupa">Ampliar</span></button>
-            <button class="zoom" type="button" data-full="Assets/img/diseno/taxid-05.jpg" data-cap="taxID.mx · publicación para redes"><img src="Assets/thumbs/taxid-05-m.webp" alt="Publicación de taxID.mx: «El paquete fiscal más completo»" width="480" height="480" loading="lazy"><span class="lupa">Ampliar</span></button>
-            <button class="zoom" type="button" data-full="Assets/img/diseno/taxid-06.jpg" data-cap="taxID.mx · publicación para redes"><img src="Assets/thumbs/taxid-06-m.webp" alt="Publicación de taxID.mx: «Optimiza tus obligaciones fiscales»" width="480" height="480" loading="lazy"><span class="lupa">Ampliar</span></button>
-            <button class="zoom" type="button" data-full="Assets/img/diseno/taxid-07.jpg" data-cap="taxID.mx · publicación para redes"><img src="Assets/thumbs/taxid-07-m.webp" alt="Publicación de taxID.mx sobre su especialidad en precios de transferencia" width="480" height="480" loading="lazy"><span class="lupa">Ampliar</span></button>
-            <button class="zoom" type="button" data-full="Assets/img/diseno/taxid-08.jpg" data-cap="taxID.mx · publicación para redes"><img src="Assets/thumbs/taxid-08-m.webp" alt="Publicación de taxID.mx sobre la solicitud de saldos a favor de IVA" width="480" height="480" loading="lazy"><span class="lupa">Ampliar</span></button>
-            <button class="zoom" type="button" data-full="Assets/img/diseno/taxid-09.jpg" data-cap="taxID.mx · publicación para redes"><img src="Assets/thumbs/taxid-09-m.webp" alt="Invitación de taxID.mx a un webinar: «¿El SAT te canceló los sellos digitales?»" width="480" height="480" loading="lazy"><span class="lupa">Ampliar</span></button>
-          </div>
         </div>
-        <div class="dz-panel" role="tabpanel" id="dzp-mexhealth" aria-labelledby="mexhealth" tabindex="0" hidden>
-          <div class="dz-ph"><div class="dz-cover"><img src="Assets/thumbs/mexhealth-cover-c.webp" alt="Portada de Mexhealth: logotipo sobre una sala de espera clínica" width="1308" height="1728" loading="lazy"></div><div><h3 id="h-mexhealth">Mexhealth</h3><p class="dz-sec">Gastos médicos menores para empresas</p></div></div>
-          <div class="dz-desc"><p>Publicaciones sobre salud y beneficios para equipos de trabajo.</p></div>
+      </article>
+      <article class="dz-story" id="mexhealth" aria-labelledby="h-mexhealth">
+        <header class="dz-story-copy">
+          <div class="dz-ph"><div class="dz-cover"><img src="Assets/thumbs/mexhealth-cover-c.webp" alt="Portada de Mexhealth: logotipo sobre una sala de espera clínica" width="1308" height="1728" loading="lazy"></div><div><h4 id="h-mexhealth">Mexhealth</h4><p class="dz-sec">Gastos médicos menores para empresas</p></div></div>
+          <div class="dz-desc"><p>Diseñé piezas para explicar los servicios de salud y los beneficios para equipos de trabajo.</p></div>
+        </header>
+        <div class="dz-story-content" id="dzp-mexhealth">
           <div class="dz-wall">
-            <button class="zoom" type="button" data-full="Assets/img/diseno/mexhealth-01.jpg" data-cap="Mexhealth · publicación para redes"><img src="Assets/thumbs/mexhealth-01-m.webp" alt="Publicación de Mexhealth: «Salud para tu empresa sin romper el presupuesto»" width="480" height="480" loading="lazy"><span class="lupa">Ampliar</span></button>
+          <div class="dz-feature">
             <button class="zoom" type="button" data-full="Assets/img/diseno/mexhealth-02.jpg" data-cap="Mexhealth · publicación para redes"><img src="Assets/thumbs/mexhealth-02-m.webp" alt="Publicación de Mexhealth: «¿Cansado de pagar más por menos beneficios?»" width="480" height="480" loading="lazy"><span class="lupa">Ampliar</span></button>
-            <button class="zoom" type="button" data-full="Assets/img/diseno/mexhealth-03.jpg" data-cap="Mexhealth · publicación para redes"><img src="Assets/thumbs/mexhealth-03-m.webp" alt="Publicación de Mexhealth sobre consultas gratis e ilimitadas" width="480" height="480" loading="lazy"><span class="lupa">Ampliar</span></button>
             <button class="zoom" type="button" data-full="Assets/img/diseno/mexhealth-04.jpg" data-cap="Mexhealth · publicación para redes"><img src="Assets/thumbs/mexhealth-04-m.webp" alt="Publicación de Mexhealth con un corazón rojo: «El bienestar de tu equipo, ahora es tu poder»" width="480" height="480" loading="lazy"><span class="lupa">Ampliar</span></button>
+            <button class="zoom" type="button" data-full="Assets/img/diseno/mexhealth-07.jpg" data-cap="Mexhealth · publicación para redes"><img src="Assets/thumbs/mexhealth-07-m.webp" alt="Publicación de Mexhealth con un médico y la lista de especialidades: consultas de primer contacto sin costo" width="480" height="480" loading="lazy"><span class="lupa">Ampliar</span></button>
+          </div>
+          <div class="dz-strip">
+            <button class="zoom" type="button" data-full="Assets/img/diseno/mexhealth-01.jpg" data-cap="Mexhealth · publicación para redes"><img src="Assets/thumbs/mexhealth-01-m.webp" alt="Publicación de Mexhealth: «Salud para tu empresa sin romper el presupuesto»" width="480" height="480" loading="lazy"><span class="lupa">Ampliar</span></button>
+            <button class="zoom" type="button" data-full="Assets/img/diseno/mexhealth-03.jpg" data-cap="Mexhealth · publicación para redes"><img src="Assets/thumbs/mexhealth-03-m.webp" alt="Publicación de Mexhealth sobre consultas gratis e ilimitadas" width="480" height="480" loading="lazy"><span class="lupa">Ampliar</span></button>
             <button class="zoom" type="button" data-full="Assets/img/diseno/mexhealth-05.jpg" data-cap="Mexhealth · publicación para redes"><img src="Assets/thumbs/mexhealth-05-m.webp" alt="Publicación de Mexhealth sobre diagnóstico y prevención para equipos de trabajo" width="480" height="480" loading="lazy"><span class="lupa">Ampliar</span></button>
             <button class="zoom" type="button" data-full="Assets/img/diseno/mexhealth-06.jpg" data-cap="Mexhealth · publicación para redes"><img src="Assets/thumbs/mexhealth-06-m.webp" alt="Publicación de Mexhealth: «Beneficios que retienen talento»" width="480" height="480" loading="lazy"><span class="lupa">Ampliar</span></button>
-            <button class="zoom" type="button" data-full="Assets/img/diseno/mexhealth-07.jpg" data-cap="Mexhealth · publicación para redes"><img src="Assets/thumbs/mexhealth-07-m.webp" alt="Publicación de Mexhealth con un médico y la lista de especialidades: consultas de primer contacto sin costo" width="480" height="480" loading="lazy"><span class="lupa">Ampliar</span></button>
             <button class="zoom" type="button" data-full="Assets/img/diseno/mexhealth-08.jpg" data-cap="Mexhealth · publicación para redes"><img src="Assets/thumbs/mexhealth-08-m.webp" alt="Publicación de Mexhealth con una reunión de trabajo: «Bienestar integral para todo tu equipo»" width="480" height="480" loading="lazy"><span class="lupa">Ampliar</span></button>
             <button class="zoom" type="button" data-full="Assets/img/diseno/mexhealth-09.jpg" data-cap="Mexhealth · publicación para redes"><img src="Assets/thumbs/mexhealth-09-m.webp" alt="Publicación de Mexhealth: «Todo lo que tu equipo necesita para estar saludable»" width="480" height="480" loading="lazy"><span class="lupa">Ampliar</span></button>
           </div>
-        </div>
-        <div class="dz-panel" role="tabpanel" id="dzp-uva-viva" aria-labelledby="uva-viva" tabindex="0" hidden>
-          <div class="dz-ph"><div class="dz-cover"><img src="Assets/thumbs/uvaviva-cover-c.webp" alt="Portada de Uva Viva: logotipo y lema «Viajes enológicos con sentido» sobre copas de vino" width="1272" height="1176" loading="lazy"></div><div><h3 id="h-uva-viva">Uva Viva</h3><p class="dz-sec">Viajes enológicos</p></div></div>
-          <div class="dz-desc"><p>Serie navideña de vinos y maridajes.</p></div>
-          <div class="dz-wall">
-            <button class="zoom" type="button" data-full="Assets/img/diseno/uvaviva-02.jpg" data-cap="Uva Viva · serie navideña"><img src="Assets/thumbs/uvaviva-02-m.webp" alt="Publicación navideña de Uva Viva con notas de cata de un vino Monte Xanic" width="475" height="477" loading="lazy"><span class="lupa">Ampliar</span></button>
-            <button class="zoom" type="button" data-full="Assets/img/diseno/uvaviva-03.jpg" data-cap="Uva Viva · serie navideña"><img src="Assets/thumbs/uvaviva-03-m.webp" alt="Publicación navideña de Uva Viva con notas de cata del Casa Madero 3V" width="475" height="477" loading="lazy"><span class="lupa">Ampliar</span></button>
-            <button class="zoom" type="button" data-full="Assets/img/diseno/uvaviva-04.jpg" data-cap="Uva Viva · serie navideña"><img src="Assets/thumbs/uvaviva-04-m.webp" alt="Publicación navideña de Uva Viva con un Monte Xanic Cabernet y regalos" width="475" height="477" loading="lazy"><span class="lupa">Ampliar</span></button>
-            <button class="zoom" type="button" data-full="Assets/img/diseno/uvaviva-05.jpg" data-cap="Uva Viva · serie navideña"><img src="Assets/thumbs/uvaviva-05-m.webp" alt="Publicación de Uva Viva: vinos para regalar esta temporada navideña" width="475" height="477" loading="lazy"><span class="lupa">Ampliar</span></button>
-            <button class="zoom" type="button" data-full="Assets/img/diseno/uvaviva-06.jpg" data-cap="Uva Viva · serie navideña"><img src="Assets/thumbs/uvaviva-06-m.webp" alt="Publicación de Uva Viva sobre vinos blancos y los quesos que los acompañan" width="475" height="477" loading="lazy"><span class="lupa">Ampliar</span></button>
           </div>
         </div>
-        <div class="dz-panel" role="tabpanel" id="dzp-higareda" aria-labelledby="higareda" tabindex="0" hidden>
-          <div class="dz-banner"><img src="Assets/img/diseno/higareda-cover.jpg" alt="Logotipo de Eduardo Higareda sobre fondo negro" width="1400" height="243" loading="lazy"></div>
-          <div class="dz-ph"><div><h3 id="h-higareda">Eduardo Higareda</h3><p class="dz-sec">Desarrollo personal</p></div></div>
-          <div class="dz-desc"><p>Eventos, talleres y mensajes en formato vertical.</p></div>
+      </article>
+      <article class="dz-story" id="uva-viva" aria-labelledby="h-uva-viva">
+        <header class="dz-story-copy">
+          <div class="dz-ph"><div class="dz-cover"><img src="Assets/thumbs/uvaviva-cover-c.webp" alt="Portada de Uva Viva: logotipo y lema «Viajes enológicos con sentido» sobre copas de vino" width="1272" height="1176" loading="lazy"></div><div><h4 id="h-uva-viva">Uva Viva</h4><p class="dz-sec">Viajes enológicos</p></div></div>
+          <div class="dz-desc"><p>Diseñé una serie navideña sobre vinos, regalos y maridajes.</p></div>
+        </header>
+        <div class="dz-story-content" id="dzp-uva-viva">
           <div class="dz-wall">
+          <div class="dz-feature">
+            <button class="zoom" type="button" data-full="Assets/img/diseno/uvaviva-04.jpg" data-cap="Uva Viva · serie navideña"><img src="Assets/thumbs/uvaviva-04-m.webp" alt="Publicación navideña de Uva Viva con un Monte Xanic Cabernet y regalos" width="475" height="477" loading="lazy"><span class="lupa">Ampliar</span></button>
+            <button class="zoom" type="button" data-full="Assets/img/diseno/uvaviva-02.jpg" data-cap="Uva Viva · serie navideña"><img src="Assets/thumbs/uvaviva-02-m.webp" alt="Publicación navideña de Uva Viva con notas de cata de un vino Monte Xanic" width="475" height="477" loading="lazy"><span class="lupa">Ampliar</span></button>
+            <button class="zoom" type="button" data-full="Assets/img/diseno/uvaviva-06.jpg" data-cap="Uva Viva · serie navideña"><img src="Assets/thumbs/uvaviva-06-m.webp" alt="Publicación de Uva Viva sobre vinos blancos y los quesos que los acompañan" width="475" height="477" loading="lazy"><span class="lupa">Ampliar</span></button>
+          </div>
+          <div class="dz-strip">
+            <button class="zoom" type="button" data-full="Assets/img/diseno/uvaviva-03.jpg" data-cap="Uva Viva · serie navideña"><img src="Assets/thumbs/uvaviva-03-m.webp" alt="Publicación navideña de Uva Viva con notas de cata del Casa Madero 3V" width="475" height="477" loading="lazy"><span class="lupa">Ampliar</span></button>
+            <button class="zoom" type="button" data-full="Assets/img/diseno/uvaviva-05.jpg" data-cap="Uva Viva · serie navideña"><img src="Assets/thumbs/uvaviva-05-m.webp" alt="Publicación de Uva Viva: vinos para regalar esta temporada navideña" width="475" height="477" loading="lazy"><span class="lupa">Ampliar</span></button>
+          </div>
+          </div>
+        </div>
+      </article>
+      <article class="dz-story" id="higareda" aria-labelledby="h-higareda">
+        <header class="dz-story-copy">
+          <div class="dz-banner"><img src="Assets/img/diseno/higareda-cover.jpg" alt="Logotipo de Eduardo Higareda sobre fondo negro" width="1400" height="243" loading="lazy"></div>
+          <div class="dz-ph"><div><h4 id="h-higareda">Eduardo Higareda</h4><p class="dz-sec">Desarrollo personal</p></div></div>
+          <div class="dz-desc"><p>Diseñé piezas para difundir eventos, talleres y viajes en redes sociales.</p></div>
+        </header>
+        <div class="dz-story-content" id="dzp-higareda">
+          <div class="dz-wall">
+          <div class="dz-feature">
             <button class="zoom" type="button" data-full="Assets/img/diseno/higareda-01.jpg" data-cap="Eduardo Higareda · publicación para redes"><img src="Assets/thumbs/higareda-01-m.webp" alt="Evento de Eduardo Higareda: caminata sobre fuego en Guadalajara, 1 de diciembre de 2024" width="600" height="600" loading="lazy"><span class="lupa">Ampliar</span></button>
             <button class="zoom" type="button" data-full="Assets/img/diseno/higareda-02.jpg" data-cap="Eduardo Higareda · publicación para redes"><img src="Assets/thumbs/higareda-02-m.webp" alt="Taller gratuito en línea de Eduardo Higareda: «Despierta tu alma invencible», 4 de julio de 2024" width="600" height="600" loading="lazy"><span class="lupa">Ampliar</span></button>
             <button class="zoom" type="button" data-full="Assets/img/diseno/higareda-03.jpg" data-cap="Eduardo Higareda · publicación para redes"><img src="Assets/thumbs/higareda-03-m.webp" alt="Viaje holístico a Colombia de Eduardo Higareda: Cartagena, Medellín y Bogotá, del 3 al 13 de mayo de 2025" width="600" height="600" loading="lazy"><span class="lupa">Ampliar</span></button>
+          </div>
+          <div class="dz-strip">
             <button class="zoom vert" type="button" data-full="Assets/img/diseno/higareda-04.jpg" data-cap="Eduardo Higareda · formato vertical"><img src="Assets/thumbs/higareda-04-m.webp" alt="Pieza vertical de Eduardo Higareda: «Logra tus metas en Cuaresma»" width="432" height="768" loading="lazy"><span class="lupa">Ampliar</span></button>
             <button class="zoom vert" type="button" data-full="Assets/img/diseno/higareda-05.jpg" data-cap="Eduardo Higareda · formato vertical"><img src="Assets/thumbs/higareda-05-m.webp" alt="Pieza vertical de Eduardo Higareda: «¿No te rinde el dinero?»" width="432" height="768" loading="lazy"><span class="lupa">Ampliar</span></button>
             <button class="zoom vert" type="button" data-full="Assets/img/diseno/higareda-06.jpg" data-cap="Eduardo Higareda · formato vertical"><img src="Assets/thumbs/higareda-06-m.webp" alt="Pieza vertical de Eduardo Higareda: «Toda enfermedad tiene un origen emocional no sanado»" width="432" height="768" loading="lazy"><span class="lupa">Ampliar</span></button>
             <button class="zoom vert" type="button" data-full="Assets/img/diseno/higareda-07.jpg" data-cap="Eduardo Higareda · formato vertical"><img src="Assets/thumbs/higareda-07-m.webp" alt="Pieza vertical de Eduardo Higareda: «Invierte desde cero con tu propósito»" width="432" height="768" loading="lazy"><span class="lupa">Ampliar</span></button>
           </div>
+          </div>
         </div>
-      </div>
-    </section>
+      </article>
+      </section>
+    </div>
 
     <section class="dz-web" id="landings" aria-labelledby="h-landings">
-      <div class="dz-web-h"><h3 id="h-landings">Diseño web y estrategia UX</h3><p class="dz-sec">Gebesa, FI01 y un proyecto independiente</p><p>Sitios y landings que diseñé y construí en FI01, y las páginas de gebesa.com cuya estructura, textos y recorrido defino hoy para el equipo de UI.</p></div>
+      <div class="dz-web-h"><h3 id="h-landings">Diseño web y UX</h3><p class="dz-sec">Gebesa, FI01 y un proyecto independiente</p><p>En FI01 diseñé y construí sitios y páginas de campaña. Para Gebesa, definí la estructura, los textos y el recorrido hacia la cotización en colaboración con el equipo de UI.</p></div>
     <ol class="steps" aria-label="Cómo trabajo una página">
       <li><b>Objetivo y público</b></li>
       <li><b>Estructura y recorrido</b></li>
@@ -2339,6 +2507,13 @@ dialog.lb[open]::backdrop,dialog.ld[open]::backdrop{animation:bd-in .22s ease-ou
     </div>
 
     <nav class="pager" aria-label="Más proyectos"><a href="#dealers-meeting-my26"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Dealers Meeting</a><a href="#audiovisual">Siguiente: Audiovisual <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></nav>
+    <dialog class="dz-player" aria-labelledby="dz-player-title">
+      <div class="dz-player-head">
+        <h3 id="dz-player-title">Video</h3>
+        <form method="dialog"><button class="dz-player-close" type="submit" autofocus aria-label="Cerrar video">×</button></form>
+      </div>
+      <video controls playsinline preload="metadata"></video>
+    </dialog>
 </section>
 
   <!-- ===== Audiovisual y 3D ===== -->
@@ -2425,6 +2600,218 @@ dialog.lb[open]::backdrop,dialog.ld[open]::backdrop{animation:bd-in .22s ease-ou
   <footer>Michelle Pérez Heredia · Gómez Palacio, Durango</footer>
 </main>
 
+<dialog class="deck" id="deck" aria-label="Presentación del portafolio">
+  <div class="deck-in">
+    <div class="deck-bar">
+      <span class="deck-count" aria-live="polite">01 / 21</span>
+      <span class="deck-prog" aria-hidden="true"><i></i></span>
+      <button type="button" class="deck-x">Cerrar</button>
+    </div>
+    <div class="deck-stage">
+      <section class="slide s-cover" aria-label="1 / 21">
+        <div class="s-txt">
+          <p class="s-tag">Portafolio 2027</p>
+          <h2>Michelle Pérez Heredia</h2>
+          <p class="s-sub">Estrategia de contenido y comunicación de marca</p>
+          <p class="s-lead">Planeo campañas, produzco contenidos y uso los datos para decidir qué ajustar.</p>
+        </div>
+        <figure class="s-vis s-portrait"><img src="Assets/img/retrato-michelle-portafolio-2027.png" alt="Retrato de Michelle Pérez Heredia" loading="lazy"></figure>
+      </section>
+      <section class="slide s-profile" aria-label="2 / 21" hidden>
+        <div class="s-txt">
+          <p class="s-k">Perfil</p>
+          <h2>Sobre mí</h2>
+          <p class="s-lead">Crecí en Gómez Palacio, Durango, y estudié Comunicación y Animación y Efectos Visuales al mismo tiempo. En el marketing encontré una forma de combinar la producción de contenidos con el análisis de datos.</p>
+        </div>
+        <div class="s-side">
+          <ul class="s-facts"><li>Más de tres años en marketing digital</li><li>Español nativo</li><li>Inglés B2</li></ul>
+          <p class="s-k">Trayectoria</p>
+          <p class="s-path">Gebesa <i aria-hidden="true">·</i> Elite Bike <i aria-hidden="true">·</i> FI01 <i aria-hidden="true">·</i> Amber Studios</p>
+        </div>
+      </section>
+      <section class="slide s-full s-areas" aria-label="3 / 21" hidden>
+        <div class="s-txt"><h2>Áreas de trabajo</h2></div>
+        <ul class="s-grid"><li class="do-vino"><svg class="s-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 100-18 9 9 0 000 18z"/><path d="M15.5 8.5l-2 5-5 2 2-5 5-2z"/></svg><span>Estrategia de contenido y marca</span></li><li class="do-rosa"><svg class="s-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4a1 1 0 001 1h3l6 4V5L7 9H4a1 1 0 00-1 1z"/><path d="M17 8a5 5 0 010 8"/></svg><span>Campañas, lanzamientos y eventos</span></li><li class="do-arena"><svg class="s-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Pauta digital, medición y CRM</span></li><li class="do-blanco"><svg class="s-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg><span>Diseño web y materiales comerciales</span></li><li class="do-arena"><svg class="s-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="14" height="14" rx="2"/><path d="M17 10l4-2v8l-4-2"/></svg><span>Producción audiovisual</span></li><li class="do-rosa"><svg class="s-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><path d="M12 8l1.2 2.8L16 12l-2.8 1.2L12 16l-1.2-2.8L8 12l2.8-1.2L12 8z"/></svg><span>Gestión de proyectos e IA</span></li></ul>
+      </section>
+      <section class="slide " aria-label="4 / 21" hidden>
+        <div class="s-txt">
+          <p class="s-k">Gebesa</p>
+          <h2>Casos de éxito para ventas</h2>
+          <p>Definí un proceso para documentar instalaciones terminadas y convertirlas en referencias que el equipo comercial pudiera compartir con prospectos.</p>
+          <p class="s-hl">El testimonial de Ciudad Judicial se utilizó como apoyo comercial con cuatro instituciones públicas.</p>
+          <p class="s-cap">Avances en procesos donde se usó el testimonial</p>
+          <ul class="s-data two"><li><b>$5,542,280 MXN</b><span>Negocio cerrado con la Fiscalía General de la República</span></li><li><b>$4,000,000 MXN</b><span>Oportunidad con el Poder Judicial de Nayarit</span></li></ul>
+          <a class="s-link" href="#casos">Ver caso completo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <figure class="s-vis"><img src="Assets/img/casos/casos-portada.jpg" alt="" loading="lazy"></figure>
+      </section>
+      <section class="slide " aria-label="5 / 21" hidden>
+        <div class="s-txt">
+          <p class="s-k">Colección italiana · Gebesa</p>
+          <h2>Flora, Velia y Celio</h2>
+          <p>Implementé la comunicación del lanzamiento y redacté los textos de redes sociales, correos, catálogo y My Resource Library.</p>
+          <p class="s-hl">Lanzamiento en México y Estados Unidos.</p>
+          <p class="s-cap">Dirección creativa de Diana Moreno.</p>
+          <a class="s-link" href="#sillas-v2">Ver caso completo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="s-vis two"><figure><img src="Assets/img/sillas/sillas-familia.jpg" alt="" loading="lazy" style="object-position:78% center"></figure><figure><img src="Assets/img/sillas/sillas-flora-post.jpg" alt="Publicación de lanzamiento de Flora con la frase La bella vita, at work" loading="lazy"></figure></div>
+      </section>
+      <section class="slide " aria-label="6 / 21" hidden>
+        <div class="s-txt">
+          <p class="s-k">Gebesa</p>
+          <h2>Vertex y Pebble</h2>
+          <p>Diseñé una secuencia de correos que revelaba los sillones por etapas, desde los detalles hasta la presentación completa.</p>
+          <p class="s-hl">Desarrollé un flujo propio para generar el HTML de envío y preparar enlaces con UTM.</p>
+          <p class="s-cap"><b>Audiencia</b> Representantes y distribuidores en Estados Unidos</p>
+          <a class="s-link" href="#mailings">Ver caso completo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="s-vis stack"><figure><img src="Assets/img/mailings/vp-teaser-1-th.jpg" alt="Primera pantalla del Teaser 1: titular New forms. Fresh possibilities. y un acercamiento a la pata de madera del sillón Vertex en tela clara" loading="lazy" style="object-position:top"></figure><figure><img src="Assets/img/mailings/vp-portada.jpg?v=3" alt="Inicio del correo de lanzamiento: Introducing Vertex and Pebble, lounge seating, con los sillones verdes en una sala" loading="lazy"></figure></div>
+      </section>
+      <section class="slide " aria-label="7 / 21" hidden>
+        <div class="s-txt">
+          <p class="s-k">Elite Bike</p>
+          <h2>Scott Sale</h2>
+          <p>La campaña aprovechó la temporada de Hot Sale para impulsar la venta de bicicletas seleccionadas en México.</p>
+          <ul class="s-data"><li><b>49</b><span>bicicletas vendidas con ticket</span></li><li><b>$2,186,050 MXN</b><span>en ventas registradas por distribuidores</span></li><li><b>9.78×</b><span>de ROAS de venta directa</span></li></ul>
+          <p class="s-note">El ROAS se calculó con ocho ventas directas atribuidas a pauta en HubSpot. Los $2,186,050 MXN corresponden a las ventas registradas durante la campaña.</p>
+          <a class="s-link" href="#scott">Ver caso completo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <figure class="s-vis"><img src="Assets/img/scott/scott-lanzamiento.jpg" alt="" loading="lazy" style="object-fit:contain;background:#fff"></figure>
+      </section>
+      <section class="slide " aria-label="8 / 21" hidden>
+        <div class="s-txt">
+          <p class="s-k">Gebesa</p>
+          <h2>Captación y rentabilidad con Google Ads</h2>
+          <p>Relacioné la inversión publicitaria con los negocios registrados en el CRM para evaluar la captación y la rentabilidad.</p>
+          <ul class="s-data"><li><b>99 → 216</b><span>leads mensuales</span></li><li><b>−27 %</b><span>en costo por lead</span></li><li><b>$2.18</b><span>de retorno estimado por cada $1 invertido</span></li></ul>
+          <p class="s-note">Junio a diciembre frente a enero a mayo de 2026, con diciembre al día 22. La estimación de retorno usa un margen del 15 %.</p>
+          <a class="s-link" href="#google-ads">Ver caso completo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <figure class="s-vis s-chart"><svg viewBox="-50 0 900 600" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+        <rect x="-50" y="0" width="900" height="600" rx="12" fill="#fff"/>
+        <g font-size="19" font-weight="700" fill="#5b5555"><rect x="60" y="48" width="18" height="18" rx="4" fill="#ded9d2"/><text x="88" y="63">Enero a mayo</text><rect x="268" y="48" width="18" height="18" rx="4" fill="#913d48"/><text x="296" y="63">Junio a diciembre</text></g>
+        <line x1="60" y1="470" x2="740" y2="470" stroke="#d8d1ca" stroke-width="2"/>
+        <g font-weight="800" font-size="26" fill="#17171c">
+          <rect x="80" y="332" width="70" height="138" rx="6" fill="#ded9d2"/><text x="115" y="318" text-anchor="middle">99</text>
+          <rect x="170" y="170" width="70" height="300" rx="6" fill="#913d48"/><text x="205" y="156" text-anchor="middle">216</text>
+          <rect x="340" y="230" width="70" height="240" rx="6" fill="#ded9d2"/><text x="375" y="216" text-anchor="middle">Base</text>
+          <rect x="430" y="295" width="70" height="175" rx="6" fill="#913d48"/><text x="465" y="281" text-anchor="middle">−27 %</text>
+          <rect x="600" y="231" width="70" height="239" rx="6" fill="#ded9d2"/><text x="635" y="217" text-anchor="middle">$1.74</text>
+          <rect x="690" y="170" width="40" height="300" rx="6" fill="#913d48"/><text x="710" y="156" text-anchor="middle">$2.18</text>
+        </g>
+        <g font-size="20" font-weight="700" fill="#17171c" text-anchor="middle"><text x="160" y="512">Leads al mes</text><text x="420" y="512">Costo por lead</text><text x="665" y="512">Retorno por $1 invertido</text></g>
+        <text x="60" y="566" font-size="17" fill="#5b5555">Promedio mensual · Gebesa Mueble de oficina y Hospitality</text>
+      </svg></figure>
+      </section>
+      <section class="slide " aria-label="9 / 21" hidden>
+        <div class="s-txt">
+          <p class="s-k">Gebesa</p>
+          <h2>Punto de Encuentro Guadalajara</h2>
+          <p>Coordiné la convocatoria, el programa y la comunicación de la apertura formal del showroom para vincular a Gebesa con profesionales del sector.</p>
+          <ul class="s-data"><li><b>408,538</b><span>impresiones registradas en Facebook y LinkedIn</span></li><li><b>12,080</b><span>vistas de la nota en Imagen Radio</span></li><li><b>1,104</b><span>clics en la publicación de Gebesa en LinkedIn</span></li></ul>
+          <a class="s-link" href="#gdl">Ver caso completo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <figure class="s-vis"><img src="Assets/gdl/showroom-1.jpg" alt="Fachada iluminada del showroom de Gebesa en Guadalajara" loading="lazy"></figure>
+      </section>
+      <section class="slide " aria-label="10 / 21" hidden>
+        <div class="s-txt">
+          <p class="s-k">Elite Bike</p>
+          <h2>Dealers Meeting</h2>
+          <p>Diseñé las presentaciones de producto y participé en la convocatoria y logística del encuentro para distribuidores.</p>
+          <ul class="s-chips"><li>Torreón, Coahuila</li><li>Evento en 2025</li><li>Presentación de la temporada 2026</li></ul>
+          <a class="s-link" href="#dealers-meeting-my26">Ver caso completo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <figure class="s-vis"><img src="Assets/img/eventos/dealers-meeting-my26.jpg" alt="Fotograma del video del Dealers Meeting MY26 de Elite Bike México" loading="lazy"><figcaption>Fotograma del video oficial de Elite Bike México</figcaption></figure>
+      </section>
+      <section class="slide s-art" aria-label="11 / 21" hidden>
+        <div class="s-txt">
+          <p class="s-k">FI01 · Diseño para redes</p>
+          <h2>Fumex</h2>
+          <p>Diseñé publicaciones para comunicar servicios de fumigación a hogares y negocios.</p>
+        </div>
+        <div class="s-arts"><figure><img src="Assets/thumbs/fumex-02-m.webp" alt="Publicación de Fumex: «Hogar seguro y libre de plagas»" loading="lazy"></figure><figure><img src="Assets/thumbs/fumex-04-m.webp" alt="Publicación de Fumex con un hombre frente a una cucaracha gigante: «Despedirse de las plagas es más fácil de lo que piensas»" loading="lazy"></figure></div>
+      </section>
+      <section class="slide s-art" aria-label="12 / 21" hidden>
+        <div class="s-txt">
+          <p class="s-k">FI01 · Diseño gráfico y web</p>
+          <h2>taxID.mx</h2>
+          <p>Diseñé piezas para promocionar servicios fiscales y convocar a webinars. También diseñé y construí el sitio bilingüe.</p>
+        </div>
+        <div class="s-arts mix"><figure><img src="Assets/thumbs/taxid-01-m.webp" alt="Promoción de taxID.mx: toda la tienda de $60,000 a $11,999" loading="lazy"></figure><figure><img src="Assets/thumbs/taxid-02-m.webp" alt="Invitación de taxID.mx a un webinar: «Tu inversión en Odoo vale la pena»" loading="lazy"></figure><figure class="wide"><img src="Assets/Landings/web/taxid-portada.jpg" alt="Portada con el titular «Nuestro compromiso» y una opción para cambiar a inglés" loading="lazy"><figcaption>Sitio bilingüe</figcaption></figure></div>
+      </section>
+      <section class="slide s-art" aria-label="13 / 21" hidden>
+        <div class="s-txt">
+          <p class="s-k">FI01 · Diseño para redes</p>
+          <h2>Mexhealth</h2>
+          <p>Diseñé publicaciones para explicar servicios de salud y beneficios para equipos de trabajo.</p>
+        </div>
+        <div class="s-arts"><figure><img src="Assets/thumbs/mexhealth-02-m.webp" alt="Publicación de Mexhealth: «¿Cansado de pagar más por menos beneficios?»" loading="lazy"></figure><figure><img src="Assets/thumbs/mexhealth-04-m.webp" alt="Publicación de Mexhealth con un corazón rojo: «El bienestar de tu equipo, ahora es tu poder»" loading="lazy"></figure></div>
+      </section>
+      <section class="slide s-art" aria-label="14 / 21" hidden>
+        <div class="s-txt">
+          <p class="s-k">FI01 · Contenido de temporada</p>
+          <h2>Uva Viva</h2>
+          <p>Diseñé una serie navideña sobre vinos, regalos y maridajes.</p>
+        </div>
+        <div class="s-arts"><figure><img src="Assets/thumbs/uvaviva-04-m.webp" alt="Publicación navideña de Uva Viva con un Monte Xanic Cabernet y regalos" loading="lazy"></figure><figure><img src="Assets/thumbs/uvaviva-06-m.webp" alt="Publicación de Uva Viva sobre vinos blancos y los quesos que los acompañan" loading="lazy"></figure></div>
+      </section>
+      <section class="slide s-art" aria-label="15 / 21" hidden>
+        <div class="s-txt">
+          <p class="s-k">FI01 · Comunicación de eventos</p>
+          <h2>Eduardo Higareda</h2>
+          <p>Diseñé piezas para difundir eventos presenciales y talleres en línea.</p>
+        </div>
+        <div class="s-arts"><figure><img src="Assets/thumbs/higareda-01-m.webp" alt="Evento de Eduardo Higareda: caminata sobre fuego en Guadalajara, 1 de diciembre de 2024" loading="lazy"></figure><figure><img src="Assets/thumbs/higareda-02-m.webp" alt="Taller gratuito en línea de Eduardo Higareda: «Despierta tu alma invencible», 4 de julio de 2024" loading="lazy"></figure></div>
+      </section>
+      <section class="slide s-art" aria-label="16 / 21" hidden>
+        <div class="s-txt">
+          <p class="s-k">Gebesa · Material comercial</p>
+          <h2>Fichas de producto</h2>
+          <p>Rediseñé fichas en inglés para el showroom de Miami, con una jerarquía que permite consultar las características y variantes de cada producto de un vistazo.</p>
+        </div>
+        <div class="s-arts tall fichas"><figure><img src="Assets/thumbs/ficha-stool-antes-m.webp" alt="Ficha original de Fabrizia Bar Stool con especificaciones, argumentos de venta y accesorios en texto corrido" loading="lazy"><figcaption>Antes</figcaption></figure><figure><img src="Assets/thumbs/ficha-stool-despues-m.webp" alt="Ficha rediseñada de Fabrizia Bar Stool con imagen grande, altura del asiento, base cromada y reposapiés" loading="lazy"><figcaption>Después</figcaption></figure><figure><img src="Assets/thumbs/ficha-ori-m.webp" alt="Ficha de Ori Screen con la absorción acústica como apertura y dos renders de acabados lado a lado" loading="lazy"><figcaption>Ori Screen</figcaption></figure></div>
+      </section>
+      <section class="slide s-art" aria-label="17 / 21" hidden>
+        <div class="s-txt">
+          <p class="s-k">FI01 · Gebesa</p>
+          <h2>Diseño web y UX</h2>
+          <p>Diseñé y construí sitios en FI01. Para Gebesa, definí la estructura, los textos y el recorrido hacia la cotización en colaboración con el equipo de UI.</p>
+          <a class="s-link" href="#landings">Ver Diseño web <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="s-arts rows"><figure><img src="Assets/Landings/web/wello-portada.jpg" alt="Portada en inglés con el titular «Redefine Infection Control With WelloAi»" loading="lazy"><figcaption>Wello · Diseño y construcción en WordPress</figcaption></figure><figure><img src="Assets/img/web/mamparas-landing.jpg" alt="Primer pantallazo de la landing de mamparas: foto de una oficina con mamparas y formulario de cotización a la derecha" loading="lazy"><figcaption>Mamparas Gebesa · Estrategia UX, estructura y textos</figcaption></figure></div>
+      </section>
+      <section class="slide s-art" aria-label="18 / 21" hidden>
+        <div class="s-txt">
+          <p class="s-k">Gebesa · Contenido para redes</p>
+          <h2>Producción audiovisual</h2>
+          <p>Produje reels de producto, adapté piezas para la cuenta en inglés y desarrollé contenido para Gebesa Hospitality.</p>
+          <a class="s-link" href="#audiovisual">Ver Audiovisual <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="s-arts tall"><figure><img src="Assets/thumbs/silla-sky-presentacion-m.webp" alt="Un asesor de Gebesa presenta la silla Sky en el showroom" loading="lazy"><figcaption>Gebesa México · Silla Sky</figcaption></figure><figure><img src="Assets/thumbs/ori-screen-en-m.webp" alt="Ori Screen: pantalla divisoria hecha con PET reciclado, en inglés" loading="lazy"><figcaption>Gebesa USA · Ori Screen</figcaption></figure><figure><img src="Assets/thumbs/grcc-alfred-tipografia-m.webp" alt="Banco alto Alfred en terracota y negro sobre letras GRCC en blanco" loading="lazy"><figcaption>Gebesa Hospitality · Alfred</figcaption></figure></div>
+      </section>
+      <section class="slide s-full s-toolslide" aria-label="19 / 21" hidden>
+        <div class="s-txt"><p class="s-k">Herramientas</p><h2>Marketing, web y gestión</h2></div>
+        <div class="s-tools"><section><h3>Marketing y medición</h3><ul><li><img src="Assets/img/iconos/meta.svg" alt="" width="22" height="22" loading="lazy">Meta Ads</li><li><img src="Assets/img/iconos/googleads.svg" alt="" width="22" height="22" loading="lazy">Google Ads</li><li><img src="Assets/img/iconos/meta.svg" alt="" width="22" height="22" loading="lazy">Meta Business Suite</li><li><img src="Assets/img/iconos/metricool.png" alt="" width="22" height="22" loading="lazy">Metricool</li><li><img src="Assets/img/iconos/googlesearchconsole.svg" alt="" width="22" height="22" loading="lazy">Google Search Console</li><li><img src="Assets/img/iconos/mailchimp.svg" alt="" width="22" height="22" loading="lazy">Mailchimp</li></ul></section><section><h3>Web y CRM</h3><ul><li><img src="Assets/img/iconos/wordpress.svg" alt="" width="22" height="22" loading="lazy">WordPress</li><li>Wix</li><li><img src="Assets/img/iconos/hubspot.svg" alt="" width="22" height="22" loading="lazy">HubSpot</li></ul></section><section><h3>Gestión</h3><ul><li><img src="Assets/img/iconos/notion.svg" alt="" width="22" height="22" loading="lazy">Notion</li><li><img src="Assets/img/iconos/word.svg" alt="" width="22" height="22" loading="lazy">Word</li><li><img src="Assets/img/iconos/excel.svg" alt="" width="22" height="22" loading="lazy">Excel</li><li><img src="Assets/img/iconos/powerpoint.svg" alt="" width="22" height="22" loading="lazy">PowerPoint</li><li><img src="Assets/img/iconos/google-g.svg" alt="" width="22" height="22" loading="lazy">Google Workspace</li><li><img src="Assets/img/iconos/sharepoint.svg" alt="" width="22" height="22" loading="lazy">SharePoint</li><li><img src="Assets/img/iconos/dropbox.svg" alt="" width="22" height="22" loading="lazy">Dropbox</li></ul></section></div>
+      </section>
+      <section class="slide s-full s-toolslide" aria-label="20 / 21" hidden>
+        <div class="s-txt"><p class="s-k">Herramientas</p><h2>Diseño, video e IA</h2></div>
+        <div class="s-tools"><section><h3>Diseño</h3><ul><li><img src="Assets/img/iconos/figma.svg" alt="" width="22" height="22" loading="lazy">Figma</li><li><img src="Assets/img/iconos/photoshop.svg" alt="" width="22" height="22" loading="lazy">Photoshop</li><li><img src="Assets/img/iconos/illustrator.svg" alt="" width="22" height="22" loading="lazy">Illustrator</li><li><img src="Assets/img/iconos/indesign.svg" alt="" width="22" height="22" loading="lazy">InDesign</li><li><img src="Assets/img/iconos/canva.png" alt="" width="22" height="22" loading="lazy">Canva</li></ul></section><section><h3>Video y animación</h3><ul><li><img src="Assets/img/iconos/premiere.svg" alt="" width="22" height="22" loading="lazy">Premiere Pro</li><li><img src="Assets/img/iconos/aftereffects.svg" alt="" width="22" height="22" loading="lazy">After Effects</li><li>Final Cut</li><li><img src="Assets/img/iconos/capcut.png" alt="" width="22" height="22" loading="lazy">CapCut</li></ul></section><section><h3>Inteligencia artificial</h3><ul><li><img src="Assets/img/iconos/claude.svg" alt="" width="22" height="22" loading="lazy">Claude Code</li><li><img src="Assets/img/iconos/chatgpt.svg" alt="" width="22" height="22" loading="lazy">ChatGPT</li><li><img src="Assets/img/iconos/higgsfield.png" alt="" width="22" height="22" loading="lazy">Higgsfield</li><li><img src="Assets/img/iconos/elevenlabs.svg" alt="" width="22" height="22" loading="lazy">ElevenLabs</li><li><img src="Assets/img/iconos/gemini.svg" alt="" width="22" height="22" loading="lazy">Nano Banana</li></ul></section></div>
+      </section>
+      <section class="slide s-full s-end" aria-label="21 / 21" hidden>
+        <div class="s-txt">
+          <p class="s-k">Contacto</p>
+          <h2>Michelle Pérez Heredia</h2>
+          <p class="s-lead">Si quieres conversar sobre mi experiencia o sobre un proyecto, escríbeme.</p>
+          <p class="s-btns"><a class="btn" href="mailto:mipedia@hotmail.com">Enviar correo</a><a class="btn w" href="https://www.linkedin.com/in/michelleperezheredia" target="_blank" rel="noopener noreferrer">Ver LinkedIn <span aria-hidden="true">↗</span></a></p>
+        </div>
+      </section>
+    </div>
+    <div class="deck-nav">
+      <button type="button" class="deck-prev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Anterior</button>
+      <button type="button" class="deck-next">Siguiente<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </div>
+  </div>
+</dialog>
 <dialog class="ld" id="ld" aria-label="Ficha de la página" tabindex="-1">
   <div class="ld-head">
     <span class="ld-tab"><b class="ld-type"></b><i class="ld-num"></i></span>
@@ -2473,7 +2860,7 @@ dialog.lb[open]::backdrop,dialog.ld[open]::backdrop{animation:bd-in .22s ease-ou
     if(EN){if(cb)cb();return}
     if(cb)waiting.push(cb);
     if(loading)return; loading=true;
-    var sc=document.createElement('script'); sc.src='en.js?v=20261223'; sc.charset='utf-8'; sc.async=true;
+    var sc=document.createElement('script'); sc.src='en.js?v=20261223-diseno-textos'; sc.charset='utf-8'; sc.async=true;
     sc.onload=function(){EN=window.__EN||{}; collect(); var q=waiting; waiting=[]; q.forEach(function(f){f()})};
     sc.onerror=function(){loading=false; waiting=[]};
     document.head.appendChild(sc);
@@ -2572,67 +2959,81 @@ dialog.lb[open]::backdrop,dialog.ld[open]::backdrop{animation:bd-in .22s ease-ou
   });
 })();
 
-// Diseño: índice de marcas con pestañas y galería por marca
+// Diseño: galerías por marca y reproductor de reels
 (function(){
   var root=document.getElementById('diseno'); if(!root)return;
-  var tabs=[].slice.call(root.querySelectorAll('.dz-tab')); if(!tabs.length)return;
-  var rm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion:reduce)').matches;
-  [].slice.call(root.querySelectorAll('.dz-panel')).forEach(function(pn){
-    var z=[].slice.call(pn.querySelectorAll('.dz-wall .zoom')); if(z.length<2)return;
-    var ul=document.createElement('ul'); ul.hidden=true; ul.id='dzg-'+pn.id;
-    z.forEach(function(b,i){var li=document.createElement('li'),im=b.querySelector('img');li.dataset.full=b.dataset.full;li.dataset.cap=b.dataset.cap||'';li.dataset.alt=im?im.alt:'';ul.appendChild(li);b.dataset.gallery=ul.id;b.dataset.idx=i;});
-    pn.appendChild(ul);
+  [].slice.call(root.querySelectorAll('.dz-story')).forEach(function(story){
+    var images=[].slice.call(story.querySelectorAll('.dz-wall .zoom')); if(images.length<2)return;
+    var gallery=document.createElement('ul'); gallery.hidden=true; gallery.id='dzg-dzp-'+story.id;
+    images.forEach(function(button,index){
+      var item=document.createElement('li'), img=button.querySelector('img');
+      item.dataset.full=button.dataset.full;
+      item.dataset.cap=button.dataset.cap||'';
+      item.dataset.alt=img?img.alt:'';
+      gallery.appendChild(item);
+      button.dataset.gallery=gallery.id;
+      button.dataset.idx=index;
+    });
+    story.appendChild(gallery);
   });
-  var cur=null;
-  function select(t,focus,quiet,kb){
-    if(t===cur){if(focus)t.focus();return;}
-    tabs.forEach(function(x){
-      var on=x===t, pn=document.getElementById(x.getAttribute('aria-controls'));
-      x.setAttribute('aria-selected',on?'true':'false'); x.tabIndex=on?0:-1;
-      if(!on&&pn&&!pn.hidden){[].slice.call(pn.querySelectorAll('video')).forEach(function(v){v.pause()});}
-      if(pn)pn.hidden=!on;
-    });
-    cur=t;
-    if(focus)t.focus();
-    if(!quiet&&history.replaceState)history.replaceState(null,'','#'+t.id);
-    var row=t.parentNode; if(row.scrollWidth>row.clientWidth){row.scrollTo({left:t.offsetLeft-row.clientWidth/2+t.offsetWidth/2,behavior:rm?'auto':'smooth'});}
-    if(rm||quiet||kb||!Element.prototype.animate)return;
-    var pn=document.getElementById(t.getAttribute('aria-controls'));
-    var head=[].slice.call(pn.querySelectorAll('.dz-banner,.dz-ph,.dz-desc,.ficha,.dz-site'));
-    head.forEach(function(el){el.animate([{opacity:0,transform:'translateY(6px)'},{opacity:1,transform:'none'}],{duration:320,easing:'cubic-bezier(.16,1,.3,1)'});});
-    [].slice.call(pn.querySelectorAll('.dz-wall>*')).forEach(function(el,i){
-      el.animate([{opacity:0,transform:'translateY(14px) scale(.98)'},{opacity:1,transform:'none'}],{duration:480,delay:Math.min(i,10)*40,easing:'cubic-bezier(.16,1,.3,1)',fill:'backwards'});
-    });
-  }
-  tabs.forEach(function(t,i){
-    t.addEventListener('click',function(){select(t)});
-    t.addEventListener('keydown',function(e){
-      var n=null,k=e.key;
-      if(k==='ArrowDown'||k==='ArrowRight')n=tabs[(i+1)%tabs.length];
-      else if(k==='ArrowUp'||k==='ArrowLeft')n=tabs[(i-1+tabs.length)%tabs.length];
-      else if(k==='Home')n=tabs[0]; else if(k==='End')n=tabs[tabs.length-1];
-      if(n){e.preventDefault();select(n,true,false,true);}
+  var player=root.querySelector('.dz-player'); if(!player||!player.showModal)return;
+  var video=player.querySelector('video'), title=player.querySelector('h3'), opener=null;
+  [].slice.call(root.querySelectorAll('.dz-wall .vid')).forEach(function(button){
+    button.dataset.dzPlayer='';
+    button.addEventListener('click',function(){
+      opener=button;
+      var caption=button.querySelector('.play span'), image=button.querySelector('img');
+      title.textContent=caption?caption.textContent.trim():(window.T?T('Video'):'Video');
+      if(image)video.poster=image.getAttribute('src');
+      video.src=button.dataset.src;
+      video.muted=video.loop=Boolean(button.dataset.muted);
+      player.showModal();
+      video.play().catch(function(){});
     });
   });
-  var al={hospitality:'hosp-reels',redes:'diseno-gebesa',fichas:'fichas-gebesa'};
-  function fromHash(){
-    var id=decodeURIComponent(location.hash.slice(1)); id=al[id]||id;
-    var t=document.getElementById(id);
-    if(t&&t.classList.contains('dz-tab')){
-      select(t,false,true);
-      var br=root.querySelector('.dz-browse');
-      setTimeout(function(){if(document.activeElement===t)t.blur();if(root.classList.contains('on')||root.offsetParent){var y=br.getBoundingClientRect().top+window.scrollY-(window.innerWidth<=980?70:16);window.scrollTo({top:y,behavior:'auto'});}},80);
-      return true;
-    }
-    return false;
+  player.addEventListener('close',function(){
+    video.pause(); video.removeAttribute('src'); video.removeAttribute('poster'); video.load();
+    if(opener&&root.classList.contains('on'))opener.focus({preventScroll:true});
+    opener=null;
+  });
+  window.addEventListener('hashchange',function(){if(player.open)player.close();});
+})();
+
+// Presentación dentro del portafolio
+(function(){
+  var d=document.getElementById('deck'), ob=document.getElementById('deck-open'); if(!d||!d.showModal||!ob)return;
+  var sl=[].slice.call(d.querySelectorAll('.slide')), n=sl.length, cur=0, leaving=false;
+  var cnt=d.querySelector('.deck-count'), bar=d.querySelector('.deck-prog i'), pv=d.querySelector('.deck-prev'), nx=d.querySelector('.deck-next');
+  var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function pad(i){return (i<10?'0':'')+i}
+  function go(i,dir){
+    if(i<0||i>=n)return;
+    sl[cur].hidden=true; cur=i; var s=sl[cur]; s.hidden=false; s.scrollTop=0;
+    cnt.textContent=pad(cur+1)+' / '+pad(n); bar.style.transform='scaleX('+((cur+1)/n)+')';
+    pv.disabled=cur===0; nx.disabled=cur===n-1;
+    if(document.activeElement&&document.activeElement.disabled){(cur===0?nx:pv).focus();}
+    if(!rm&&dir&&s.animate)s.animate([{opacity:0,transform:'translateX('+(dir*18)+'px)'},{opacity:1,transform:'none'}],{duration:260,easing:'cubic-bezier(.16,1,.3,1)'});
   }
-  if(!fromHash())select(tabs[0],false,true);
-  window.addEventListener('hashchange',fromHash);
+  ob.addEventListener('click',function(){leaving=false;go(0,0);d.showModal();document.body.style.overflow='hidden';nx.focus();});
+  pv.addEventListener('click',function(){go(cur-1,-1)}); nx.addEventListener('click',function(){go(cur+1,1)});
+  d.querySelector('.deck-x').addEventListener('click',function(){d.close()});
+  d.addEventListener('keydown',function(e){
+    if(e.key==='ArrowRight'||e.key==='PageDown'){e.preventDefault();go(cur+1,1)}
+    else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();go(cur-1,-1)}
+    else if(e.key==='Home'){e.preventDefault();go(0,-1)}
+    else if(e.key==='End'){e.preventDefault();go(n-1,1)}
+  });
+  var sx=null,sy=null, st=d.querySelector('.deck-stage');
+  st.addEventListener('pointerdown',function(e){if(e.pointerType==='mouse')return;sx=e.clientX;sy=e.clientY});
+  st.addEventListener('pointercancel',function(){sx=null});
+  st.addEventListener('pointerup',function(e){if(sx===null)return;var dx=e.clientX-sx,dy=e.clientY-sy;sx=null;if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.5)go(cur+(dx<0?1:-1),dx<0?1:-1)});
+  [].slice.call(d.querySelectorAll('a[href^="#"]')).forEach(function(a){a.addEventListener('click',function(){leaving=true;d.close()})});
+  d.addEventListener('close',function(){document.body.style.overflow='';if(!leaving)ob.focus();leaving=false;});
 })();
 
 // Videos locales: se cargan solo al hacer clic
 (function(){
-  [].slice.call(document.querySelectorAll('.vid')).forEach(function(b){
+  [].slice.call(document.querySelectorAll('.vid:not([data-dz-player])')).forEach(function(b){
     b.addEventListener('click',function(){
       var v=document.createElement('video');
       v.src=b.dataset.src; v.controls=true; v.autoplay=true; v.playsInline=true; v.preload='metadata';
