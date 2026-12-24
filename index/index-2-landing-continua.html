@@ -1,0 +1,1236 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Michelle Pérez Heredia · Portafolio</title>
+<meta name="description" content="Portafolio de Michelle Pérez Heredia, Social Media Manager.">
+<link rel="preload" href="../Assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../Assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Bricolage Grotesque';font-weight:200 800;font-stretch:75% 100%;font-display:swap;src:url(../Assets/fonts/bricolage-grotesque.woff2) format('woff2')}
+@font-face{font-family:'DM Sans';font-weight:100 900;font-display:swap;src:url(../Assets/fonts/dm-sans.woff2) format('woff2')}
+:root{
+  /* Paleta del Portafolio continuo (guía en el pie de página) */
+  --fondo:#FFF4F7;        /* 1 · base, cerca del 60 % */
+  --rosa-pastel:#FFCFDF;  /* 2 · formas y bloques */
+  --azul-cielo:#BEE3F8;   /* 2 · formas y bloques */
+  --rosa:#CC2266;         /* 3 · protagonista: titulares clave y botón principal */
+  --tinta:#2B1838;        /* 4 · texto principal */
+  --tinta-2:#6A5872;      /* 5 · texto secundario */
+  --azul:#2A6FAE;         /* 6 · acento secundario: rol, etiquetas y enlaces */
+  --rosa-medio:#F27BA4;   /* 7 · solo decoración, nunca texto */
+  --blanco:#FFFFFF;
+  --hd:'Bricolage Grotesque',system-ui,sans-serif; --bd:'DM Sans',system-ui,sans-serif;
+  --pad:clamp(1.2rem,4vw,3.5rem);
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--fondo);color:var(--tinta);font-family:var(--bd);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--azul);outline-offset:3px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.btn{display:inline-flex;align-items:center;gap:.45rem;min-height:46px;padding:.7rem 1.3rem;border-radius:99px;font:700 .95rem/1 var(--bd);text-decoration:none;border:2px solid var(--rosa);transition:background .2s,color .2s}
+.btn.p{background:var(--rosa);color:#fff}
+.btn.p:hover{background:var(--tinta);border-color:var(--tinta)}
+.btn.s{color:var(--rosa);background:transparent}
+.btn.s:hover{background:var(--rosa);color:#fff}
+.btn:active{scale:.97}
+.spark{position:absolute;z-index:2;fill:var(--rosa);pointer-events:none}
+
+/* ---------- 1 · Portada ---------- */
+.hero{position:relative;min-height:100svh;overflow:hidden;padding:clamp(1.2rem,3vw,2.4rem) var(--pad) clamp(1.5rem,4vw,3rem);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);grid-template-rows:auto 1fr;column-gap:clamp(1rem,3vw,3rem)}
+.word{grid-column:1/-1;grid-row:1;position:relative;z-index:1;line-height:.8;font-family:var(--hd);font-weight:800;font-stretch:75%;font-variation-settings:'wdth' 75,'opsz' 96;letter-spacing:-.02em;text-transform:uppercase;font-size:clamp(4rem,14.6vw,14rem);margin-top:clamp(.5rem,2vw,1.2rem)}
+.word span{display:block;white-space:nowrap}
+.word .w1{color:var(--rosa)}
+.word .w2,.word .w3{color:var(--fondo);-webkit-text-stroke:3px var(--azul);paint-order:stroke fill;opacity:.6;user-select:none}
+.word .w3{-webkit-text-stroke-color:var(--rosa-medio);opacity:.7}
+.photo{grid-column:2;grid-row:1/3;align-self:center;justify-self:end;position:relative;z-index:2;width:min(100%,430px)}
+.photo .blob{position:absolute;inset:8% -10% -4% 12%;background:var(--azul-cielo);border-radius:46% 54% 40% 60%/55% 45% 55% 45%;z-index:-1}
+.photo .dot{position:absolute;width:38%;aspect-ratio:1;border-radius:50%;background:var(--rosa-pastel);left:-14%;top:4%;z-index:-1}
+.photo img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 20%;border-radius:999px 999px 28px 28px;background:#fff;border:6px solid var(--blanco)}
+.badge{position:absolute;left:-9%;bottom:10%;width:clamp(96px,10vw,124px);aspect-ratio:1;border-radius:50%;background:var(--rosa);color:#fff;display:grid;place-items:center;text-decoration:none}
+.badge svg.ring{position:absolute;inset:0;width:100%;height:100%;animation:spin 18s linear infinite}
+.badge text{font:700 10.5px var(--bd);letter-spacing:.14em;fill:#fff;text-transform:uppercase}
+.badge .arrow{width:26px;height:26px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@keyframes spin{to{rotate:360deg}}
+.intro{grid-column:1;grid-row:2;align-self:end;position:relative;z-index:3;max-width:34rem;display:flex;flex-direction:column;gap:.85rem;padding-top:1.5rem}
+.name{font:700 clamp(1.5rem,2.6vw,2.2rem)/1.05 var(--hd);letter-spacing:-.015em}
+.role{font:700 clamp(1rem,1.5vw,1.2rem)/1.2 var(--bd);color:var(--azul);display:flex;align-items:center;gap:.55rem}
+.role::before{content:"";width:1.8rem;height:2px;background:currentColor}
+.lead{font-size:clamp(1rem,1.3vw,1.12rem);line-height:1.55;color:var(--tinta-2);max-width:36ch}
+.ctas{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:.3rem}
+.handles{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;font:600 .9rem var(--bd);color:var(--tinta-2);margin-top:.4rem}
+.handles a{text-decoration:none;border-bottom:1px solid var(--rosa-medio)}
+.hero .spark.a{width:clamp(28px,3.4vw,46px);top:clamp(1rem,4vw,3rem);right:clamp(1rem,6vw,6rem)}
+.hero .spark.b{width:clamp(18px,2vw,26px);fill:var(--azul);top:46%;left:52%}
+.hero .spark.c{width:clamp(14px,1.6vw,20px);fill:var(--rosa-medio);bottom:12%;right:3%}
+
+/* ---------- 2 · Sobre mí ---------- */
+.about{position:relative;overflow:hidden;background:var(--blanco);padding:clamp(4rem,9vw,7.5rem) var(--pad)}
+.about-in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(2rem,5vw,5rem);align-items:start}
+.kicker{display:inline-flex;align-items:center;gap:.55rem;font:700 .95rem/1 var(--bd);color:var(--azul)}
+.kicker::before{content:"";width:1.8rem;height:2px;background:currentColor}
+.statement{margin:1rem 0 clamp(1.8rem,4vw,2.8rem);font:800 clamp(2rem,4.6vw,3.9rem)/1.02 var(--hd);letter-spacing:-.025em;text-wrap:balance;max-width:18ch}
+.statement em{font-style:normal;color:var(--rosa)}
+.bio{display:flex;flex-direction:column;gap:1.1rem;max-width:62ch}
+.bio p{font-size:clamp(1rem,1.25vw,1.1rem);line-height:1.7;color:var(--tinta-2);text-wrap:pretty}
+.bio p:first-child{font-size:clamp(1.1rem,1.5vw,1.3rem);line-height:1.6;color:var(--tinta)}
+.side{display:flex;flex-direction:column;gap:1.4rem}
+.portrait{position:relative;margin:0 0 .4rem;width:min(100%,340px);justify-self:end}
+.portrait::before{content:"";position:absolute;inset:-6% -8% 10% 14%;background:var(--azul-cielo);border-radius:44% 56% 52% 48%/48% 44% 56% 52%;z-index:0}
+.portrait img{position:relative;z-index:1;display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:22px;border:6px solid var(--blanco)}
+.portrait figcaption{position:relative;z-index:1;margin-top:.6rem;font:600 .88rem var(--bd);color:var(--tinta-2)}
+.card{background:var(--rosa-pastel);border-radius:22px;padding:clamp(1.3rem,2.4vw,1.8rem)}
+.card h3{font:800 1.3rem/1.1 var(--hd);letter-spacing:-.015em;margin-bottom:1rem}
+.card dl{display:grid;gap:.85rem}
+.card dt{font:700 .78rem/1.2 var(--bd);letter-spacing:.06em;text-transform:uppercase;color:var(--tinta-2)}
+.card dd{margin:.2rem 0 0;font:600 1.02rem/1.35 var(--bd);color:var(--tinta);overflow-wrap:anywhere}
+.card dd a{text-decoration:none;border-bottom:1.5px solid var(--rosa)}
+.card dd a:hover{color:var(--rosa)}
+.reloc{display:inline-flex;margin-top:.4rem;padding:.35rem .7rem;border-radius:99px;background:var(--blanco);color:var(--azul);font:700 .85rem/1 var(--bd)}
+.card .btn{margin-top:1.3rem;width:100%;justify-content:center}
+.about .spark.a{width:clamp(22px,2.6vw,34px);top:clamp(2rem,5vw,4rem);right:clamp(1rem,5vw,4rem);fill:var(--rosa-medio)}
+
+/* ---------- 3 · Trayectoria y formación ---------- */
+.cv{position:relative;background:var(--fondo)}
+.cv-top{position:relative;overflow:hidden;background:var(--tinta);color:#fff;padding:clamp(4rem,8vw,6.5rem) var(--pad) clamp(11rem,16vw,14rem)}
+.cv-top-in{position:relative;z-index:1;max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,5vw,5rem)}
+.cv h2{font:800 clamp(2.2rem,4.4vw,3.6rem)/1 var(--hd);letter-spacing:-.025em}
+.cv-top h2{color:var(--rosa-pastel)}
+.cv h3{font:800 1.15rem/1.2 var(--hd);letter-spacing:-.01em}
+.tl{list-style:none;padding:0;margin:1.8rem 0 0;position:relative;display:grid;gap:1.3rem}
+.tl::before{content:"";position:absolute;left:11px;top:.6rem;bottom:.6rem;width:1.5px;background:currentColor;opacity:.3}
+.tl>li{position:relative;margin:0;padding-left:2.4rem}
+.tl>li>svg{position:absolute;left:0;top:.1rem;width:23px;height:23px}
+.cv-top .tl>li>svg{fill:var(--rosa-medio)}
+.edu .yr{display:block;font:800 1.1rem/1.2 var(--hd);color:#fff}
+.edu b{display:block;margin-top:.15rem;font:600 1.02rem/1.35 var(--bd);color:#fff}
+.edu span{display:block;font-size:.92rem;line-height:1.45;color:#d9cbe0}
+.cv-sub{margin-top:2.2rem;color:var(--rosa-pastel)}
+.certs{list-style:none;padding:0;margin:.9rem 0 0;display:grid;gap:.55rem}
+.certs li{margin:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:.2rem .6rem;font-size:.95rem;line-height:1.4;color:#d9cbe0}
+.certs b{font-weight:600;color:#fff}
+.certs a{color:var(--azul-cielo);font-weight:700;font-size:.85rem;text-underline-offset:3px}
+.langs{display:flex;flex-wrap:wrap;gap:1.4rem 2.6rem;margin-top:.9rem}
+.langs b{display:block;font:800 1.15rem/1.1 var(--hd);color:#fff}
+.langs span{font-size:.92rem;color:#d9cbe0}
+.echo{position:relative;align-self:start;display:flex;flex-direction:column;align-items:flex-end;gap:0;user-select:none}
+.echo span{display:block;font:800 clamp(3rem,7.2vw,6.6rem)/.82 var(--hd);font-stretch:75%;font-variation-settings:'wdth' 75,'opsz' 96;text-transform:uppercase;letter-spacing:-.01em;color:var(--tinta);-webkit-text-stroke:2px var(--rosa-medio);paint-order:stroke fill;white-space:nowrap}
+.echo span:nth-child(2){-webkit-text-stroke-color:var(--azul-cielo)}
+.echo span:nth-child(3){opacity:.45}
+.cv-top .spark{width:28px;top:clamp(2rem,5vw,4rem);right:var(--pad);fill:var(--rosa-pastel)}
+.cv-card{position:relative;z-index:2;max-width:1240px;margin:clamp(-10rem,-13vw,-8rem) auto 0;background:var(--rosa-pastel);border-radius:24px;padding:clamp(1.8rem,4vw,3.4rem);width:calc(100% - 2 * var(--pad))}
+.cv-card h2{color:var(--tinta)}
+.jobs{list-style:none;padding:0;margin:2rem 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.2rem clamp(1.6rem,4vw,3.4rem)}
+.job{margin:0;position:relative;padding-left:2.4rem}
+.job::before{content:"";position:absolute;left:11px;top:2rem;bottom:0;width:1.5px;background:var(--rosa);opacity:.35}
+.job>svg{position:absolute;left:0;top:.15rem;width:23px;height:23px;fill:var(--rosa)}
+.job .when{display:block;font:800 1.05rem/1.25 var(--hd);color:var(--tinta)}
+.job h3{margin-top:.35rem;font-size:clamp(1.15rem,1.6vw,1.3rem)}
+.job h3 i{font-style:normal;color:var(--rosa)}
+.job .note{margin-top:.2rem;font:600 .9rem/1.4 var(--bd);color:var(--tinta-2)}
+.job ul{margin:.8rem 0 0;padding:0;list-style:none;display:grid;gap:.4rem}
+.job ul li{margin:0;position:relative;padding-left:1rem;font-size:.97rem;line-height:1.5;color:var(--tinta)}
+.job ul li::before{content:"";position:absolute;left:0;top:.62em;width:.38rem;height:.38rem;border-radius:50%;background:var(--rosa)}
+.tags{list-style:none;padding:0;margin:2.4rem 0 0;display:flex;flex-wrap:wrap;gap:.55rem}
+.tags li{margin:0;padding:.6rem 1.05rem;border-radius:99px;background:var(--tinta);color:#fff;font:700 .9rem/1 var(--bd)}
+.cv-after{height:clamp(3.5rem,7vw,6rem)}
+@media (max-width:860px){
+  .cv-top-in{grid-template-columns:1fr}
+  .echo{display:none}
+  .jobs{grid-template-columns:1fr}
+}
+
+/* ---------- 4 · Áreas de trabajo ---------- */
+.sec{position:relative;padding:clamp(4rem,8vw,6.5rem) var(--pad)}
+.sec-in{max-width:1240px;margin:0 auto}
+.sec-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:1rem 2rem;margin-bottom:clamp(1.8rem,4vw,2.8rem)}
+.sec h2{font:800 clamp(2.2rem,4.4vw,3.6rem)/1 var(--hd);letter-spacing:-.025em}
+.sec-head p{max-width:42ch;color:var(--tinta-2);line-height:1.55}
+.areas{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.8rem,1.6vw,1.2rem)}
+.area{margin:0;border-radius:22px;padding:clamp(1.3rem,2.4vw,1.8rem);display:flex;flex-direction:column;gap:.7rem;min-height:15rem}
+.area h3{font:800 clamp(1.2rem,1.7vw,1.45rem)/1.15 var(--hd);letter-spacing:-.015em;margin-top:auto}
+.area p{line-height:1.5;color:var(--tinta-2)}
+.a-ico{width:34px;height:34px;stroke:var(--rosa);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.a-tags{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.3rem}
+.a-tags li{margin:0;padding:.38rem .7rem;border-radius:99px;background:rgba(255,255,255,.7);font:700 .8rem/1 var(--bd);color:var(--tinta)}
+.c-rosa{background:var(--rosa);color:#fff}.c-rosa p{color:#ffe3ec}.c-rosa .a-ico{stroke:#fff}.c-rosa .a-tags li{background:rgba(255,255,255,.18);color:#fff}
+.c-pastel{background:var(--rosa-pastel)}
+.c-cielo{background:var(--azul-cielo)}.c-cielo .a-ico{stroke:var(--azul)}
+.c-blanco{background:var(--blanco);box-shadow:inset 0 0 0 1.5px var(--rosa-pastel)}.c-blanco .a-tags li{background:var(--fondo)}
+
+/* ---------- 6 · Cómo trabajo ---------- */
+.how{background:var(--azul-cielo);overflow:hidden}
+.how-list{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.2rem clamp(1.4rem,3vw,2.6rem)}
+.how-list li{margin:0;display:flex;align-items:center;gap:.8rem;padding:.95rem 0;border-bottom:1.5px solid rgba(43,24,56,.14);font:700 clamp(1.02rem,1.4vw,1.15rem)/1.3 var(--hd);letter-spacing:-.005em}
+.how-list svg{flex:none;width:20px;height:20px;fill:var(--rosa)}
+.how-list li:nth-child(3n+2) svg{fill:var(--azul)}
+.how .spark{width:30px;top:clamp(2rem,5vw,4rem);right:var(--pad);fill:var(--blanco)}
+
+/* ---------- 5 · Herramientas ---------- */
+.tools{background:var(--blanco)}
+.tgroups{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(1.2rem,2.6vw,2.2rem)}
+.tgroups h3{font:800 1.1rem/1.2 var(--hd);padding-top:.8rem;border-top:2px solid var(--rosa);margin-bottom:1rem}
+.tlist{list-style:none;padding:0;display:grid;gap:.6rem}
+.tlist li{margin:0;display:flex;align-items:center;gap:.7rem;padding:.7rem .85rem;border-radius:14px;background:var(--fondo);font:700 .95rem/1.25 var(--bd)}
+.tlist li small{display:block;font:500 .8rem/1.35 var(--bd);color:var(--tinta-2)}
+.ic{display:flex;flex:none}
+.ic img{width:24px;height:24px;object-fit:contain;border-radius:6px;background:#fff;padding:2px;box-shadow:0 0 0 1.5px var(--fondo)}
+.ic img+img{margin-left:-7px}
+
+@media (max-width:980px){.tgroups{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:860px){.areas,.how-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.areas,.tgroups,.how-list{grid-template-columns:1fr}.area{min-height:0}.area h3{margin-top:.2rem}}
+
+/* ---------- Barra de navegación ---------- */
+.nav{position:sticky;top:0;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.6rem var(--pad);background:rgba(255,244,247,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid rgba(43,24,56,.08)}
+.nav-brand{font:800 1.08rem/1 var(--hd);color:var(--tinta);text-decoration:none;letter-spacing:-.01em}
+.nav ul{list-style:none;padding:0;display:flex;gap:.25rem}
+.nav ul a{display:inline-flex;align-items:center;min-height:40px;padding:.5rem .85rem;border-radius:99px;font:600 .92rem/1 var(--bd);color:var(--tinta);text-decoration:none;transition:background .2s}
+.nav ul a:hover{background:var(--rosa-pastel)}
+.nav ul a.cta{background:var(--rosa);color:#fff}
+.nav ul a.cta:hover{background:var(--tinta)}
+.nav-t{display:none;min-height:40px;padding:.5rem 1rem;border-radius:99px;border:1.5px solid var(--tinta);background:transparent;color:var(--tinta);font:700 .9rem/1 var(--bd);cursor:pointer}
+section[id],header[id]{scroll-margin-top:62px}
+@media (max-width:760px){.nav-t{display:inline-flex;align-items:center}
+  .nav ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:.2rem;padding:.6rem var(--pad) 1rem;background:var(--fondo);border-bottom:1px solid rgba(43,24,56,.1)}
+  .nav.open ul{display:flex}.nav ul a{width:100%}}
+
+/* ---------- 7 · Proyectos ---------- */
+.proj{background:var(--tinta);color:#fff;overflow:hidden}
+.proj h2{color:#fff}.proj .sec-head p{color:#d9cbe0}
+.proj .spark{width:30px;top:clamp(2rem,5vw,4rem);right:var(--pad);fill:var(--rosa-medio)}
+.proj-list{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.14);border-radius:18px;overflow:hidden}
+.proj-list li{display:flex;flex-direction:column;gap:.45rem;padding:1.2rem 1.1rem 1.3rem;background:var(--tinta)}
+.pn{font:800 .9rem/1 var(--hd);color:var(--rosa-pastel)}
+.pt{font:800 clamp(1.1rem,1.6vw,1.35rem)/1.15 var(--hd);color:#fff;text-decoration:none}
+.pt:hover{color:var(--rosa-pastel)}
+.ps{font-size:.88rem;line-height:1.5;color:#d9cbe0}
+.ps a{color:inherit;text-decoration-color:rgba(255,255,255,.35);text-underline-offset:3px}
+.ps a:hover{color:#fff}
+@media (max-width:980px){.proj-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:480px){.proj-list{grid-template-columns:minmax(0,1fr)}}
+
+/* ---------- Casos (campañas, lanzamientos, eventos, casos de éxito) ---------- */
+.case{background:var(--fondo)}
+.case.alt{background:var(--blanco)}
+.case-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.6rem,4vw,3.5rem);align-items:center}
+.case-k{font:700 .92rem/1.3 var(--bd);color:var(--azul);margin-bottom:.9rem}
+.case h2{text-wrap:balance}
+.case-intro{margin-top:1rem;font:500 clamp(1.02rem,1.3vw,1.15rem)/1.55 var(--bd);color:var(--tinta-2);max-width:48ch}
+.case-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem;margin:1.6rem 0 0}
+.case-facts>div{padding:.9rem .9rem 1rem;border-radius:14px;background:var(--rosa-pastel)}
+.case-facts>div:nth-child(2){background:var(--azul-cielo)}
+.case-facts dt{font:700 .78rem/1.3 var(--bd);color:var(--tinta)}
+.case-facts dd{margin:.35rem 0 0;font:700 clamp(.98rem,1.25vw,1.08rem)/1.3 var(--hd);color:var(--tinta);text-wrap:balance}
+.case-facts dd.num{font:800 clamp(1.4rem,2.2vw,1.8rem)/1.1 var(--hd);font-variant-numeric:tabular-nums}
+.case-facts p{margin-top:.2rem;font-size:.8rem;line-height:1.35;color:var(--tinta-2)}
+.case-hero figure{margin:0}
+.case-hero img{display:block;width:100%;height:auto;border-radius:18px}
+.case-hero figcaption,.note{font-size:.84rem;line-height:1.5;color:var(--tinta-2);margin-top:.6rem}
+.hero-trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem}
+.hero-card{padding:clamp(1.3rem,3vw,2rem);border-radius:18px;background:var(--tinta);color:#fff}
+.hero-card .hc-k{font:700 .85rem/1.3 var(--bd);color:var(--rosa-pastel)}
+.hero-card dl{margin:1rem 0 0;display:grid;gap:1rem}
+.hero-card dt{font-size:.88rem;color:#d9cbe0}
+.hero-card dd{margin:.2rem 0 0;font:800 clamp(1.7rem,3vw,2.4rem)/1 var(--hd);font-variant-numeric:tabular-nums}
+.hero-card .note{color:#d9cbe0}
+.case-cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.6rem,4vw,3.5rem);margin-top:clamp(2.4rem,5vw,3.6rem)}
+.case h3{font:800 1.35rem/1.15 var(--hd);margin-bottom:.8rem;color:var(--tinta)}
+.case h3.mt{margin-top:1.8rem}
+.case h4{font:800 1.1rem/1.2 var(--hd);margin-bottom:.6rem;color:var(--tinta)}
+.t{line-height:1.65;color:var(--tinta);max-width:64ch;text-wrap:pretty}
+.t+.t{margin-top:.8rem}
+.lk{color:var(--azul);font-weight:700;text-underline-offset:3px}
+.roles{list-style:none;padding:0;display:grid;gap:1rem}
+.roles li{display:grid;grid-template-columns:16px 1fr;gap:.75rem;line-height:1.55;color:var(--tinta-2)}
+.roles svg{width:16px;height:16px;fill:var(--rosa);margin-top:.25rem}
+.roles b{display:block;font:800 1rem/1.3 var(--hd);color:var(--tinta);margin-bottom:.15rem}
+.case-res{margin-top:clamp(2.4rem,5vw,3.4rem)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.8rem;margin:1.1rem 0 .4rem}
+.kpis>div{padding:1rem 1rem 1.1rem;border-radius:14px;background:var(--fondo)}
+.case:not(.alt) .kpis>div{background:var(--blanco)}
+.kpis dt{font:700 .82rem/1.3 var(--bd);color:var(--tinta)}
+.kpis dd{margin:.35rem 0 .25rem;font:800 clamp(1.6rem,2.6vw,2.2rem)/1 var(--hd);color:var(--rosa);font-variant-numeric:tabular-nums}
+.kpis p{font-size:.84rem;line-height:1.4;color:var(--tinta-2)}
+.more{margin-top:clamp(2rem,4vw,2.8rem)}
+.more summary{display:inline-flex;align-items:center;gap:.5rem;min-height:46px;padding:.7rem 1.2rem;border-radius:99px;border:2px solid var(--rosa);color:var(--rosa);font:700 .95rem/1 var(--bd);cursor:pointer;list-style:none;transition:background .2s,color .2s}
+.more summary::-webkit-details-marker{display:none}
+.more summary:hover{background:var(--rosa);color:#fff}
+.more summary svg{width:12px;height:12px;stroke:currentColor;fill:none;stroke-width:2;transition:transform .25s}
+.more[open] summary svg{transform:rotate(180deg)}
+.more:not([open]) .o,.more[open] .c{display:none}
+.more-in>*,.case-cols>*,.blk.two>*{min-width:0}
+.more-in{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(2rem,4vw,3rem);margin-top:clamp(1.6rem,3vw,2.2rem);padding-top:clamp(1.6rem,3vw,2.2rem);border-top:1px solid rgba(43,24,56,.1)}
+.blk.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.4rem,3vw,2.6rem);align-items:start}
+.blk .t+.zoom,.blk .t+.vid{margin-top:1rem}
+.gal{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:.8rem;margin-top:1rem}
+.gal.tall{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.gal.wide{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.gal.mails3{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:0}
+.gal.posts{grid-template-columns:repeat(3,minmax(0,1fr))}
+.gal li{margin:0}
+.zoom{position:relative;display:block;width:100%;padding:0;border:0;border-radius:12px;overflow:hidden;background:#fff;cursor:zoom-in;box-shadow:0 1px 0 rgba(43,24,56,.08)}
+.zoom img{display:block;width:100%;height:auto;transition:transform .4s var(--ease,ease)}
+.zoom:hover img{transform:scale(1.03)}
+.zoom.sq img{aspect-ratio:1;object-fit:cover}
+.gal.tall .zoom img,.gal.mails3 .zoom img{aspect-ratio:4/5;object-fit:cover;object-position:top}
+.gal.wide .zoom img{aspect-ratio:3/2;object-fit:cover}
+.post{display:flex;flex-direction:column;gap:.5rem;text-decoration:none;color:var(--azul);font:700 .88rem/1.35 var(--bd)}
+.post img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px}
+.tbl-w{overflow-x:auto;margin-top:.8rem}
+.tbl{width:100%;border-collapse:collapse;font-size:.94rem;min-width:420px}
+.tbl th,.tbl td{padding:.65rem .75rem;text-align:left;border-bottom:1px solid #eedde5;vertical-align:top}
+.tbl th{font:700 .8rem/1.3 var(--bd);color:var(--tinta-2)}
+.tbl td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1rem,2vw,1.5rem)}
+.trio.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.expl{margin-top:1.2rem}
+.expl>div{display:flex;flex-direction:column;gap:.45rem;padding:1.1rem 1.1rem 1.2rem;border-radius:14px;background:var(--fondo)}
+.case:not(.alt) .expl>div{background:var(--blanco)}
+.expl b{font:800 1.15rem/1.2 var(--hd);color:var(--tinta)}
+.expl span{font-size:.9rem;line-height:1.55;color:var(--tinta-2)}
+.trio.cards{list-style:none;padding:0;margin-top:1.4rem}
+.trio.cards li{display:flex;flex-direction:column;gap:.5rem}
+.trio.cards h4{margin:.5rem 0 0}
+.cs{font:700 .84rem/1.35 var(--bd);color:var(--azul)}
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;margin-top:1rem;counter-reset:st}
+.steps.two{grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:1rem}
+.steps li{display:flex;flex-direction:column;gap:.35rem;padding:1rem 1rem 1.1rem;border-radius:14px;background:var(--rosa-pastel)}
+.steps li:nth-child(even){background:var(--azul-cielo)}
+.steps b{font:800 1rem/1.25 var(--hd);color:var(--tinta)}
+.steps span{font-size:.9rem;line-height:1.5;color:var(--tinta)}
+.blog{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.8rem;margin-top:1rem}
+.blog a{display:flex;flex-direction:column;gap:.35rem;height:100%;padding:1rem;border-radius:14px;background:var(--fondo);text-decoration:none;color:var(--tinta-2);font-size:.9rem;line-height:1.5;transition:background .2s}
+.blog a:hover{background:var(--rosa-pastel)}
+.blog b{font:800 1.05rem/1.2 var(--hd);color:var(--tinta)}
+@media (max-width:980px){.trio.four,.blog{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:860px){.case-head,.case-cols,.blk.two{grid-template-columns:minmax(0,1fr)}.case-hero{order:-1}.trio,.steps{grid-template-columns:minmax(0,1fr)}.gal.posts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.case-facts{grid-template-columns:minmax(0,1fr)}.trio.four,.blog,.steps.two{grid-template-columns:minmax(0,1fr)}.gal.mails3{grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem}}
+
+/* ---------- Diseño para redes ---------- */
+.dzs{background:var(--fondo)}
+.dzs .spark{width:28px;top:clamp(2rem,5vw,4rem);right:var(--pad);fill:var(--rosa)}
+.dz2-grp{display:flex;align-items:center;gap:.55rem;margin:clamp(1.6rem,3vw,2.2rem) 0 .4rem;font:800 1.5rem/1.1 var(--hd);color:var(--tinta)}
+.dz2-grp svg{width:18px;height:18px;fill:var(--rosa)}
+.dz2{display:grid;grid-template-columns:minmax(220px,.32fr) minmax(0,1fr);gap:clamp(1rem,3vw,2.4rem);align-items:start;padding:clamp(1.2rem,2.5vw,1.8rem) 0;border-top:1px solid rgba(43,24,56,.1)}
+.dz2-h h3{font:800 1.3rem/1.15 var(--hd);color:var(--tinta)}
+.dz2-h .cs{margin:.3rem 0 .6rem}
+.dz2-h .t{font-size:.95rem;color:var(--tinta-2)}
+.strip{list-style:none;padding:0 0 .5rem;margin:0;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(150px,170px);gap:.8rem;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:thin}
+.strip li{scroll-snap-align:start;display:flex;flex-direction:column;gap:.5rem;margin:0}
+.strip.reels{grid-auto-columns:minmax(140px,160px)}
+.strip.sheets{grid-auto-columns:minmax(170px,200px)}
+.strip .zoom img{aspect-ratio:1;object-fit:cover}
+.strip.sheets .zoom img{aspect-ratio:9/14;object-fit:cover;object-position:top}
+@media (max-width:860px){.dz2{grid-template-columns:minmax(0,1fr)}.strip{margin-right:calc(-1 * var(--pad));padding-right:var(--pad)}}
+
+/* ---------- Visor de imágenes ---------- */
+dialog.lb{margin:auto;padding:0;border:0;background:transparent;max-width:min(1180px,calc(100vw - 1.5rem));max-height:calc(100dvh - 1.5rem);overflow:visible;color:#fff}
+dialog.lb::backdrop{background:rgba(24,12,32,.88)}
+.lb-in{display:flex;flex-direction:column;align-items:center;gap:.7rem}
+.lb-x{align-self:flex-end;min-height:40px;padding:.5rem 1rem;border-radius:99px;border:1.5px solid #fff;background:transparent;color:#fff;font:700 .88rem/1 var(--bd);cursor:pointer}
+.lb-sc{max-height:calc(100dvh - 9rem);overflow:auto;border-radius:12px;overscroll-behavior:contain}
+.lb-sc img{display:block;max-width:100%;max-height:calc(100dvh - 9rem);height:auto;margin:auto}
+dialog.lb.tall .lb-sc img{max-height:none;width:min(720px,calc(100vw - 2rem))}
+.lb-bar{display:flex;align-items:center;gap:.8rem;max-width:100%}
+.lb-cap{font-size:.9rem;line-height:1.4;text-align:center;color:#f3e7ee}
+.lb-bar button{flex:none;display:grid;place-items:center;width:42px;height:42px;border-radius:50%;border:1.5px solid #fff;background:transparent;color:#fff;cursor:pointer}
+.lb-bar button[hidden]{display:none}
+.lb-bar button:disabled{opacity:.3;cursor:default}
+.lb-bar svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media (prefers-reduced-motion:reduce){.zoom img,.more summary svg{transition:none}.zoom:hover img{transform:none}}
+
+/* ---------- 7.1 · Gebesa Hospitality ---------- */
+.soc{background:var(--fondo)}
+.soc.alt{background:var(--blanco)}
+.soc .spark{width:28px;top:clamp(2rem,5vw,4rem);right:var(--pad);fill:var(--azul)}
+.soc-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.6rem,4vw,4rem);align-items:start}
+.soc-lead{font:600 clamp(1.1rem,1.5vw,1.3rem)/1.5 var(--bd);color:var(--tinta);max-width:46ch;text-wrap:pretty}
+.soc-did{list-style:none;padding:0;margin-top:1.2rem;display:grid;gap:.7rem}
+.soc-did li{display:grid;grid-template-columns:16px 1fr;gap:.7rem;align-items:start;line-height:1.5;color:var(--tinta)}
+.soc-did svg{width:16px;height:16px;fill:var(--rosa);margin-top:.2rem}
+.soc-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:0}
+.soc-stats>div{padding:1.1rem 1rem 1.2rem;border-radius:16px;background:var(--rosa-pastel)}
+.soc-stats>div:nth-child(2){background:var(--azul-cielo)}
+.soc-stats dt{font:700 .82rem/1.3 var(--bd);color:var(--tinta)}
+.soc-stats dd{margin:.35rem 0 .3rem;font:800 clamp(1.9rem,3vw,2.5rem)/1 var(--hd);letter-spacing:-.02em;color:var(--tinta);font-variant-numeric:tabular-nums}
+.soc-stats p{font-size:.84rem;line-height:1.4;color:var(--tinta-2)}
+.soc-find{margin-top:1.3rem;font-size:.98rem;line-height:1.6;color:var(--tinta);max-width:60ch}
+.soc-find strong{color:var(--rosa)}
+.soc-wall{display:flex;gap:1.5rem;margin-top:clamp(2.2rem,4.5vw,3.2rem)}
+.soc-g>h3{display:flex;align-items:center;gap:.55rem;font:800 1.1rem/1.2 var(--hd);margin-bottom:1rem;color:var(--tinta)}
+.soc-g>h3 svg{width:16px;height:16px;fill:var(--rosa)}
+.soc-g ul{list-style:none;padding:0;display:grid;gap:1.5rem}
+.soc-g{flex:var(--n) 1 calc((var(--n) - 1) * 1.5rem);min-width:0}
+.soc-wall.solo{align-items:flex-end}
+.soc-wall.solo .soc-g{flex:none;width:min(100%,800px)}
+.soc-wall.solo .soc-note{flex:1;margin:0 0 .4rem}
+.soc-g ul{grid-template-columns:repeat(var(--n),minmax(0,1fr))}
+.soc-g li{margin:0;display:flex;flex-direction:column;gap:.7rem}
+.vid.reel{aspect-ratio:4/5;border-radius:16px}
+.vid.reel.playing{aspect-ratio:9/16}
+.vid.reel img{object-position:50% 22%}
+.vid.reel .tag{background:rgba(43,24,56,.82)}
+.soc-doc{position:relative;aspect-ratio:4/5;border-radius:16px;padding:1.2rem 1.1rem 3.2rem;display:flex;flex-direction:column;justify-content:center;background:var(--rosa-pastel)}
+.soc-doc.cielo{background:var(--azul-cielo)}
+.soc-doc p{font:800 clamp(1rem,1.35vw,1.2rem)/1.3 var(--hd);color:var(--tinta);text-wrap:pretty}
+.soc-doc .tag{position:absolute;left:.7rem;bottom:.7rem;padding:.45rem .8rem;border-radius:99px;background:rgba(43,24,56,.82);color:#fff;font:700 .8rem/1 var(--bd)}
+.vid video{display:block;width:100%;height:100%;object-fit:cover;background:#000}
+.vid.reel .pl,.vid.reel .tag{left:.7rem;bottom:.7rem}
+.hp-t{font:800 1rem/1.25 var(--hd);color:var(--tinta)}
+.hp-d{margin-top:-.35rem;font-size:.88rem;line-height:1.45;color:var(--tinta-2)}
+.hp-d b{color:var(--rosa);font-weight:700}
+.soc-note{margin-top:clamp(1.6rem,3vw,2.2rem);font-size:.82rem;line-height:1.5;color:var(--tinta-2);max-width:90ch}
+@media (max-width:980px){.soc-top{grid-template-columns:1fr}.soc-wall,.soc-wall.solo{flex-direction:column;align-items:stretch}.soc-g,.soc-wall.solo .soc-g{flex:none;width:auto}}
+@media (max-width:560px){.soc-stats{grid-template-columns:1fr 1fr}.soc-stats>div:last-child{grid-column:1/-1}
+  .soc-g ul{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:62%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:.4rem;margin-right:calc(-1 * var(--pad));padding-right:var(--pad)}
+  .soc-g li{scroll-snap-align:start}}
+
+/* ---------- 7.6 · Diseño web y UX ---------- */
+.web{background:var(--blanco)}
+.web-grid{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1.4rem,2.6vw,2rem) clamp(1rem,2vw,1.5rem)}
+.wcard{margin:0;position:relative;display:flex;flex-direction:column;gap:.9rem}
+.wcard.wide{grid-column:span 2}
+.wvis{position:relative;height:clamp(230px,23vw,320px);border-radius:24px;overflow:hidden;background:var(--rosa-pastel);transition:transform .35s var(--ease,ease)}
+.wvis.cielo{background:var(--azul-cielo)}
+.wvis.mix{background:linear-gradient(120deg,var(--rosa-pastel),var(--azul-cielo))}
+.wcard:hover .wvis{transform:translateY(-4px)}
+.brw{position:absolute;left:7%;top:16%;width:76%;border-radius:10px 10px 0 0;background:#fff;box-shadow:0 18px 40px rgba(43,24,56,.18);overflow:hidden}
+.brw::before{content:"";display:block;height:14px;background:#fff radial-gradient(circle at 10px 7px,#F27BA4 3px,transparent 3.5px),radial-gradient(circle at 22px 7px,#BEE3F8 3px,transparent 3.5px),radial-gradient(circle at 34px 7px,#FFCFDF 3px,transparent 3.5px);background-repeat:no-repeat;border-bottom:1px solid #f1e6ea}
+.brw img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:top}
+.phn{position:absolute;right:5%;top:24%;width:24%;min-width:74px;border-radius:18px;border:5px solid var(--tinta);background:var(--tinta);overflow:hidden;box-shadow:0 18px 36px rgba(43,24,56,.25)}
+.phn img{display:block;width:100%;height:auto;aspect-ratio:1/2;object-fit:cover;object-position:top;border-radius:12px}
+.wide .brw{width:45%;left:5%;top:30%}
+.wide .brw.b2{left:33%;top:13%;width:45%;z-index:1}
+.wide .phn{width:15%;right:5%;top:20%;z-index:2}
+.wcount{position:absolute;top:1rem;left:1rem;z-index:3;padding:.45rem .8rem;border-radius:99px;background:var(--tinta);color:#fff;font:700 .8rem/1 var(--bd)}
+.wlbl{font:700 .82rem/1.3 var(--bd);color:var(--azul)}
+.wcard h3{font:800 clamp(1.25rem,1.9vw,1.6rem)/1.1 var(--hd);letter-spacing:-.015em;margin-top:-.4rem}
+.wcard h3 button{all:unset;cursor:pointer}
+.wcard h3 button::after{content:"";position:absolute;inset:0;border-radius:24px}
+.wcard h3 button:focus-visible::after{outline:2px solid var(--azul);outline-offset:4px}
+.wrol{align-self:flex-start;padding:.42rem .8rem;border-radius:99px;background:var(--fondo);font:700 .82rem/1.2 var(--bd);color:var(--tinta)}
+.wmore{display:inline-flex;align-items:center;gap:.4rem;font:700 .9rem/1 var(--bd);color:var(--rosa)}
+/* Ficha */
+dialog.wf{margin:auto;border:0;padding:0;width:min(1120px,calc(100vw - 2rem));height:min(760px,calc(100dvh - 2rem));max-width:none;max-height:none;border-radius:24px;background:var(--blanco);color:var(--tinta);overflow:hidden}
+dialog.wf::backdrop{background:rgba(43,24,56,.6)}
+dialog.wf[open]{animation:wfin .25s var(--ease,ease)}
+@keyframes wfin{from{opacity:0;transform:translateY(12px)}}
+.wf-in{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);height:100%}
+.wf-shot{display:flex;flex-direction:column;min-height:0;background:var(--fondo)}
+.wf-tabs{display:flex;gap:.4rem;padding:1rem 1rem .8rem}
+.wf-tabs button{min-height:38px;padding:.5rem .95rem;border-radius:99px;border:1.5px solid var(--rosa);background:transparent;color:var(--rosa);font:700 .85rem/1 var(--bd);cursor:pointer}
+.wf-tabs button[aria-pressed="true"]{background:var(--rosa);color:#fff}
+.wf-tabs button[hidden]{display:none}
+.wf-scroll{flex:1;min-height:0;overflow:auto;padding:0 1rem 1rem;overscroll-behavior:contain}
+.wf-scroll img{display:block;width:100%;height:auto;border-radius:12px;box-shadow:0 10px 30px rgba(43,24,56,.12);background:#fff}
+.wf-scroll.mob img{width:min(320px,100%);margin:0 auto;border:6px solid var(--tinta);border-radius:22px}
+.wf-info{position:relative;display:flex;flex-direction:column;gap:.9rem;padding:clamp(1.4rem,3vw,2.4rem);overflow:auto}
+.wf-x{position:absolute;top:1rem;right:1rem;min-height:40px;padding:.5rem .95rem;border-radius:99px;border:1.5px solid var(--tinta);background:#fff;font:700 .85rem/1 var(--bd);cursor:pointer;color:var(--tinta)}
+.wf-info .wlbl{margin-top:2.4rem}
+.wf-info h3{font:800 clamp(1.6rem,2.6vw,2.2rem)/1.05 var(--hd);letter-spacing:-.02em}
+.wf-sub{font:700 1rem/1.3 var(--bd);color:var(--rosa)}
+.wf-desc{line-height:1.65;color:var(--tinta-2)}
+.wf-dl{display:grid;grid-template-columns:auto 1fr;gap:.55rem 1.2rem;padding:1rem 0;border-top:1px solid #f1e3e9;border-bottom:1px solid #f1e3e9}
+.wf-dl dt{font:700 .8rem/1.4 var(--bd);color:var(--tinta-2)}
+.wf-dl dd{margin:0;font:600 .95rem/1.4 var(--bd)}
+.wf-note{font-size:.85rem;color:var(--tinta-2)}
+.wf-open{align-self:flex-start}
+.wf-open[hidden],.wf-note[hidden]{display:none}
+.wf-scroll.err::after{content:"No se pudo cargar la captura. Usa «Abrir la página» o inténtalo de nuevo.";position:absolute;top:2rem;left:1rem;right:1rem;text-align:center;font:600 .9rem/1.4 var(--bd);color:var(--tinta-2)}
+.wf-scroll{position:relative}
+.wf-scroll img{transition:opacity .2s}
+.wf-scroll.loading img,.wf-scroll.err img{opacity:0}
+.wf-scroll.loading::after{content:"Cargando captura…";position:absolute;top:2rem;left:0;right:0;text-align:center;font:600 .9rem/1 var(--bd);color:var(--tinta-2)}
+.wf-nav{margin-top:auto;display:flex;align-items:center;gap:.8rem;padding-top:.6rem}
+.wf-nav[hidden]{display:none}
+.wf-nav button{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1.5px solid var(--tinta);background:#fff;cursor:pointer;color:var(--tinta)}
+.wf-nav button svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.wf-nav button:disabled{opacity:.3;cursor:default}
+.wf-dots{display:flex;gap:.35rem}
+.wf-dots i{width:8px;height:8px;border-radius:50%;background:var(--rosa-pastel)}
+.wf-dots i.on{background:var(--rosa);width:22px;border-radius:99px}
+.wf-count{font:700 .85rem/1 var(--bd);color:var(--tinta-2);font-variant-numeric:tabular-nums}
+@media (max-width:860px){.web-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.wcard.wide{grid-column:1/-1}
+  .wf-in{display:block;overflow:auto;overscroll-behavior:contain}.wf-shot{max-height:56dvh}.wf-info{position:static;overflow:visible}
+  .wf-info .wlbl{margin-top:0}.wf-x{top:.8rem;right:.8rem;z-index:2;box-shadow:0 4px 12px rgba(43,24,56,.15)}}
+@media (max-width:560px){.web-grid{grid-template-columns:1fr}.wvis{height:220px}}
+@media (prefers-reduced-motion:reduce){.wvis{transition:none}.wcard:hover .wvis{transform:none}dialog.wf[open]{animation:none}}
+
+/* ---------- 7.7 · Producción audiovisual ---------- */
+.av{background:var(--tinta);color:#fff;overflow:hidden}
+.av .sec-head p{color:#d9cbe0}
+.av h2{color:#fff}
+.av-group+.av-group{margin-top:clamp(2.4rem,5vw,3.6rem)}
+.av-group>h3{display:flex;align-items:center;gap:.6rem;font:800 1.15rem/1.2 var(--hd);color:var(--rosa-pastel);margin-bottom:1.1rem}
+.av-group>h3 svg{width:18px;height:18px;fill:var(--rosa-medio)}
+.av-grid{list-style:none;padding:0;display:grid;gap:clamp(1rem,2vw,1.5rem)}
+.av-grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.av-grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.av-grid li{margin:0;display:flex;flex-direction:column;gap:.85rem}
+.vid{position:relative;display:block;width:100%;aspect-ratio:16/9;padding:0;border:0;border-radius:18px;overflow:hidden;background:#1d1027;cursor:pointer;color:inherit;text-decoration:none}
+.vid img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease,ease),opacity .3s}
+.vid iframe{display:block;width:100%;height:100%;border:0}
+.vid .pl{position:absolute;left:1rem;bottom:1rem;display:inline-flex;align-items:center;gap:.5rem;padding:.55rem .95rem .55rem .6rem;border-radius:99px;background:var(--rosa);color:#fff;font:700 .85rem/1 var(--bd);box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.vid .pl i{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#fff}
+.vid .pl i svg{width:12px;height:12px;fill:var(--rosa);margin-left:2px}
+.vid:hover img{transform:scale(1.03)}
+.vid.still{cursor:default}.vid.still:hover img{transform:none}
+.vid .tag{position:absolute;left:1rem;bottom:1rem;padding:.45rem .8rem;border-radius:99px;background:rgba(43,24,56,.82);color:#fff;font:700 .8rem/1 var(--bd)}
+.av-grid b{display:block;font:800 clamp(1.05rem,1.5vw,1.2rem)/1.2 var(--hd);letter-spacing:-.01em}
+.av-grid .who{display:block;margin-top:.15rem;font:700 .85rem/1.3 var(--bd);color:var(--azul-cielo)}
+.av-grid p{margin-top:.35rem;font-size:.95rem;line-height:1.5;color:#d9cbe0}
+.av-grid p a{color:#fff;text-underline-offset:3px}
+.av .spark{width:30px;top:clamp(2rem,5vw,4rem);right:var(--pad);fill:var(--rosa-medio)}
+@media (prefers-reduced-motion:reduce){.vid img{transition:none}.vid:hover img{transform:none}}
+@media (max-width:860px){.av-grid.three{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.av-grid.two,.av-grid.three{grid-template-columns:1fr}}
+
+/* ---------- Pie: guía de la paleta ---------- */
+.foot{background:var(--tinta);color:#fff;padding:clamp(3rem,6vw,4.5rem) var(--pad) 2rem}
+.foot-in{max-width:1240px;margin:0 auto}
+.foot h2{font:800 clamp(1.4rem,2.4vw,1.9rem)/1.1 var(--hd);letter-spacing:-.015em}
+.foot .note{margin:.5rem 0 1.6rem;color:#d9cbe0;max-width:68ch;line-height:1.55}
+.ratio{display:flex;height:16px;border-radius:99px;overflow:hidden;margin-bottom:1.4rem;outline:1px solid rgba(255,255,255,.18)}
+.sw{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(128px,1fr));gap:.8rem}
+.sw li{background:rgba(255,255,255,.06);border-radius:14px;overflow:hidden;font-size:.84rem;line-height:1.4}
+.sw i{display:block;height:64px}
+.sw b{display:block;font:700 .92rem var(--hd);padding:.65rem .75rem 0}
+.sw code{display:block;padding:.1rem .75rem 0;font:600 .82rem ui-monospace,Consolas,monospace;color:#f3e6ee}
+.sw span{display:block;padding:.3rem .75rem .75rem;color:#d9cbe0}
+.copy{margin-top:2.4rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.15);display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;color:#d9cbe0;font-size:.88rem}
+.copy a{color:#fff}
+
+@media (max-width:860px){
+  .about-in{grid-template-columns:1fr}
+  .portrait{justify-self:start;width:min(80%,300px)}
+}
+@media (max-width:760px){
+  .hero{grid-template-columns:1fr;grid-template-rows:auto auto auto}
+  .word{font-size:18.2vw}
+  .word .w3{display:none}
+  .photo{grid-column:1;grid-row:2;justify-self:center;width:min(78%,320px);margin-top:-2.2rem}
+  .intro{grid-row:3}
+  .hero .spark.b{top:auto;bottom:40%;left:6%}
+}
+@media (prefers-reduced-motion:reduce){.badge svg.ring{animation:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="spark" viewBox="0 0 24 24"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"/></symbol></svg>
+
+<main>
+<!-- 1 · Portada -->
+<header class="nav" id="nav">
+  <a class="nav-brand" href="#inicio">Michelle Pérez</a>
+  <button class="nav-t" type="button" aria-expanded="false" aria-controls="nav-l">Menú</button>
+  <ul id="nav-l">
+    <li><a href="#sobre-mi">Sobre mí</a></li>
+    <li><a href="#trayectoria">Trayectoria</a></li>
+    <li><a href="#proyectos">Proyectos</a></li>
+    <li><a class="cta" href="#contacto">Contacto</a></li>
+  </ul>
+</header>
+<header class="hero" id="inicio" aria-labelledby="t">
+  <h1 class="word" id="t"><span class="w1">Portafolio</span><span class="w2" aria-hidden="true">Portafolio</span><span class="w3" aria-hidden="true">Portafolio</span></h1>
+  <figure class="photo">
+    <i class="blob" aria-hidden="true"></i><i class="dot" aria-hidden="true"></i>
+    <img src="../Assets/img/retrato-michelle-portafolio-2027.png" alt="Retrato de Michelle Pérez Heredia" width="400" height="400">
+    <a class="badge" href="#sobre-mi" aria-label="Bajar a Sobre mí">
+      <svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><defs><path id="c" d="M50,50 m-37,0 a37,37 0 1,1 74,0 a37,37 0 1,1 -74,0"/></defs><text><textPath href="#c">Desliza para conocer mi trabajo ·</textPath></text></svg>
+      <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+    </a>
+  </figure>
+  <div class="intro">
+    <p class="name">Michelle Pérez Heredia</p>
+    <p class="role">Social Media Manager</p>
+    <p class="lead">Planeo campañas, produzco contenidos y uso los datos para decidir qué ajustar.</p>
+    <p class="ctas"><a class="btn p" href="#proyectos">Ver proyectos</a><a class="btn s" href="#sobre-mi">Sobre mí</a></p>
+    <ul class="handles"><li><a href="https://www.linkedin.com/in/michelleperezheredia" target="_blank" rel="noopener noreferrer">in/michelleperezheredia</a></li><li><a href="mailto:mipedia@hotmail.com">mipedia@hotmail.com</a></li></ul>
+  </div>
+  <svg class="spark a" aria-hidden="true"><use href="#spark"/></svg>
+  <svg class="spark b" aria-hidden="true"><use href="#spark"/></svg>
+  <svg class="spark c" aria-hidden="true"><use href="#spark"/></svg>
+</header>
+
+<!-- 2 · Sobre mí -->
+<section class="about" id="sobre-mi" aria-labelledby="h-sobre">
+  <div class="about-in">
+    <div>
+      <p class="kicker">Sobre mí</p>
+      <h2 class="statement" id="h-sobre">Me gusta entender la idea, saber cómo comunicarla y <em>hacerla realidad.</em></h2>
+      <div class="bio">
+        <p>Soy Michelle. Crecí en Gómez Palacio, Durango, y estudié Comunicación al mismo tiempo que Animación y Efectos Visuales. Elegí las dos carreras porque me interesaba todo el proceso de contar una historia, desde pensar qué quería comunicar hasta encontrar la mejor manera de darle forma en distintos medios.</p>
+        <p>Con el tiempo me enfoqué en marketing y descubrí cuánto disfruto trabajar con datos. Tengo más de tres años de experiencia en estrategia de contenido, campañas digitales, pauta en Meta Ads y Google Ads, lanzamientos de producto y comunicación de marca. Me gusta acompañar cada proyecto de principio a fin. Una de mis partes favoritas es revisar las métricas después de un lanzamiento para entender qué funcionó y decidir qué ajustar.</p>
+        <p>Trabajo con orden, cuido los detalles y cumplo con lo que me comprometo a entregar. Cuando me toca hacer algo que todavía no sé, me gusta investigar y probar distintas maneras de resolverlo. Disfruto aprender sobre la marcha y llevar lo que descubro al siguiente proyecto.</p>
+      </div>
+    </div>
+    <div class="side">
+      <figure class="portrait">
+        <img src="../Assets/img/retrato.png" alt="Retrato de Michelle Pérez Heredia" width="286" height="376" loading="lazy">
+        <figcaption>Gómez Palacio, Durango</figcaption>
+      </figure>
+      <div class="card" id="contacto">
+        <h3>Contacto</h3>
+        <dl>
+          <div><dt>Correo electrónico</dt><dd><a href="mailto:mipedia@hotmail.com">mipedia@hotmail.com</a></dd></div>
+          <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/michelleperezheredia" target="_blank" rel="noopener noreferrer">michelleperezheredia <span aria-hidden="true">↗</span></a></dd></div>
+          <div><dt>Teléfono</dt><dd><a href="tel:+526741075468">+52 674 107 5468</a></dd></div>
+          <div><dt>Ubicación</dt><dd>Gómez Palacio, Durango<br><span class="reloc">Disponible para reubicarme</span></dd></div>
+        </dl>
+        <a class="btn p" href="../Assets/docs/CV_Michelle_Perez_Heredia_ES.pdf" download="CV_Michelle_Perez_Heredia_ES.pdf">Descargar CV <span aria-hidden="true">↓</span></a>
+      </div>
+    </div>
+  </div>
+  <svg class="spark a" aria-hidden="true"><use href="#spark"/></svg>
+</section>
+<!-- 3 · Trayectoria y formación -->
+<section class="cv" id="trayectoria" aria-label="Trayectoria y formación">
+  <div class="cv-top">
+    <div class="cv-top-in">
+      <div class="edu">
+        <h2 id="h-formacion">Formación</h2>
+        <ol class="tl">
+          <li><svg aria-hidden="true"><use href="#spark"/></svg><span class="yr">2020 – 2024</span><b>Licenciatura en Ciencias de la Comunicación</b><span>Universidad La Salle Laguna · Gómez Palacio, Durango</span></li>
+          <li><svg aria-hidden="true"><use href="#spark"/></svg><span class="yr">2020 – 2024</span><b>Ingeniería en Animación y Efectos Visuales</b><span>Universidad Politécnica de Gómez Palacio · En paralelo a la licenciatura</span></li>
+          <li><svg aria-hidden="true"><use href="#spark"/></svg><span class="yr">Enero – Junio 2023</span><b>Intercambio en Comunicación y Marketing</b><span>ITESO · Guadalajara, Jalisco</span></li>
+        </ol>
+        <h3 class="cv-sub">Certificaciones</h3>
+        <ul class="certs">
+          <li><b>Diplomado Fórmula de Marketing Digital</b> Top Learning Online · 2026 <a href="../Assets/docs/diplomado-marketing-digital-top-learning.pdf" target="_blank" rel="noopener">Ver diploma</a></li>
+          <li><b>Aspectos básicos del diseño de la experiencia del usuario</b> Google · 2024 <a href="https://www.coursera.org/account/accomplishments/verify/WZ63586F6DUK" target="_blank" rel="noopener noreferrer">Ver certificado</a></li>
+          <li><b>Fundamentos del marketing digital y comercio electrónico</b> Google · 2025 <a href="https://www.coursera.org/account/accomplishments/verify/6PUKVV8M4G55" target="_blank" rel="noopener noreferrer">Ver certificado</a></li>
+        </ul>
+        <h3 class="cv-sub">Idiomas</h3>
+        <div class="langs"><p><b>Español</b><span>Nativo</span></p><p><b>Inglés</b><span>B2 · uso profesional</span></p></div>
+      </div>
+      <div class="echo" aria-hidden="true"><span>Trayectoria</span><span>Trayectoria</span><span>Trayectoria</span></div>
+    </div>
+    <svg class="spark" aria-hidden="true"><use href="#spark"/></svg>
+  </div>
+
+  <div class="cv-card">
+    <h2 id="h-tray">Trayectoria</h2>
+    <ol class="jobs" aria-labelledby="h-tray">
+      <li class="job"><svg aria-hidden="true"><use href="#spark"/></svg>
+        <span class="when">Octubre 2025 – Actualidad</span>
+        <h3>Gebesa · <i>Social Media &amp; Brand Content Lead</i></h3>
+        <ul>
+          <li>Lidero la comunicación de marca en México y Estados Unidos.</li>
+          <li>Diseño estrategias de comunicación interna y externa por audiencia y canal.</li>
+          <li>Planeo contenido para LinkedIn, Instagram y Facebook.</li>
+          <li>Optimizo la inversión publicitaria en Meta Ads y Google Ads.</li>
+          <li>Coordino lanzamientos, materiales de venta y capacitación comercial.</li>
+          <li>Redacto comunicados y boletines internos, y edito el blog corporativo.</li>
+          <li>Presento reportes de desempeño a Dirección.</li>
+          <li>Organización de eventos</li>
+        </ul>
+      </li>
+      <li class="job"><svg aria-hidden="true"><use href="#spark"/></svg>
+        <span class="when">Enero – Junio 2025</span>
+        <h3>Elite Bike · <i>Social Media Manager</i></h3>
+        <p class="note">Cobertura temporal por maternidad</p>
+        <ul>
+          <li>Definí la estrategia de contenido de Scott, Syncros, Vittoria y Bold.</li>
+          <li>Creé campañas y materiales para distribuidores y puntos de venta.</li>
+          <li>Diseñé páginas y actualicé catálogos en WordPress.</li>
+          <li>Optimicé la segmentación y el presupuesto en Meta Ads y Google Ads.</li>
+          <li>Implementé HubSpot CRM y capacité al equipo de atención al cliente.</li>
+          <li>Supervisé la calidad y los tiempos de respuesta en redes sociales.</li>
+          <li>Coordiné la logística de eventos corporativos.</li>
+        </ul>
+      </li>
+      <li class="job"><svg aria-hidden="true"><use href="#spark"/></svg>
+        <span class="when">Junio 2023 – Noviembre 2024</span>
+        <h3>FI01 · <i>Marketing Assistant</i></h3>
+        <p class="note">Trabajo remoto</p>
+        <ul>
+          <li>Creé y edité contenido digital para clientes de distintos sectores.</li>
+          <li>Gestioné campañas en Google Ads y Facebook Business.</li>
+          <li>Analicé resultados y propuse mejoras para las campañas.</li>
+          <li>Desarrollé y administré sitios web en WordPress.</li>
+          <li>Produje material audiovisual para campañas.</li>
+        </ul>
+      </li>
+      <li class="job"><svg aria-hidden="true"><use href="#spark"/></svg>
+        <span class="when">Enero – Junio 2023</span>
+        <h3>Amber Studios · <i>Practicante de Marketing</i></h3>
+        <p class="note">Intercambio académico en el ITESO</p>
+        <ul>
+          <li>Creé contenido institucional y para redes sociales.</li>
+          <li>Produje podcasts corporativos y transmisiones en vivo.</li>
+          <li>Apoyé la logística y comunicación de eventos como League of Latam.</li>
+          <li>Analicé audiencias para orientar la estrategia de contenido.</li>
+        </ul>
+      </li>
+    </ol>
+  </div>
+  <div class="cv-after" aria-hidden="true"></div>
+</section>
+<!-- 4 · Áreas de trabajo -->
+<section class="sec" id="areas" aria-labelledby="h-areas">
+  <div class="sec-in">
+    <div class="sec-head"><h2 id="h-areas">Áreas de trabajo</h2></div>
+    <ul class="areas">
+      <li class="area c-rosa"><svg class="a-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 100-18 9 9 0 000 18z"/><path d="M15.5 8.5l-2 5-5 2 2-5 5-2z"/></svg><h3>Estrategia de contenido y marca</h3><p>Defino qué comunicar, a quién y con qué voz en cada canal.</p><ul class="a-tags"><li>Parrillas de contenido</li><li>Guías de voz</li><li>Casos de éxito</li></ul></li>
+      <li class="area c-pastel"><svg class="a-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4a1 1 0 001 1h3l6 4V5L7 9H4a1 1 0 00-1 1z"/><path d="M17 8a5 5 0 010 8"/></svg><h3>Campañas, lanzamientos y eventos</h3><p>Coordino la comunicación desde la convocatoria hasta la difusión y el seguimiento.</p><ul class="a-tags"><li>Email marketing</li><li>Convocatoria</li><li>Relaciones públicas</li></ul></li>
+      <li class="area c-cielo"><svg class="a-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><h3>Pauta digital, medición y CRM</h3><p>Gestiono anuncios y relaciono la inversión con los leads y las ventas.</p><ul class="a-tags"><li>Google Ads</li><li>Meta Ads</li><li>HubSpot CRM</li></ul></li>
+      <li class="area c-blanco"><svg class="a-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg><h3>Diseño web y materiales comerciales</h3><p>Diseño páginas y materiales de producto para facilitar la consulta y la cotización.</p><ul class="a-tags"><li>UX web</li><li>WordPress y Wix</li><li>Fichas de producto</li></ul></li>
+      <li class="area c-cielo"><svg class="a-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="14" height="14" rx="2"/><path d="M17 10l4-2v8l-4-2"/></svg><h3>Producción audiovisual</h3><p>Produzco videos desde el guion y la grabación hasta la edición.</p><ul class="a-tags"><li>Reels</li><li>Testimonios</li><li>Animación</li></ul></li>
+      <li class="area c-pastel"><svg class="a-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><path d="M12 8l1.2 2.8L16 12l-2.8 1.2L12 16l-1.2-2.8L8 12l2.8-1.2L12 8z"/></svg><h3>Gestión de proyectos e IA</h3><p>Coordino entregas y desarrollo herramientas con IA para agilizar la producción de contenido.</p><ul class="a-tags"><li>Coordinación de equipos</li><li>Plantillas</li><li>Automatización</li></ul></li>
+    </ul>
+  </div>
+</section>
+
+
+<!-- 5 · Herramientas -->
+<section class="sec tools" id="herramientas" aria-labelledby="h-herr">
+  <div class="sec-in">
+    <div class="sec-head"><h2 id="h-herr">Herramientas</h2></div>
+    <div class="tgroups">
+      <div><h3>Diseño y video</h3><ul class="tlist">
+        <li><span class="ic"><img src="../Assets/img/iconos/photoshop.svg" alt="" width="24" height="24" loading="lazy"><img src="../Assets/img/iconos/illustrator.svg" alt="" width="24" height="24" loading="lazy"><img src="../Assets/img/iconos/indesign.svg" alt="" width="24" height="24" loading="lazy"><img src="../Assets/img/iconos/premiere.svg" alt="" width="24" height="24" loading="lazy"><img src="../Assets/img/iconos/aftereffects.svg" alt="" width="24" height="24" loading="lazy"></span><span>Adobe Creative Cloud<small>Photoshop, Illustrator, InDesign, Premiere Pro y After Effects</small></span></li>
+        <li><span class="ic"><img src="../Assets/img/iconos/figma.svg" alt="" width="24" height="24" loading="lazy"></span><span>Figma</span></li>
+        <li><span class="ic"><img src="../Assets/img/iconos/canva.png" alt="" width="24" height="24" loading="lazy"></span><span>Canva</span></li>
+        <li><span class="ic"><img src="../Assets/img/iconos/capcut.png" alt="" width="24" height="24" loading="lazy"></span><span>CapCut</span></li>
+      </ul></div>
+      <div><h3>Marketing y medición</h3><ul class="tlist">
+        <li><span class="ic"><img src="../Assets/img/iconos/meta.svg" alt="" width="24" height="24" loading="lazy"></span><span>Meta Ads y Business Suite</span></li>
+        <li><span class="ic"><img src="../Assets/img/iconos/google-g.svg" alt="" width="24" height="24" loading="lazy"><img src="../Assets/img/iconos/googleads.svg" alt="" width="24" height="24" loading="lazy"><img src="../Assets/img/iconos/googlesearchconsole.svg" alt="" width="24" height="24" loading="lazy"></span><span>Google<small>Ads, Search Console y Workspace</small></span></li>
+        <li><span class="ic"><img src="../Assets/img/iconos/metricool.png" alt="" width="24" height="24" loading="lazy"></span><span>Metricool</span></li>
+        <li><span class="ic"><img src="../Assets/img/iconos/mailchimp.svg" alt="" width="24" height="24" loading="lazy"></span><span>Mailchimp</span></li>
+      </ul></div>
+      <div><h3>Web, CRM y gestión</h3><ul class="tlist">
+        <li><span class="ic"><img src="../Assets/img/iconos/wordpress.svg" alt="" width="24" height="24" loading="lazy"></span><span>WordPress</span></li>
+        <li><span class="ic"><img src="../Assets/img/iconos/hubspot.svg" alt="" width="24" height="24" loading="lazy"></span><span>HubSpot CRM</span></li>
+        <li><span class="ic"><img src="../Assets/img/iconos/word.svg" alt="" width="24" height="24" loading="lazy"><img src="../Assets/img/iconos/excel.svg" alt="" width="24" height="24" loading="lazy"><img src="../Assets/img/iconos/powerpoint.svg" alt="" width="24" height="24" loading="lazy"><img src="../Assets/img/iconos/sharepoint.svg" alt="" width="24" height="24" loading="lazy"></span><span>Microsoft 365<small>Word, Excel, PowerPoint y SharePoint</small></span></li>
+        <li><span class="ic"><img src="../Assets/img/iconos/notion.svg" alt="" width="24" height="24" loading="lazy"><img src="../Assets/img/iconos/dropbox.svg" alt="" width="24" height="24" loading="lazy"></span><span>Notion y Dropbox</span></li>
+      </ul></div>
+      <div><h3>Inteligencia artificial</h3><ul class="tlist">
+        <li><span class="ic"><img src="../Assets/img/iconos/claude.svg" alt="" width="24" height="24" loading="lazy"></span><span>Claude Code</span></li>
+        <li><span class="ic"><img src="../Assets/img/iconos/chatgpt.svg" alt="" width="24" height="24" loading="lazy"></span><span>ChatGPT</span></li>
+        <li><span class="ic"><img src="../Assets/img/iconos/higgsfield.png" alt="" width="24" height="24" loading="lazy"></span><span>Higgsfield</span></li>
+        <li><span class="ic"><img src="../Assets/img/iconos/elevenlabs.svg" alt="" width="24" height="24" loading="lazy"><img src="../Assets/img/iconos/gemini.svg" alt="" width="24" height="24" loading="lazy"></span><span>ElevenLabs y Nano Banana</span></li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+<!-- 6 · Cómo trabajo -->
+<section class="sec how" id="como-trabajo" aria-labelledby="h-como">
+  <div class="sec-in">
+    <div class="sec-head"><h2 id="h-como">Cómo trabajo</h2></div>
+    <ul class="how-list">
+      <li><svg aria-hidden="true"><use href="#spark"/></svg>Pensamiento estratégico</li>
+      <li><svg aria-hidden="true"><use href="#spark"/></svg>Creatividad aplicada</li>
+      <li><svg aria-hidden="true"><use href="#spark"/></svg>Diseño y documentación de procesos</li>
+      <li><svg aria-hidden="true"><use href="#spark"/></svg>Análisis de resultados</li>
+      <li><svg aria-hidden="true"><use href="#spark"/></svg>Conceptualización y ejecución creativa</li>
+      <li><svg aria-hidden="true"><use href="#spark"/></svg>Diseño de procesos reutilizables</li>
+      <li><svg aria-hidden="true"><use href="#spark"/></svg>Mejora basada en resultados</li>
+      <li><svg aria-hidden="true"><use href="#spark"/></svg>Comunicación clara</li>
+      <li><svg aria-hidden="true"><use href="#spark"/></svg>Colaboración entre áreas</li>
+      <li><svg aria-hidden="true"><use href="#spark"/></svg>Organización y coordinación</li>
+      <li><svg aria-hidden="true"><use href="#spark"/></svg>Adaptabilidad</li>
+      <li><svg aria-hidden="true"><use href="#spark"/></svg>Aprendizaje continuo</li>
+      <li><svg aria-hidden="true"><use href="#spark"/></svg>Atención al detalle</li>
+    </ul>
+  </div>
+  <svg class="spark" aria-hidden="true"><use href="#spark"/></svg>
+</section>
+<!-- 7 · Proyectos -->
+<section class="sec proj" id="proyectos" aria-labelledby="h-proj">
+  <svg class="spark" aria-hidden="true"><use href="#spark"/></svg>
+  <div class="sec-in">
+    <div class="sec-head"><h2 id="h-proj">Proyectos</h2><p>Estrategia de contenido, campañas, lanzamientos, eventos, diseño y video. En cada caso puedes abrir el detalle completo.</p></div>
+    <ol class="proj-list"><li><span class="pn">7.1</span><a class="pt" href="#hospitality">Estrategia de contenido</a><span class="ps"><a href="#hospitality">Gebesa Hospitality</a> · <a href="#gebesa-mx">Gebesa México</a> · <a href="#gebesa-usa">Gebesa USA</a></span></li><li><span class="pn">7.2</span><a class="pt" href="#scott">Campañas y pauta</a><span class="ps"><a href="#scott">Scott Sale</a> · <a href="#google-ads">Google Ads</a></span></li><li><span class="pn">7.3</span><a class="pt" href="#flora-velia-celio">Lanzamientos</a><span class="ps"><a href="#flora-velia-celio">Flora, Velia y Celio</a> · <a href="#vertex-pebble">Vertex y Pebble</a></span></li><li><span class="pn">7.4</span><a class="pt" href="#showroom-gdl">Organización de eventos</a><span class="ps"><a href="#showroom-gdl">Showroom Guadalajara</a> · <a href="#dealers-meeting">Dealers Meeting</a></span></li><li><span class="pn">7.5</span><a class="pt" href="#casos-exito">Casos de éxito</a><span class="ps"><a href="#casos-exito">Ciudad Judicial, MAHA e Ibero</a></span></li><li><span class="pn">7.6</span><a class="pt" href="#diseno-redes">Diseño para redes</a><span class="ps"><a href="#diseno-redes">Gebesa y agencia FI01</a></span></li><li><span class="pn">7.7</span><a class="pt" href="#diseno-web">Diseño web y UX</a><span class="ps"><a href="#diseno-web">Gebesa y otros sitios</a></span></li><li><span class="pn">7.8</span><a class="pt" href="#audiovisual">Producción audiovisual</a><span class="ps"><a href="#audiovisual">Corporativo y animación</a></span></li></ol>
+  </div>
+</section>
+
+<!-- 7.1 · Gebesa Hospitality -->
+<section class="sec soc" id="hospitality" aria-labelledby="h-hosp">
+  <svg class="spark" aria-hidden="true"><use href="#spark"/></svg>
+  <div class="sec-in">
+    <div class="sec-head"><h2 id="h-hosp">Gebesa Hospitality</h2><p>Estrategia de redes sociales y contenido para Instagram y Facebook.</p></div>
+    <div class="soc-top">
+      <div>
+        <p class="soc-lead">Hice la estrategia de redes sociales y contenido de la cuenta desde su lanzamiento en febrero de 2026, pensada para dueños de hoteles y restaurantes.</p>
+        <ul class="soc-did">
+          <li><svg aria-hidden="true"><use href="#spark"/></svg><span>Definí los pilares de contenido, el tono y las pautas visuales de GRCC y Fomcore.</span></li>
+          <li><svg aria-hidden="true"><use href="#spark"/></svg><span>Planeo la parrilla mensual y escribo los textos de cada publicación.</span></li>
+          <li><svg aria-hidden="true"><use href="#spark"/></svg><span>Produzco los reels de la cuenta.</span></li>
+        </ul>
+      </div>
+      <div>
+      <dl class="soc-stats">
+        <div><dt>Seguidores en Instagram</dt><dd>1,580</dd><p>Desde 2 en febrero de 2026</p></div>
+        <div><dt>Seguidores en Facebook</dt><dd>410</dd><p>Desde la apertura de la página</p></div>
+        <div><dt>Publicaciones en Instagram</dt><dd>168</dd><p>98 fotos, 45 carruseles y 25 reels</p></div>
+      </dl>
+      <p class="soc-find"><strong>Lo que mostraron los datos:</strong> los carruseles y los reels generan más interacción que las fotos sueltas (2.6&nbsp;% y 2.5&nbsp;% contra 2.0&nbsp;%), y los reels se comparten casi el doble.</p>
+      </div>
+    </div>
+    <div class="soc-wall">
+      <div class="soc-g" style="--n:4">
+        <h3><svg aria-hidden="true"><use href="#spark"/></svg>Las que mejor funcionaron</h3>
+        <ul>
+          <li><button class="vid reel" type="button" data-mp4="../Assets/Redes%20video/_web/grcc-nora-angulos.mp4" aria-label="Reproducir el reel de la familia de sillas Nora"><img src="../Assets/thumbs/grcc-nora-angulos-m.webp" alt="Silla Nora con respaldo de madera y patas amarillas sobre fondo beige, con los logos de Gebesa y GRC" width="480" height="854" loading="lazy"><span class="pl"><i><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg></i>Reproducir</span></button>
+            <p class="hp-t">Reel · familia Nora, GRCC</p><p class="hp-d"><b>11.7&nbsp;% de interacción</b>, la más alta del año · 22 guardados y 20 compartidos</p></li>
+          <li><figure class="vid reel still" style="margin:0"><img src="../Assets/thumbs/hosp-afuera-carrusel.webp" alt="Silla y mesa de exterior lilas sobre piso de terrazo, con el texto Aire fresco: menos sobre escapar, más sobre conectar" width="540" height="675" loading="lazy"><span class="tag">Carrusel</span></figure>
+            <p class="hp-t">Carrusel · Exteriores, GRCC</p><p class="hp-d"><b>30 interacciones</b> y 6.9&nbsp;% de interacción · 12 guardados</p></li>
+          <li><figure class="vid reel still" style="margin:0"><img src="../Assets/thumbs/hosp-espacio-renovado-carrusel.webp" alt="Restaurante Nando's con gabinetes de piel y sillas azules, con los logos de Gebesa y GRC" width="540" height="675" loading="lazy"><span class="tag">Carrusel</span></figure>
+            <p class="hp-t">Carrusel · Nando's, GRCC</p><p class="hp-d"><b>14 guardados</b> y 5.6&nbsp;% de interacción · 24 interacciones</p></li>
+          <li><button class="vid reel" type="button" data-mp4="../Assets/Redes%20video/_web/grcc-alfred-tipografia-sin-logo.mp4" aria-label="Reproducir el reel de la silla Alfred"><img src="../Assets/thumbs/grcc-alfred-tipografia-sin-logo-m.webp" alt="Sillas tapizadas color mostaza frente a una barra con lámparas colgantes" width="480" height="854" loading="lazy"><span class="pl"><i><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg></i>Reproducir</span></button>
+            <p class="hp-t">Reel · silla Alfred, GRCC</p><p class="hp-d"><b>636 personas alcanzadas</b>, el mayor alcance del año</p></li>
+        </ul>
+      </div>
+      <div class="soc-g" style="--n:2">
+        <h3><svg aria-hidden="true"><use href="#spark"/></svg>Selección</h3>
+        <ul>
+          <li><button class="vid reel" type="button" data-mp4="../Assets/Redes%20video/_web/activa-tu-recepcion.mp4" aria-label="Reproducir el reel Activa tu recepción"><img src="../Assets/thumbs/activa-tu-recepcion-m.webp" alt="Recepción con mostrador de madera, sofás verde menta y cuadros" width="600" height="1067" loading="lazy"><span class="pl"><i><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg></i>Reproducir</span></button>
+            <p class="hp-t">Reel · Activa tu recepción</p></li>
+          <li><button class="vid reel" type="button" data-mp4="../Assets/Redes%20video/_web/fomcore-armless-serie.mp4" aria-label="Reproducir el reel de la serie Armless de Fomcore"><img src="../Assets/thumbs/fomcore-armless-serie-m.webp" alt="Vista desde arriba de módulos de espuma Fomcore en verde, azul y terracota con el título Armless Serie" width="480" height="854" loading="lazy"><span class="pl"><i><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg></i>Reproducir</span></button>
+            <p class="hp-t">Reel · Serie Armless, Fomcore</p></li>
+        </ul>
+      </div>
+    </div>
+    <p class="soc-note">Datos de Metricool del 16 de febrero al 23 de diciembre de 2026. El crecimiento de seguidores incluye una campaña de pauta para generar prospectos. Los posts estáticos los diseñó el equipo de diseño de Gebesa.</p>
+  </div>
+</section>
+
+<!-- 7.1 · Gebesa México -->
+<section class="sec soc alt" id="gebesa-mx" aria-labelledby="h-gebesa-mx">
+  <svg class="spark" aria-hidden="true"><use href="#spark"/></svg>
+  <div class="sec-in">
+    <div class="sec-head"><h2 id="h-gebesa-mx">Gebesa México</h2><p>Contenido para Instagram, Facebook y LinkedIn.</p></div>
+    <div class="soc-top">
+      <div>
+        <p class="soc-lead">Llevo el contenido de Gebesa México en Instagram, Facebook y LinkedIn. En 2026, LinkedIn fue el canal con mejores resultados.</p>
+        <ul class="soc-did">
+          <li><svg aria-hidden="true"><use href="#spark"/></svg><span>Planeo la parrilla mensual y redacto los textos de cada red.</span></li>
+          <li><svg aria-hidden="true"><use href="#spark"/></svg><span>Armé la guía de contenido B2B de la marca.</span></li>
+          <li><svg aria-hidden="true"><use href="#spark"/></svg><span>Produzco reels de producto y de temporada, del guion a la edición.</span></li>
+        </ul>
+      </div>
+      <div>
+      <dl class="soc-stats">
+        <div><dt>Seguidores en LinkedIn</dt><dd>4,300</dd><p>453 más que al cierre de 2025</p></div>
+        <div><dt>Impresiones en LinkedIn</dt><dd>76,852</dd><p>32&nbsp;% más que en 2025</p></div>
+        <div><dt>Veces compartido en LinkedIn</dt><dd>378</dd><p>57&nbsp;% más que en 2025</p></div>
+      </dl>
+      <p class="soc-find"><strong>Lo que mostraron los datos:</strong> los documentos (carruseles en PDF) fueron el formato con más interacción en LinkedIn: 49.5&nbsp;% en promedio y 150 clics por publicación, contra 5.4&nbsp;% y 8 clics de las imágenes.</p>
+      </div>
+    </div>
+    <div class="soc-wall solo">
+      <div class="soc-g" style="--n:3">
+        <h3><svg aria-hidden="true"><use href="#spark"/></svg>Lo que mejor funcionó</h3>
+        <ul>
+          <li><figure class="vid reel still" style="margin:0"><img src="../Assets/thumbs/mx-li-showroom-gdl.webp" alt="Corte de listón en la entrada del showroom de Gebesa en Guadalajara" width="480" height="600" loading="lazy"><span class="tag">Publicación · LinkedIn</span></figure>
+            <p class="hp-t">Apertura del showroom en Guadalajara</p><p class="hp-d"><b>1,114 clics</b> y 1,326 impresiones · 87&nbsp;% de interacción</p></li>
+          <li><div class="soc-doc "><p>«Solo faltan escritorios.» Después: «unas sillas cómodas». Y de repente, la oficina se convierte en un almacén de buenas intenciones.</p><span class="tag">Documento · LinkedIn</span></div>
+            <p class="hp-t">Documento · Amueblar no es diseñar</p><p class="hp-d"><b>382 clics</b> con 368 impresiones · la interacción más alta del año</p></li>
+          <li><div class="soc-doc cielo"><p>Tres años después, el trabajo híbrido dejó de ser un experimento.</p><span class="tag">Documento · LinkedIn</span></div>
+            <p class="hp-t">Documento · Trabajo híbrido</p><p class="hp-d"><b>269 clics</b> con 406 impresiones · 68.7&nbsp;% de interacción</p></li>
+        </ul>
+      </div>
+      <p class="soc-note">Datos de Metricool. Se comparan las 243 publicaciones de LinkedIn de 2026 con las 96 de 2025. En LinkedIn, la interacción cuenta clics, reacciones y compartidos sobre las impresiones, por eso puede pasar del 100&nbsp;%.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 7.1 · Gebesa USA -->
+<section class="sec soc" id="gebesa-usa" aria-labelledby="h-gebesa-usa">
+  <svg class="spark" aria-hidden="true"><use href="#spark"/></svg>
+  <div class="sec-in">
+    <div class="sec-head"><h2 id="h-gebesa-usa">Gebesa USA</h2><p>Contenido en inglés para Instagram y Facebook de Gebesa Furniture USA.</p></div>
+    <div class="soc-top">
+      <div>
+        <p class="soc-lead">Llevo el contenido en inglés de Gebesa Furniture USA para el mercado de Estados Unidos.</p>
+        <ul class="soc-did">
+          <li><svg aria-hidden="true"><use href="#spark"/></svg><span>Armé la estrategia de contenido con cinco pilares por función.</span></li>
+          <li><svg aria-hidden="true"><use href="#spark"/></svg><span>Planeo la parrilla semana por semana y escribo los textos en inglés.</span></li>
+          <li><svg aria-hidden="true"><use href="#spark"/></svg><span>Adapto al inglés piezas de producto y reels del showroom.</span></li>
+        </ul>
+      </div>
+      <div>
+      <dl class="soc-stats">
+        <div><dt>Seguidores en Instagram</dt><dd>2,359</dd><p>81 más en 2026; en la segunda mitad de 2025 la cuenta perdió 214</p></div>
+        <div><dt>Seguidores en Facebook</dt><dd>510</dd><p>23&nbsp;% más que al cierre de 2025</p></div>
+        <div><dt>Publicaciones en Instagram</dt><dd>172</dd><p>103 fotos, 37 carruseles y 32 reels</p></div>
+      </dl>
+      <p class="soc-find"><strong>Lo que mostraron los datos:</strong> los reels tuvieron el mayor alcance: 225 personas en promedio, contra 110 de los carruseles y 89 de las fotos.</p>
+      </div>
+    </div>
+    <div class="soc-wall solo">
+      <div class="soc-g" style="--n:3">
+        <h3><svg aria-hidden="true"><use href="#spark"/></svg>Lo que mejor funcionó</h3>
+        <ul>
+          <li><button class="vid reel" type="button" data-mp4="../Assets/Redes%20video/_web/usa-open-offices.mp4" aria-label="Reproducir el reel Open offices"><img src="../Assets/thumbs/usa-open-offices-m.webp" alt="Meme en una oficina abierta con el texto «When you’re trying to gossip with your coworker, but you work in an open office»" width="480" height="853" loading="lazy"><span class="pl"><i><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg></i>Reproducir</span></button>
+            <p class="hp-t">Reel · Open offices</p><p class="hp-d"><b>710 personas alcanzadas</b> y 43 interacciones · 16 compartidos</p></li>
+          <li><button class="vid reel" type="button" data-mp4="../Assets/Redes%20video/_web/photoshoot-showroom-ghost-en.mp4" aria-label="Reproducir el reel de la visita inesperada en el showroom"><img src="../Assets/thumbs/photoshoot-showroom-ghost-en-m.webp" alt="Persona disfrazada de fantasma con lentes oscuros en un escritorio del showroom, con el texto «We did a photoshoot in our showroom»" width="600" height="1067" loading="lazy"><span class="pl"><i><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg></i>Reproducir</span></button>
+            <p class="hp-t">Reel · Visita inesperada en el showroom</p><p class="hp-d"><b>537 personas alcanzadas</b> · 26 interacciones</p></li>
+          <li><figure class="vid reel still" style="margin:0"><img src="../Assets/thumbs/usa-ascend-chocolate-carrusel.webp" alt="Escritorio de chocolate sobre fondo oscuro con el texto Have a break. Have a desk." width="540" height="675" loading="lazy"><span class="tag">Carrusel</span></figure>
+            <p class="hp-t">Carrusel · Ascend Chocolate Edition</p><p class="hp-d"><b>493 personas alcanzadas</b> · 19 interacciones</p></li>
+        </ul>
+      </div>
+      <p class="soc-note">Datos de Metricool del 1 de enero al 23 de diciembre de 2026; los de 2025 empiezan el 26 de junio. El LinkedIn de Estados Unidos no está conectado a Metricool.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Scott Sale -->
+<section class="sec case alt" id="scott" aria-labelledby="h-scott">
+  <div class="sec-in">
+    <div class="case-head">
+      <div>
+        <p class="case-k">Campañas y pauta · Elite Bike · 2025</p>
+        <h2 id="h-scott">Scott Sale</h2>
+        <p class="case-intro">Promoción nacional de bicicletas seleccionadas para generar consultas y canalizarlas a asesores y distribuidores.</p>
+        <dl class="case-facts"><div><dt>Bicicletas vendidas</dt><dd class="num">49</dd><p>con ticket registrado</p></div><div><dt>Ventas por cada $1 de pauta</dt><dd class="num">$36.85</dd></div><div><dt>ROI estimado sobre la pauta</dt><dd class="num">+1,005.4&nbsp;%</dd></div></dl>
+      </div>
+      <div class="case-hero"><div class="hero-trio"><button class="zoom sq" type="button" data-full="../Assets/img/scott/scott-lanzamiento.jpg" data-cap="Lanzamiento de la promoción en redes" data-g="scott-top" aria-label="Ampliar: Lanzamiento de la promoción en redes"><img src="../Assets/img/scott/scott-lanzamiento.jpg" alt="Pieza de lanzamiento de Scott Sale: «Tu bici soñada más cerca que nunca», 12 meses sin intereses en bicicletas seleccionadas" width="432" height="432" loading="lazy"></button><button class="zoom sq" type="button" data-full="../Assets/img/scott/scott-msi.jpg" data-cap="Mensaje de financiamiento para bicicletas seleccionadas" data-g="scott-top" aria-label="Ampliar: Mensaje de financiamiento para bicicletas seleccionadas"><img src="../Assets/img/scott/scott-msi.jpg" alt="Pieza de Scott Sale que anuncia compra a 12 meses sin intereses en modelos seleccionados" width="432" height="432" loading="lazy"></button><button class="zoom sq" type="button" data-full="../Assets/img/scott/scott-modelo.jpg" data-cap="Publicación enfocada en un modelo y su precio promocional" data-g="scott-top" aria-label="Ampliar: Publicación enfocada en un modelo y su precio promocional"><img src="../Assets/img/scott/scott-modelo.jpg" alt="Pieza de Scott Sale con la bicicleta Addict, «Domina la ruta», y su precio promocional" width="432" height="432" loading="lazy"></button></div></div>
+    </div>
+    <div class="case-cols"><div><h3>Reto</h3><p class="t">Scott Sale buscaba aprovechar el interés de compra durante la temporada de Hot Sale para impulsar la venta de bicicletas Scott seleccionadas en México. El reto era facilitar la comparación de modelos, precios promocionales y opciones a meses sin intereses, y canalizar las consultas a los asesores y distribuidores que podían darles seguimiento.</p></div><div><h3>Mi participación</h3><ul class="roles"><li><svg aria-hidden="true"><use href="#spark"/></svg><span><b>Dirección de piezas y programación</b>Definí qué piezas necesitaba la campaña y di indicaciones al equipo de Diseño Gráfico sobre qué comunicar en cada una. Programé las publicaciones de Facebook e Instagram para presentar la promoción y destacar los modelos participantes.</span></li><li><svg aria-hidden="true"><use href="#spark"/></svg><span><b>Landings de campaña</b>Creé las landings específicas de Scott Sale para concentrar la información de la promoción y ofrecer un punto de consulta a quienes llegaban desde redes y anuncios.</span></li><li><svg aria-hidden="true"><use href="#spark"/></svg><span><b>Gestión de pauta en Meta y Google Ads</b>Configuré y administré las campañas de Meta y Google Ads de la promoción, y revisé su rendimiento durante la temporada.</span></li><li><svg aria-hidden="true"><use href="#spark"/></svg><span><b>Seguimiento con asesores</b>Verifiqué con los asesores de ventas que se atendieran las consultas generadas por la campaña. El seguimiento en HubSpot permitía asignar las conversaciones y canalizar oportunidades a distribuidores.</span></li></ul></div></div><div class="case-res"><h3>Resultados</h3><dl class="kpis"><div><dt>Facebook Ads</dt><dd>2,655,495</dd><p>impresiones y 40,809 clics en enlaces</p></div><div><dt>Conversaciones</dt><dd>2,584</dd><p>iniciadas desde los anuncios</p></div><div><dt>Conversaciones atendidas en CRM</dt><dd>2,909</dd><p>1,896 clasificadas como posibles oportunidades</p></div><div><dt>Inventario promocional vendido</dt><dd>25.55&nbsp;%</dd><p>sobre los modelos participantes</p></div><div><dt>Distribuidores activos</dt><dd>63</dd><p>puntos de venta Scott en México</p></div></dl><p class="note">Cierre de campaña del 1 de mayo al 30 de junio de 2025, semanas 20 a 27. Fuente: reporte digital de Elite Bike.</p></div>
+    <details class="more"><summary><span class="c">Ver las piezas, la inversión y el alcance</span><span class="o">Cerrar</span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.5l4 4 4-4"/></svg></summary><div class="more-in"><div class="blk"><h4>Piezas de la campaña</h4><p class="t">Tres mensajes sostuvieron la campaña: el arranque de la promoción, el financiamiento a meses sin intereses y el precio de cada modelo participante.</p><ul class="gal"><li><button class="zoom sq" type="button" data-full="../Assets/img/scott/scott-lanzamiento.jpg" data-cap="Lanzamiento de la promoción en redes" data-g="scott" aria-label="Ampliar: Lanzamiento de la promoción en redes"><img src="../Assets/img/scott/scott-lanzamiento.jpg" alt="Pieza de lanzamiento de Scott Sale: «Tu bici soñada más cerca que nunca», 12 meses sin intereses en bicicletas seleccionadas" width="432" height="432" loading="lazy"></button></li><li><button class="zoom sq" type="button" data-full="../Assets/img/scott/scott-msi.jpg" data-cap="Mensaje de financiamiento para bicicletas seleccionadas" data-g="scott" aria-label="Ampliar: Mensaje de financiamiento para bicicletas seleccionadas"><img src="../Assets/img/scott/scott-msi.jpg" alt="Pieza de Scott Sale que anuncia compra a 12 meses sin intereses en modelos seleccionados" width="432" height="432" loading="lazy"></button></li><li><button class="zoom sq" type="button" data-full="../Assets/img/scott/scott-modelo.jpg" data-cap="Publicación enfocada en un modelo y su precio promocional" data-g="scott" aria-label="Ampliar: Publicación enfocada en un modelo y su precio promocional"><img src="../Assets/img/scott/scott-modelo.jpg" alt="Pieza de Scott Sale con la bicicleta Addict, «Domina la ruta», y su precio promocional" width="432" height="432" loading="lazy"></button></li><li><button class="zoom sq" type="button" data-full="../Assets/img/scott/scott-addict.jpg" data-cap="Addict · Hecha para conquistar el asfalto" data-g="scott" aria-label="Ampliar: Addict · Hecha para conquistar el asfalto"><img src="../Assets/img/scott/scott-addict.jpg" alt="Pieza de Scott Sale para la familia Addict: «Hecha para conquistar el asfalto»" width="432" height="432" loading="lazy"></button></li><li><button class="zoom sq" type="button" data-full="../Assets/img/scott/scott-contessa.jpg" data-cap="Contessa · Diseñada para tu primer gran paso" data-g="scott" aria-label="Ampliar: Contessa · Diseñada para tu primer gran paso"><img src="../Assets/img/scott/scott-contessa.jpg" alt="Pieza de Scott Sale para la familia Contessa: «Diseñada para tu primer gran paso»" width="432" height="432" loading="lazy"></button></li><li><button class="zoom sq" type="button" data-full="../Assets/img/scott/scott-genius.jpg" data-cap="Genius · Vive el trail" data-g="scott" aria-label="Ampliar: Genius · Vive el trail"><img src="../Assets/img/scott/scott-genius.jpg" alt="Pieza de Scott Sale para la familia Genius: «Vive el trail»" width="432" height="432" loading="lazy"></button></li><li><button class="zoom sq" type="button" data-full="../Assets/img/scott/scott-eride.jpg" data-cap="E-Ride · Sube el nivel" data-g="scott" aria-label="Ampliar: E-Ride · Sube el nivel"><img src="../Assets/img/scott/scott-eride.jpg" alt="Pieza de Scott Sale para la familia E-Ride: «Sube el nivel»" width="432" height="432" loading="lazy"></button></li><li><button class="zoom sq" type="button" data-full="../Assets/img/scott/scott-gravel.jpg" data-cap="Gravel · Rutas nuevas, misma pasión" data-g="scott" aria-label="Ampliar: Gravel · Rutas nuevas, misma pasión"><img src="../Assets/img/scott/scott-gravel.jpg" alt="Pieza de Scott Sale para la familia Gravel: «Rutas nuevas, misma pasión»" width="432" height="432" loading="lazy"></button></li><li><button class="zoom sq" type="button" data-full="../Assets/img/scott/scott-kids.jpg" data-cap="Kids · Diversión y aventura sobre ruedas" data-g="scott" aria-label="Ampliar: Kids · Diversión y aventura sobre ruedas"><img src="../Assets/img/scott/scott-kids.jpg" alt="Pieza de Scott Sale para la familia Kids: «Diversión y aventura sobre ruedas»" width="432" height="432" loading="lazy"></button></li><li><button class="zoom sq" type="button" data-full="../Assets/img/scott/scott-spark.jpg" data-cap="Spark · La meta es ganar" data-g="scott" aria-label="Ampliar: Spark · La meta es ganar"><img src="../Assets/img/scott/scott-spark.jpg" alt="Pieza de Scott Sale para la familia Spark: «La meta es ganar»" width="432" height="432" loading="lazy"></button></li><li><button class="zoom sq" type="button" data-full="../Assets/img/scott/scott-ransom.jpg" data-cap="Ransom · Desafía tus límites" data-g="scott" aria-label="Ampliar: Ransom · Desafía tus límites"><img src="../Assets/img/scott/scott-ransom.jpg" alt="Pieza de Scott Sale para la familia Ransom: «Desafía tus límites»" width="432" height="432" loading="lazy"></button></li></ul></div><div class="blk"><h4>Inversión y medición</h4><p class="t">Los $2,186,050 MXN corresponden a las 49 bicicletas vendidas con ticket que registraron los distribuidores durante la campaña. Esa cifra se utilizó para calcular la relación entre ventas registradas e inversión publicitaria y estimar el ROI sobre ese gasto. El ROAS de 9.78× se calculó con los $580,343 MXN de las ocho ventas directas que HubSpot atribuyó a la pauta.</p><p class="t">La inversión publicitaria fue de $59,326.80 MXN entre Meta y Google Ads.</p><div class="trio expl"><div><b>$36.85</b><span>Ventas registradas por cada $1 de pauta. Resultado de dividir $2,186,050 entre $59,326.80.</span></div><div><b>+1,005.4&nbsp;%</b><span>ROI estimado sobre el gasto publicitario. Con un margen del 30&nbsp;% antes de descontar la pauta, las ventas dejaron una contribución estimada de $655,815 MXN. Al restar la inversión quedan $596,488.20 MXN, que divididos entre $59,326.80 dan 1,005.4&nbsp;%.</span></div><div><b>9.78×</b><span>ROAS de venta directa: $580,343 MXN de ocho ventas directas que HubSpot identifica como provenientes de pauta, divididos entre $59,326.80.</span></div></div></div><div class="blk"><h4>Alcance orgánico semanal en Facebook e Instagram</h4><div class="tbl-w"><table class="tbl"><thead><tr><th scope="col">Semana</th><th scope="col">Publicaciones</th><th scope="col">Alcance</th></tr></thead><tbody><tr><td>Semana 21 · Arranque de la promoción</td><td class="n">5</td><td class="n">2,166</td></tr><tr><td>Semana 22</td><td class="n">6</td><td class="n">4,388</td></tr><tr><td>Semana 23</td><td class="n">5</td><td class="n">4,790</td></tr><tr><td>Semana 24</td><td class="n">8</td><td class="n">7,877</td></tr><tr><td>Semana 25 · Semana de mayor alcance</td><td class="n">9</td><td class="n">8,163</td></tr><tr><td>Semana 26</td><td class="n">8</td><td class="n">6,435</td></tr></tbody></table></div></div></div></details>
+  </div>
+</section>
+
+<!-- Captación y rentabilidad con Google Ads -->
+<section class="sec case" id="google-ads" aria-labelledby="h-google-ads">
+  <div class="sec-in">
+    <div class="case-head">
+      <div>
+        <p class="case-k">Campañas y pauta · Gebesa · 2026</p>
+        <h2 id="h-google-ads">Captación y rentabilidad con Google Ads</h2>
+        <p class="case-intro">Gestión de campañas de búsqueda y análisis de datos del CRM para medir la captación y la rentabilidad de la pauta.</p>
+        <dl class="case-facts"><div><dt>Cuentas</dt><dd>Mueble de oficina y Hospitality</dd></div><div><dt>Negocios ganados al mes</dt><dd class="num">+99&nbsp;%</dd></div><div><dt>Valor de lo cotizado al mes</dt><dd class="num">+44&nbsp;%</dd></div></dl>
+      </div>
+      <div class="case-hero"><div class="hero-card"><p class="hc-k">Junio a diciembre frente a enero a mayo de 2026</p><dl><div><dt>Clientes interesados al mes</dt><dd>99 → 216</dd></div><div><dt>Costo por cliente interesado</dt><dd>−27&nbsp;%</dd></div><div><dt>Regreso por cada $1 invertido</dt><dd>$1.74 → $2.18</dd></div></dl><p class="note">Diciembre con datos al día 22.</p></div></div>
+    </div>
+    <div class="case-cols"><div><h3>Mi rol</h3><ul class="roles"><li><svg aria-hidden="true"><use href="#spark"/></svg><span><b>Gestión de las campañas</b>Estructura de las campañas de búsqueda, palabras clave y ajustes de pauta para las cuentas de Mueble de oficina y Hospitality.</span></li><li><svg aria-hidden="true"><use href="#spark"/></svg><span><b>Landings de campaña</b>Defino el mensaje, el orden de las secciones y el recorrido hacia la cotización de las páginas a las que llegan los anuncios. <a class="lk" href="#diseno-web">Ver la estrategia UX</a>.</span></li><li><svg aria-hidden="true"><use href="#spark"/></svg><span><b>Medición y reporte</b>Reporte semanal de la pauta y análisis de rentabilidad con los negocios del CRM, traducido a un resumen de una página para Dirección.</span></li></ul></div><div><h3>Antes y después</h3><p class="t">Promedio mensual de enero a mayo frente a junio a diciembre de 2026.</p><div class="tbl-w"><table class="tbl"><thead><tr><th scope="col">Indicador</th><th scope="col">Enero a mayo</th><th scope="col">Junio a diciembre</th></tr></thead><tbody><tr><td>Inversión al mes</td><td>Base</td><td>+59&nbsp;%</td></tr><tr><td>Clientes interesados al mes</td><td class="n">99</td><td class="n">216 (+117&nbsp;%)</td></tr><tr><td>Costo por cliente interesado</td><td>Base</td><td>−27&nbsp;%</td></tr><tr><td>Valor de lo cotizado al mes</td><td>Base</td><td>+44&nbsp;%</td></tr><tr><td>Negocios ganados al mes</td><td>Base</td><td>+99&nbsp;%</td></tr><tr><td>De cada $100 cotizados, se ganaron</td><td class="n">$9.1</td><td class="n">$12.5</td></tr><tr><td>Regreso por cada $1 invertido</td><td class="n">$1.74</td><td class="n">$2.18 (+25&nbsp;%)</td></tr></tbody></table></div><p class="note">Fuente: tablero de rentabilidad de Google Ads en el CRM de Gebesa, con las cuentas de Hospitality y Mueble de oficina. Los montos en pesos se omiten en esta versión pública.</p></div></div>
+    <details class="more"><summary><span class="c">Ver cómo se lee el resultado</span><span class="o">Cerrar</span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.5l4 4 4-4"/></svg></summary><div class="more-in"><div class="trio expl"><div><b>Cómo se lee el «por cada $1 invertido»</b><span>No todo lo que se vende es ganancia: de cada venta se paga material, fabricación, flete y operación. Para saber si la publicidad se pagó, comparo lo invertido contra la parte de la venta que le queda a Gebesa, estimada en 15&nbsp;%. Más de $1 significa que la pauta se pagó sola y dejó ganancia.</span></div><div><b>Se pagó incluso sin diciembre</b><span>De junio a noviembre el regreso fue de $1.41 por cada $1 invertido. Junio, julio y septiembre quedaron abajo de $1; septiembre aún tiene negocios abiertos, porque una venta tarda unos 90 días en cerrarse.</span></div><div><b>Mejor cierre de lo cotizado</b><span>De cada $100 cotizados se ganaron $12.5, frente a $9.1 de enero a mayo. Los proyectos llegan más chicos, así que ganar una parte mayor de lo cotizado es el reto de 2027.</span></div></div></div></details>
+  </div>
+</section>
+
+<!-- Flora, Velia y Celio -->
+<section class="sec case alt" id="flora-velia-celio" aria-labelledby="h-flora-velia-celio">
+  <div class="sec-in">
+    <div class="case-head">
+      <div>
+        <p class="case-k">Lanzamientos · Gebesa · 2026</p>
+        <h2 id="h-flora-velia-celio">Flora, Velia y Celio</h2>
+        <p class="case-intro">Comunicación de una colección de diseño italiano y fabricación mexicana para presentar sus modelos y preparar al equipo de ventas.</p>
+        <dl class="case-facts"><div><dt>Mercados</dt><dd>México y Estados Unidos</dd></div><div><dt>Canales</dt><dd>Sitio, redes, correo y My Resource Library</dd></div><div><dt>Video</dt><dd>Lanzamiento y tutoriales de armado</dd></div></dl>
+      </div>
+      <div class="case-hero"><figure><img src="../Assets/img/sillas/sillas-familia.jpg" alt="Render de la colección: Flora, Velia y Celio sobre bloques de piedra y mármol con nopales" width="1600" height="1077" loading="lazy"><figcaption>Render de la colección</figcaption></figure></div>
+    </div>
+    <div class="case-cols"><div><h3>Reto</h3><p class="t">El lanzamiento debía adaptar una misma propuesta creativa a los canales y públicos de dos mercados. Los materiales tenían que dar a conocer la colección y ofrecer a representantes, distribuidores y profesionales del diseño la información necesaria para comparar los modelos y especificarlos en sus proyectos.</p><p class="t">El equipo comercial en México también necesitaba conocer las diferencias entre las sillas para presentarlas a sus clientes. Los videos de armado y las grabaciones de capacitación se prepararon como recursos de consulta.</p><h3 class="mt">Resultados</h3><p class="t">El lanzamiento tuvo continuidad con seis correos de seguimiento. Los recursos de producto quedaron disponibles para consulta comercial y capacitación después de la presentación inicial.</p></div><div><h3>Mi participación</h3><p class="t">Implementé la comunicación del lanzamiento a partir de la dirección creativa de Diana Moreno.</p><ul class="roles"><li><svg aria-hidden="true"><use href="#spark"/></svg><span><b>Redacción de campaña</b>Redacté los textos de redes sociales, los correos, el catálogo y los contenidos del lanzamiento para My Resource Library.</span></li><li><svg aria-hidden="true"><use href="#spark"/></svg><span><b>Adaptación por mercado</b>Ajusté los mensajes y formatos a los canales de México y Estados Unidos.</span></li><li><svg aria-hidden="true"><use href="#spark"/></svg><span><b>Email marketing</b>Organicé la secuencia de correos de presentación y seguimiento.</span></li><li><svg aria-hidden="true"><use href="#spark"/></svg><span><b>Producción audiovisual</b>Realicé el video de lanzamiento, los teasers y los videos de armado.</span></li><li><svg aria-hidden="true"><use href="#spark"/></svg><span><b>Gestión de recursos</b>Coordiné la carga de los materiales en la biblioteca de Gebesa en My Resource Library.</span></li><li><svg aria-hidden="true"><use href="#spark"/></svg><span><b>Relaciones públicas</b>Gestioné la publicación del comunicado para el mercado norteamericano.</span></li><li><svg aria-hidden="true"><use href="#spark"/></svg><span><b>Capacitación comercial</b>Coordiné la grabación de las sesiones para el equipo comercial en México.</span></li></ul></div></div>
+    <details class="more"><summary><span class="c">Ver el video, los correos y los recursos</span><span class="o">Cerrar</span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.5l4 4 4-4"/></svg></summary><div class="more-in"><div class="blk two"><div><h4>Video de lanzamiento</h4><button class="vid" type="button" data-yt="I5cs3jN6sR4" aria-label="Reproducir el video de lanzamiento de Flora, Velia y Celio"><img src="../Assets/img/sillas/sillas-video.jpg" alt="Fotograma del video de lanzamiento: detalle del mecanismo y la base de una silla sobre fondo verde" width="1280" height="720" loading="lazy"><span class="pl"><i><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg></i>Reproducir</span></button><p class="note">Los teasers se adaptaron a formatos horizontal y vertical para el sitio y las redes sociales.</p></div><div><h4>Sitio y redes por mercado</h4><button class="zoom" type="button" data-full="../Assets/img/sillas/sillas-lanzamiento.jpg" data-cap="Banner de lanzamiento en el sitio" data-g="flora" aria-label="Ampliar: Banner de lanzamiento en el sitio"><img src="../Assets/img/sillas/sillas-lanzamiento.jpg" alt="Banner de lanzamiento con las tres sillas en sus escenarios" width="1400" height="788" loading="lazy"></button><p class="t"><b>México.</b> La colección se presentó en el sitio y en redes con el mensaje «Diseño italiano, hecho por Gebesa».</p><p class="t"><b>Estados Unidos.</b> Los contenidos en inglés dirigieron a representantes y distribuidores a las fichas técnicas y al configurador.</p></div></div><div class="blk"><h4>Correos y catálogo</h4><p class="t">Los correos de lanzamiento presentaron la colección y sus mecanismos. La serie de seguimiento profundizó en las diferencias entre los modelos, los acabados y el uso del configurador. El catálogo reunió la información de los modelos y sus características para consulta comercial.</p><ul class="gal tall"><li><button class="zoom" type="button" data-full="../Assets/img/mailings/sillas-mecanismos.jpg" data-cap="Mecanismos · Three mechanisms, three levels of ergonomic technology" data-g="flora-mails" aria-label="Ampliar: Mecanismos · Three mechanisms, three levels of ergonomic technology"><img src="../Assets/img/mailings/sillas-mecanismos-th.jpg" alt="Primera pantalla del correo de mecanismos: las tres sillas sobre rocas y el titular Three mechanisms, three levels of ergonomic technology" width="720" height="900" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/mailings/sillas-lanzamiento-mail.jpg" data-cap="Lanzamiento · They’re here · Three new designs" data-g="flora-mails" aria-label="Ampliar: Lanzamiento · They’re here · Three new designs"><img src="../Assets/img/mailings/sillas-lanzamiento-mail-th.jpg" alt="Primera pantalla del correo de lanzamiento: titular They’re here y las tres sillas sobre fondos verde, gris y durazno" width="720" height="900" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/mailings/sillas-m1-flora.jpg" data-cap="M1 · Flora · The most stylish chair in the collection" data-g="flora-mails" aria-label="Ampliar: M1 · Flora · The most stylish chair in the collection"><img src="../Assets/img/mailings/sillas-m1-flora-th.jpg" alt="Primera pantalla del correo M1: Meet Flora, The most stylish chair in the collection, con la silla sobre fondo verde" width="720" height="900" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/mailings/sillas-m2-velia.jpg" data-cap="M2 · Velia · Fits anywhere, anyplace, anytime" data-g="flora-mails" aria-label="Ampliar: M2 · Velia · Fits anywhere, anyplace, anytime"><img src="../Assets/img/mailings/sillas-m2-velia-th.jpg" alt="Primera pantalla del correo M2: Meet Velia con la silla de respaldo en Y" width="720" height="900" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/mailings/sillas-m3-celio.jpg" data-cap="M3 · Celio · Where elegance and design meet" data-g="flora-mails" aria-label="Ampliar: M3 · Celio · Where elegance and design meet"><img src="../Assets/img/mailings/sillas-m3-celio-th.jpg" alt="Primera pantalla del correo M3: Meet Celio con la silla sobre fondo rosa" width="720" height="900" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/mailings/sillas-m4-telas.jpg" data-cap="M4 · Color y telas · The project sets the palette" data-g="flora-mails" aria-label="Ampliar: M4 · Color y telas · The project sets the palette"><img src="../Assets/img/mailings/sillas-m4-telas-th.jpg" alt="Primera pantalla del correo M4: muestras de telas de colores y las tres sillas" width="720" height="900" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/mailings/sillas-m5-configurador.jpg" data-cap="M5 · Configurador · Build it in the configurator" data-g="flora-mails" aria-label="Ampliar: M5 · Configurador · Build it in the configurator"><img src="../Assets/img/mailings/sillas-m5-configurador-th.jpg" alt="Primera pantalla del correo M5: maqueta del configurador con Flora en varias telas" width="720" height="900" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/mailings/sillas-m6-guia.jpg" data-cap="M6 · Guía rápida · Which chair for which project?" data-g="flora-mails" aria-label="Ampliar: M6 · Guía rápida · Which chair for which project?"><img src="../Assets/img/mailings/sillas-m6-guia-th.jpg" alt="Primera pantalla del correo M6: Which chair for which project, con Flora a todo lo ancho" width="720" height="900" loading="lazy"></button></li></ul></div><div class="blk two"><div><h4>My Resource Library</h4><p class="t">La biblioteca reúne materiales que arquitectos, diseñadores, representantes y distribuidores consultan para especificar mobiliario. La plataforma también permite que estudiantes de arquitectura y diseño conozcan la marca desde su formación.</p><button class="zoom" type="button" data-full="../Assets/img/sillas/sillas-mrl.jpg" data-cap="My Resource Library · Presencia y recursos de Gebesa" data-g="flora" aria-label="Ampliar: My Resource Library · Presencia y recursos de Gebesa"><img src="../Assets/img/sillas/sillas-mrl.jpg" alt="Captura de los recursos de Gebesa en My Resource Library: brochure, catálogo de acabados, garantía y las categorías de producto, con la silla Flora en la portada" width="1400" height="875" loading="lazy"></button></div><div><h4>Comunicado de prensa</h4><p class="t">El comunicado presentó la colección a profesionales del mobiliario en Norteamérica y explicó las diferencias entre los modelos, como sus mecanismos, configuraciones y garantías. 22 de octubre de 2026, en inglés.</p><button class="zoom" type="button" data-full="../Assets/img/sillas/sillas-press-mrl.jpg" data-cap="Publicación en My Resource Library · 22 de octubre de 2026" data-g="flora" aria-label="Ampliar: Publicación en My Resource Library · 22 de octubre de 2026"><img src="../Assets/img/sillas/sillas-press-mrl.jpg" alt="Comunicado del lanzamiento publicado en My Resource Library" width="1280" height="720" loading="lazy"></button><p class="t"><a class="lk" href="https://home.myresourcelibrary.com/italian-design-gebesa-craftsmanship-meet-flora-velia-and-celio/" target="_blank" rel="noopener noreferrer">Leer el comunicado ↗</a></p></div></div><div class="blk two"><div><h4>Capacitación comercial</h4><p class="t">Los videos subtitulados de armado de Velia y Celio y las grabaciones de capacitación quedaron como recursos de consulta para el equipo comercial en México.</p></div><div><button class="zoom" type="button" data-full="../Assets/img/sillas/sillas-armado.jpg" data-cap="Video de armado de Velia, uso interno" data-g="flora" aria-label="Ampliar: Video de armado de Velia, uso interno"><img src="../Assets/img/sillas/sillas-armado.jpg" alt="Cuadro del video de armado: una persona muestra la estructura interna del respaldo de una silla, con subtítulos en español" width="800" height="450" loading="lazy"></button></div></div></div></details>
+  </div>
+</section>
+
+<!-- Vertex y Pebble -->
+<section class="sec case" id="vertex-pebble" aria-labelledby="h-vertex-pebble">
+  <div class="sec-in">
+    <div class="case-head">
+      <div>
+        <p class="case-k">Lanzamientos · Gebesa · 2026</p>
+        <h2 id="h-vertex-pebble">Vertex y Pebble</h2>
+        <p class="case-intro">Secuencia de correos para presentar dos sillones lounge y facilitar la consulta de sus especificaciones.</p>
+        <dl class="case-facts"><div><dt>Audiencia</dt><dd>Representantes y distribuidores en EE.&nbsp;UU.</dd></div><div><dt>Estrategia</dt><dd>Revelación gradual, de los detalles a la pieza completa</dd></div><div><dt>Producción</dt><dd>Herramienta propia para el HTML y los enlaces con UTM</dd></div></dl>
+      </div>
+      <div class="case-hero"><figure><img src="../Assets/img/mailings/vp-portada.jpg?v=3" alt="Inicio del correo de lanzamiento: Introducing Vertex and Pebble, lounge seating, con los sillones verdes en una sala" width="1080" height="720" loading="lazy"></figure></div>
+    </div>
+    <div class="case-cols"><div><h3>Mi rol</h3><p class="t">Planeé la secuencia de correos, redacté los textos, definí la estructura visual y produje las piezas. La campaña se envió en noviembre de 2026.</p><h3 class="mt">Tres correos, un solo ritmo</h3><p class="t">El primer teaser muestra fragmentos de los sillones, la pata de madera y la textura de la tela, sin revelar la pieza completa, y cierra con «Coming soon». El segundo llega un día antes del lanzamiento con una vista cenital de los dos asientos y «The wait ends tomorrow». El correo de lanzamiento presenta todo: el render ambientado, cada sillón con su lema, el comparativo de tamaños, acabados, tapicería y las descargas para especificar.</p></div><div><ul class="gal mails3"><li><button class="zoom" type="button" data-full="../Assets/img/mailings/vp-teaser-1.jpg" data-cap="Teaser 1 · New forms. Fresh possibilities. · Coming soon" data-g="vp" aria-label="Ampliar: Teaser 1 · New forms. Fresh possibilities. · Coming soon"><img src="../Assets/img/mailings/vp-teaser-1-th.jpg" alt="Primera pantalla del Teaser 1: titular New forms. Fresh possibilities. y un acercamiento a los sillones" width="720" height="1280" loading="lazy"></button><p class="note">Teaser 1. Detalles del producto y un cierre abierto: «Coming soon».</p></li><li><button class="zoom" type="button" data-full="../Assets/img/mailings/vp-teaser-2.jpg" data-cap="Teaser 2 · New forms. Fresh possibilities. · The wait ends tomorrow" data-g="vp" aria-label="Ampliar: Teaser 2 · New forms. Fresh possibilities. · The wait ends tomorrow"><img src="../Assets/img/mailings/vp-teaser-2-th.jpg" alt="Primera pantalla del Teaser 2: titular New forms. Fresh possibilities. y vista cenital de los dos sillones" width="720" height="1164" loading="lazy"></button><p class="note">Teaser 2. Vista cenital de los dos sillones un día antes: «The wait ends tomorrow».</p></li><li><button class="zoom" type="button" data-full="../Assets/img/mailings/vp-launching.jpg" data-cap="Lanzamiento · Introducing Vertex and Pebble · Lounge seating" data-g="vp" aria-label="Ampliar: Lanzamiento · Introducing Vertex and Pebble · Lounge seating"><img src="../Assets/img/mailings/vp-launching-th.jpg" alt="Primera pantalla del correo de lanzamiento: Introducing Vertex and Pebble, Lounge seating" width="720" height="1280" loading="lazy"></button><p class="note">Lanzamiento. Presentación completa de Vertex y Pebble, con tamaños, acabados, tapicería y descargas.</p></li></ul></div></div>
+    <details class="more"><summary><span class="c">Ver las decisiones de diseño y la producción</span><span class="o">Cerrar</span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.5l4 4 4-4"/></svg></summary><div class="more-in"><div class="trio expl four"><div><b>Estilo catálogo</b><span>Fondo blanco, tipografía Poppins, el nombre del sillón en gran tamaño detrás del render y botones rectos. Los correos siguen la línea del catálogo que los representantes reciben después.</span></div><div><b>Texto que se lee de un vistazo</b><span>Frases de una línea, peso de letra normal y alineación a la izquierda. Cada sillón tiene un lema: «Comfort has a new angle» para Vertex y «Shaped by nature. Made to welcome.» para Pebble.</span></div><div><b>Información para especificar</b><span>Comparativo de los tres tamaños, prueba ANSI/BIFMA X5.4, patas de madera solo en Vertex, colecciones de tela de Duvaltex y Ultrafabrics y material del cliente (COM). Tres descargas: catálogo, cut sheet y one pager.</span></div><div><b>Teasers sin saturar</b><span>Fragmentos y texturas, sin precios ni especificaciones, para crear expectativa en dos envíos cortos antes del lanzamiento.</span></div></div><div class="blk"><h4>Cómo se produjeron</h4><p class="t">Cada correo se construye a partir de una especificación de bloques con una herramienta que desarrollé con IA. De ahí salen la pieza completa en imagen, las secciones recortadas para asignar un enlace a cada botón, el mapa de enlaces con UTM y el ensamblado HTML a 600 px para la plataforma de envío.</p><p class="t">Cuando los renders del producto cambiaron, las tres piezas se reconstruyeron con las imágenes nuevas y los mismos textos. Las versiones que se muestran son las de noviembre de 2026.</p></div></div></details>
+  </div>
+</section>
+
+<!-- Punto de Encuentro Guadalajara -->
+<section class="sec case alt" id="showroom-gdl" aria-labelledby="h-showroom-gdl">
+  <div class="sec-in">
+    <div class="case-head">
+      <div>
+        <p class="case-k">Organización de eventos · Gebesa · 2026</p>
+        <h2 id="h-showroom-gdl">Punto de Encuentro Guadalajara</h2>
+        <p class="case-intro">Apertura del showroom para que arquitectos e interioristas compararan acabados y consultaran a los asesores sobre soluciones para sus proyectos.</p>
+        <dl class="case-facts"><div><dt>Audiencia</dt><dd>CEOs, arquitectos e interioristas</dd></div><div><dt>Estrategia multicanal</dt><dd>Radio, prensa, redes y convocatoria digital</dd></div><div><dt>Impresiones registradas</dt><dd class="num">408,538</dd><p>en Facebook y LinkedIn</p></div></dl>
+      </div>
+      <div class="case-hero"><figure><img src="../Assets/gdl/showroom-1.jpg" alt="Fachada iluminada del showroom de Gebesa en Guadalajara" width="1600" height="1065" loading="lazy"></figure></div>
+    </div>
+    <div class="case-cols"><div><h3>Reto</h3><p class="t">El showroom de Gebesa en Guadalajara ya estaba en operación y necesitaba una apertura formal. La inauguración debía dar a conocer la nueva ubicación y establecer relaciones con arquitectos e interioristas del occidente del país.</p><p class="t">La visita debía mostrar cómo podían usar el showroom para sus propios proyectos. Los invitados podían comparar acabados, explorar opciones de mobiliario y conocer a los asesores con quienes dar seguimiento a una especificación o cotización.</p></div><div><h3>Mi participación</h3><p class="t">Definí la estrategia de convocatoria, desarrollé los mensajes de invitación, coordiné el programa y preparé la comunicación posterior al evento. Trabajé con Ventas, Diseño y Dirección, con apoyo del equipo web y de los medios participantes.</p><p class="t"><b>Entregables:</b> invitación y landing de registro, programa, boletín de prensa, guiones de radio y propuestas para redes.</p></div></div><div class="case-res"><h3>Resultados</h3><p class="t">La inauguración tuvo cobertura en radio, medios digitales y prensa impresa. Gebesa también compartió el showroom y lo ocurrido durante la apertura en sus propios canales.</p><dl class="kpis"><div><dt>Nota en Imagen Radio</dt><dd>12,080</dd><p>vistas de página, 121&nbsp;% de la meta acordada con el medio</p></div><div><dt>Difusión en Facebook · Grupo Imagen</dt><dd>407,215</dd><p>impresiones, 136&nbsp;% de la meta</p></div><div><dt>Cobertura de Players of Life</dt><dd>23,334</dd><p>impactos entre redes, reel y nota digital</p></div><div><dt>Publicación de Gebesa en LinkedIn</dt><dd>1,104</dd><p>clics con 1,323 impresiones</p></div></dl></div>
+    <details class="more"><summary><span class="c">Ver la convocatoria, el programa y la cobertura</span><span class="o">Cerrar</span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.5l4 4 4-4"/></svg></summary><div class="more-in"><div class="blk two"><div><h4>Convocatoria y registro</h4><p class="t"><b>A quién invitamos.</b> Trabajé con Ventas para identificar perfiles de arquitectura y diseño de interiores, integrar las listas de los asesores y dar seguimiento a las invitaciones. Los contactos aportados por los asesores permitían dirigir la convocatoria a quienes podían incorporar las soluciones de Gebesa en una especificación o recomendar una visita al showroom a sus clientes.</p><p class="t"><b>Qué ofrecía la invitación.</b> Con Diseño trabajé el aviso de fecha, la invitación y la landing de registro. La charla de Tania Quirarte daba una razón profesional para asistir. La landing resolvía las preguntas prácticas en cuatro pantallas. La portada mostraba la fecha y la cuenta regresiva. Las siguientes presentaban a la invitada, explicaban cómo llegar y permitían reservar lugar.</p><p class="t"><b>Cómo dimos seguimiento.</b> El correo fue el canal principal para invitar y enviar recordatorios. El plan contempló WhatsApp para confirmar la asistencia y dar seguimiento individual a los contactos de los asesores.</p></div><div><button class="zoom" type="button" data-full="../Assets/gdl/invitacion-landing-completa.jpg" data-cap="Las cuatro pantallas de la landing de invitación y registro." data-g="gdl" aria-label="Ampliar: Las cuatro pantallas de la landing de invitación y registro."><img src="../Assets/gdl/invitacion-landing.jpg" alt="Invitación a la apertura con tres fotos del showroom, la fecha del evento y una cuenta regresiva" width="1600" height="1000" loading="lazy"></button><p class="note">Página publicada en gebesa.com. Haz clic para ver las cuatro pantallas.</p></div></div><div class="blk"><h4>De la conferencia al recorrido por el showroom</h4><p class="t">Participé en la definición del programa. El orden importaba porque el contenido de la charla debía dar paso a una visita de trabajo y dejar tiempo para que los invitados hablaran con los asesores al final.</p><ol class="steps"><li><b>Conferencia</b><span>Coordiné con la arquitecta Tania Quirarte el tema y los requerimientos técnicos de su conferencia. La charla abrió la noche con contenido dirigido a la audiencia de arquitectura y diseño.</span></li><li><b>Recorrido guiado</b><span>Los asistentes recorrieron el showroom en cuatro grupos. Las estaciones les dieron tiempo para observar soluciones de cerca y comparar acabados y posibilidades de personalización según el tipo de espacio que estaban diseñando.</span></li><li><b>Conversación con asesores</b><span>El encuentro terminó con un espacio de networking. Los invitados podían retomar lo que habían visto durante la visita, resolver dudas con el equipo comercial e identificar a quién acudir para una consulta posterior.</span></li></ol><ul class="gal wide"><li><button class="zoom" type="button" data-full="../Assets/gdl/tania-quirarte.jpg" data-cap="La arquitecta Tania Quirarte durante la conferencia." data-g="gdl" aria-label="Ampliar: La arquitecta Tania Quirarte durante la conferencia."><img src="../Assets/gdl/tania-quirarte.jpg" alt="Tania Quirarte habla con micrófono frente a los invitados" width="1600" height="1065" loading="lazy"></button><p class="note">La arquitecta Tania Quirarte durante la conferencia.</p></li><li><button class="zoom" type="button" data-full="../Assets/gdl/img-0267.jpg" data-cap="Una estación de trabajo durante la visita guiada, con asesoría del equipo de Gebesa." data-g="gdl" aria-label="Ampliar: Una estación de trabajo durante la visita guiada, con asesoría del equipo de Gebesa."><img src="../Assets/gdl/img-0267.jpg" alt="Invitados observan una estación de trabajo y conversan con un asesor" width="1600" height="1065" loading="lazy"></button><p class="note">Una estación de trabajo durante la visita guiada, con asesoría del equipo de Gebesa.</p></li><li><button class="zoom" type="button" data-full="../Assets/gdl/img-0302.jpg" data-cap="Conversaciones entre los invitados y el equipo de Gebesa tras el recorrido." data-g="gdl" aria-label="Ampliar: Conversaciones entre los invitados y el equipo de Gebesa tras el recorrido."><img src="../Assets/gdl/img-0302.jpg" alt="Profesionales conversan en grupos dentro del showroom" width="1600" height="1065" loading="lazy"></button><p class="note">Conversaciones entre los invitados y el equipo de Gebesa tras el recorrido.</p></li><li><button class="zoom" type="button" data-full="../Assets/gdl/rogelio-lares-1.jpg" data-cap="Rogelio Lares, gerente comercial de Gebesa, durante el corte de listón." data-g="gdl" aria-label="Ampliar: Rogelio Lares, gerente comercial de Gebesa, durante el corte de listón."><img src="../Assets/gdl/rogelio-lares-1.jpg" alt="Rogelio Lares corta el listón azul a la entrada del showroom" width="1600" height="1065" loading="lazy"></button><p class="note">Rogelio Lares, gerente comercial de Gebesa, durante el corte de listón.</p></li></ul></div><div class="blk two"><div><h4>Cobertura en medios</h4><p class="t">Preparé el boletín que sirvió de base a las notas de Grupo Imagen y Players, y escribí los guiones de dos spots de radio de 20 segundos. Con Grupo Imagen coordiné la nota de Imagen Radio y los spots. Players cubrió el evento con historias y un reel, y publicó la nota en su sitio y en la revista impresa.</p><p class="t">La nota sobre oficinas a medida salió el 28 de octubre. El reporte de Grupo Imagen suma la difusión en las páginas de Facebook de Imagen Radio, Imagen TV y Excélsior.</p><p class="t">Players reportó 23,334 impactos: 1,645 de alcance en las historias del 8 de octubre; 8,800 reproducciones, 7,228 de alcance y 4,255 interacciones del reel del 13 de octubre en @players_gdl, y 995 vistas de la nota digital, con 9,211 de alcance en sus redes. La revista dedicó una doble página al evento en la sección Dossier.</p><p class="t"><a class="lk" href="https://www.imagenradio.com.mx/noticias/gebesa-inaugura-showroom-guadalajara-para-crear-oficinas-medida" target="_blank" rel="noopener noreferrer">Leer la nota en Imagen Radio ↗</a> · <a class="lk" href="https://playersoflife.com/branded-content/gebesa-inaugura-showroom-en-guadalajara/" target="_blank" rel="noopener noreferrer">Leer la nota en Players of Life ↗</a></p></div><div><button class="zoom" type="button" data-full="../Assets/gdl/players-revista.jpg" data-cap="Cobertura impresa de Players of Life en la sección Dossier." data-g="gdl" aria-label="Ampliar: Cobertura impresa de Players of Life en la sección Dossier."><img src="../Assets/gdl/players-revista-th.jpg" alt="Doble página de Players con fotos de la apertura y datos del showroom" width="1600" height="1046" loading="lazy"></button><p class="note">Edición impresa de Players of Life.</p></div></div><div class="blk"><h4>Publicaciones de Gebesa</h4><p class="t">Preparé propuestas para LinkedIn y para el carrusel de Instagram. LinkedIn publicó una selección de imágenes el 14 de octubre y compartió la nota de Players el 21. Instagram presentó el showroom en un segundo carrusel el 16.</p><ul class="gal posts"><li><a class="post" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7516227435772874753" target="_blank" rel="noopener noreferrer"><img src="../Assets/gdl/li-post.jpg" alt="" width="1280" height="720" loading="lazy"><span>Ver la publicación de Gebesa en LinkedIn ↗</span></a></li><li><a class="post" href="https://www.instagram.com/p/Dej7RPjiIe2/" target="_blank" rel="noopener noreferrer"><img src="../Assets/gdl/ig-post.jpg" alt="" width="1080" height="1350" loading="lazy" style="object-position:top"><span>Ver el carrusel de Gebesa en Instagram ↗</span></a></li><li><a class="post" href="https://www.linkedin.com/feed/update/urn:li:share:7518693365186560000" target="_blank" rel="noopener noreferrer"><img src="../Assets/gdl/li-players.jpg" alt="" width="1280" height="720" loading="lazy"><span>Ver la nota de Players compartida en LinkedIn ↗</span></a></li></ul></div><div class="blk"><h4>Seguimiento comercial</h4><p class="t">El plan contempló revisar las citas agendadas durante las dos semanas posteriores al evento y las cotizaciones generadas en un plazo de 60 días. Estos indicadores se definieron para observar qué conversaciones se convertían en oportunidades concretas para Ventas.</p><p class="t">La decisión que repetiría es definir primero qué puede hacer el invitado con la experiencia. En este caso, el recorrido convirtió el showroom en un espacio de consulta. Los profesionales podían comparar materiales con su proyecto en mente y salir con un contacto para retomar la conversación.</p></div></div></details>
+  </div>
+</section>
+
+<!-- Dealers Meeting -->
+<section class="sec case" id="dealers-meeting" aria-labelledby="h-dealers-meeting">
+  <div class="sec-in">
+    <div class="case-head">
+      <div>
+        <p class="case-k">Organización de eventos · Elite Bike · 2025</p>
+        <h2 id="h-dealers-meeting">Dealers Meeting</h2>
+        <p class="case-intro">Encuentro para presentar la nueva gama de bicicletas a la red de distribuidores.</p>
+        <dl class="case-facts"><div><dt>Sede</dt><dd>Torreón, Coahuila</dd></div><div><dt>Temporada presentada</dt><dd class="num">2026</dd></div><div><dt>Presentaciones</dt><dd>Diseño de materiales para la nueva gama</dd></div></dl>
+      </div>
+      <div class="case-hero"><button class="vid" type="button" data-yt="evDOHGZvjgE" aria-label="Reproducir el resumen del Dealers Meeting MY26 de Elite Bike México"><img src="../Assets/img/eventos/dealers-meeting-my26.jpg" alt="Fotograma del video del Dealers Meeting MY26 de Elite Bike México" width="1280" height="720" loading="lazy"><span class="pl"><i><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg></i>Reproducir</span></button><p class="note">El encuentro en video. Video oficial de Elite Bike México.</p></div>
+    </div>
+    <div class="case-cols"><div><h3>Reto</h3><p class="t">Elite Bike necesitaba preparar a su red de distribuidores para la temporada 2026. El encuentro debía permitirles conocer de primera mano los nuevos modelos, entender las diferencias entre las bicicletas y reunir información para orientar a sus clientes en los puntos de venta.</p><p class="t">También era una oportunidad para fortalecer la relación con los distribuidores al inicio de la temporada. Reunirlos en Torreón les daba un espacio para conversar con el equipo de Elite Bike y resolver dudas sobre la nueva gama.</p></div><div><h3>Mi rol</h3><ul class="roles"><li><svg aria-hidden="true"><use href="#spark"/></svg><span><b>Selección y seguimiento de invitados</b>Participé en la selección de los distribuidores invitados, priorizando a quienes habían mostrado mayor compromiso con la marca durante el año. Di seguimiento a las invitaciones y gestioné las confirmaciones de asistencia.</span></li><li><svg aria-hidden="true"><use href="#spark"/></svg><span><b>Diseño de las presentaciones de producto</b>Diseñé las presentaciones que el equipo utilizó durante el encuentro para dar a conocer a los distribuidores los nuevos modelos de la temporada 2026.</span></li><li><svg aria-hidden="true"><use href="#spark"/></svg><span><b>Logística de asistentes</b>Gestioné las reservaciones de hotel, la recepción de los asistentes y el servicio de alimentos del encuentro.</span></li></ul></div></div>
+    
+  </div>
+</section>
+
+<!-- Casos de éxito para ventas -->
+<section class="sec case alt" id="casos-exito" aria-labelledby="h-casos-exito">
+  <div class="sec-in">
+    <div class="case-head">
+      <div>
+        <p class="case-k">Casos de éxito · Gebesa · 2026</p>
+        <h2 id="h-casos-exito">Casos de éxito para ventas</h2>
+        <p class="case-intro">Documentación de instalaciones terminadas para dar al equipo comercial referencias que pudiera compartir con prospectos.</p>
+        <dl class="case-facts"><div><dt>Sectores</dt><dd>Gobierno, comercio y educación</dd></div><div><dt>Formatos</dt><dd>Testimoniales, recorridos y artículos</dd></div><div><dt>Negocios generados</dt><dd class="num">2</dd><p>a partir del testimonial</p></div></dl>
+      </div>
+      <div class="case-hero"><figure><img src="../Assets/img/casos/casos-portada.jpg" alt="Área operativa de Ciudad Judicial de Saltillo con estaciones de trabajo y sillas instaladas por Gebesa" width="1024" height="683" loading="lazy"></figure></div>
+    </div>
+    <div class="case-cols"><div><h3>Reto</h3><p class="t">El equipo comercial de Gebesa necesitaba evidencia de los proyectos realizados para mostrar a clientes y prospectos qué tipo de instalaciones podía resolver la empresa, a qué escala y qué organizaciones habían confiado en ella. Incorporar la documentación al cierre de los proyectos permitía reunir información de primera mano, registrar los espacios terminados y recuperar la experiencia del cliente.</p><p class="t">Publicar los casos en ese momento también daba visibilidad al trabajo de Gebesa y ayudaba a posicionar la marca en distintos sectores. Para un prospecto, conocer un proyecto similar al suyo ofrecía una referencia concreta para evaluar la capacidad de Gebesa y respaldar su elección ante el equipo de compras.</p></div><div><h3>Mi participación</h3><p class="t">Coordiné con el líder nacional de ventas la identificación y el registro de proyectos para convertirlos en casos de éxito. Definí un proceso común para documentarlos y publicarlos.</p><ol class="steps two"><li><b>Registro mínimo</b><span>Datos del cliente, sus requerimientos, el alcance del proyecto y el mobiliario instalado.</span></li><li><b>Selección</b><span>Criterios para priorizar proyectos según su escala, su relevancia para el sector y su utilidad comercial.</span></li><li><b>Autorización</b><span>Permisos de grabación y consentimiento formal del cliente para publicar su nombre, testimonio e imágenes.</span></li><li><b>Estructura editorial</b><span>Un formato común para explicar qué necesitaba el cliente, cómo se resolvió y cuál fue el resultado.</span></li></ol><p class="t">Preparé los guiones de entrevista, realicé grabaciones y coordiné al equipo de producción. Edité todos los videos del proyecto y seleccioné y ajusté las fotografías. Con ese material preparé piezas para el blog, redes sociales y el equipo comercial, y propuse acciones de difusión con seguimiento en Meta y LinkedIn.</p></div></div><div class="case-res"><h3>Resultados</h3><p class="t">Gebesa reunió evidencia visual y documental de proyectos en gobierno, comercio y educación. Los testimonios, recorridos, fotografías y artículos dieron al equipo comercial ejemplos concretos para mostrar a sus prospectos el alcance de las instalaciones y las soluciones aplicadas en cada sector.</p><p class="t">El proyecto también dejó un proceso reutilizable para seleccionar, documentar y publicar nuevos casos. Así, el equipo podía ampliar sus materiales de venta conforme se completaran nuevas instalaciones.</p><ul class="trio cards"><li><button class="vid" type="button" data-yt="djLiSgxsAxE" aria-label="Reproducir el video testimonial de Ciudad Judicial de Saltillo"><img src="../Assets/img/casos/cj-video.jpg" alt="Fotograma del video testimonial de Ciudad Judicial de Saltillo" width="1280" height="720" loading="lazy"><span class="pl"><i><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg></i>Reproducir</span></button><h4>Ciudad Judicial de Saltillo</h4><p class="cs">Poder Judicial de Coahuila · Sector público</p><p class="t">Gebesa equipó cuatro plantas, con 680 espacios de trabajo y 14 salas de audiencia. El proyecto muestra el alcance de una instalación que reunió, dentro de una misma sede, soluciones para áreas operativas, oficinas privadas, salas de juntas y espacios destinados a la justicia oral.</p><p class="t"><a class="lk" href="https://blog.gebesa.com/equipando-ciudad-judicial-saltillo-gebesa" target="_blank" rel="noopener noreferrer">Leer el caso en el blog ↗</a></p></li><li><button class="vid" type="button" data-yt="OCtFmYXC3K0" aria-label="Reproducir el video del caso MAHA"><img src="../Assets/img/casos/maha-video.jpg" alt="Portada del video: entrevista en el showroom de MAHA con copas de colores al fondo y el título «MAHA, caso de éxito»" width="1280" height="720" loading="lazy"><span class="pl"><i><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg></i>Reproducir</span></button><h4>MAHA</h4><p class="cs">Comercio · Torreón</p><p class="t">El paso de tienda en línea a showroom físico le permitió a MAHA mostrar su catálogo en un espacio donde los clientes podían ver los productos en persona. Gebesa equipó el showroom con mobiliario de exhibición, incluidas estanterías a medida para vajilla y cristalería.</p><p class="t"><a class="lk" href="https://blog.gebesa.com/el-showroom-de-maha-innovacion-y-diseno-que-inspiran" target="_blank" rel="noopener noreferrer">Leer sobre el showroom en el blog ↗</a></p></li><li><button class="vid" type="button" data-yt="qSKBKmO-CWU" aria-label="Reproducir el video testimonial de Ibero Torreón"><img src="../Assets/img/casos/ibero-video.jpg" alt="Portada del caso de éxito Ibero: letras rojas IBERO frente al edificio de la universidad" width="1280" height="720" loading="lazy"><span class="pl"><i><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg></i>Reproducir</span></button><h4>Ibero Torreón</h4><p class="cs">Universidad Iberoamericana Torreón · Educación</p><p class="t">El equipamiento abarcó aulas, talleres, un laboratorio de cómputo y el Ibero Room, un área de descanso y convivencia. El testimonial reúne la perspectiva del personal de la universidad y de los estudiantes. El caso también cuenta con un recorrido de 53 segundos y cobertura fotográfica.</p></li></ul></div>
+    <details class="more"><summary><span class="c">Ver el uso comercial y más proyectos</span><span class="o">Cerrar</span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.5l4 4 4-4"/></svg></summary><div class="more-in"><div class="blk"><h4>Uso comercial del testimonial de Ciudad Judicial</h4><p class="t">El equipo comercial utilizó el testimonial como referencia de la experiencia de Gebesa en el sector público y como apoyo durante el proceso comercial con estas instituciones.</p><div class="tbl-w"><table class="tbl"><thead><tr><th scope="col">Institución</th><th scope="col">Avance comercial</th><th scope="col">Monto</th></tr></thead><tbody><tr><td>Fiscalía General de la República</td><td>Negocio cerrado</td><td class="n">$5,542,280 MXN</td></tr><tr><td>Poder Judicial de Nayarit</td><td>Oportunidad</td><td class="n">$4,000,000 MXN</td></tr><tr><td>Gobierno del Estado de Durango</td><td>Negocio cerrado</td><td class="n">$27,574 MXN</td></tr><tr><td>Poder Judicial de Chihuahua</td><td>En prospección</td><td>—</td></tr></tbody></table></div></div><div class="blk"><h4>Más proyectos en el blog</h4><p class="t">Casos publicados en el blog de Gebesa. Cada tarjeta abre el artículo en una pestaña nueva.</p><ul class="blog"><li><a href="https://blog.gebesa.com/gebesa-amuebla-nhk-precision-planta-industrial" target="_blank" rel="noopener noreferrer"><span class="cs">Industria · Irapuato</span><b>NHK Precision</b><span>Equipamiento a medida de un piso completo para la nueva división de la planta.</span></a></li><li><a href="https://blog.gebesa.com/caso-idis-coppell-estaciones-mobiliario-gebesa" target="_blank" rel="noopener noreferrer"><span class="cs">Oficinas · Coppell, Texas</span><b>IDIS Americas</b><span>Renovación de 27 estaciones de trabajo dentro del plazo disponible para ejecutar el proyecto.</span></a></li><li><a href="https://blog.gebesa.com/call-center-hermosillo-linea-start-gebesa" target="_blank" rel="noopener noreferrer"><span class="cs">Contact center · Hermosillo</span><b>SSG Contact Center</b><span>Instalación de 272 puestos de trabajo para una operación continua.</span></a></li><li><a href="https://blog.gebesa.com/gebesa-experience-center-chicago-mobiliario" target="_blank" rel="noopener noreferrer"><span class="cs">Showroom · Área de Chicago</span><b>Gebesa Experience Center</b><span>Apertura de un espacio de exhibición propio para acercar las soluciones de la marca a arquitectos, diseñadores y compradores en Estados Unidos.</span></a></li></ul></div></div></details>
+  </div>
+</section>
+
+<!-- Diseño para redes -->
+<section class="sec dzs" id="diseno-redes" aria-labelledby="h-dzs">
+  <svg class="spark" aria-hidden="true"><use href="#spark"/></svg>
+  <div class="sec-in">
+    <div class="sec-head"><h2 id="h-dzs">Diseño para redes</h2><p>Reels, piezas para redes y fichas de producto. Toca una pieza para verla en grande o reproducirla.</p></div>
+    <p class="dz2-grp"><svg aria-hidden="true"><use href="#spark"/></svg>Gebesa</p>
+    <div class="dz2"><div class="dz2-h"><h3>Gebesa México</h3><p class="cs">Mobiliario de oficina</p><p class="t">Produje reels de producto y de temporada, desde el guion hasta la edición y la portada.</p></div><ul class="strip reels"><li><button class="vid reel" type="button" data-mp4="../Assets/Redes%20video/_web/smoked-glass.mp4" aria-label="Reproducir el reel Smoked glass"><img src="../Assets/thumbs/smoked-glass-m.webp" alt="Oficina con mamparas de cristal ahumado y el texto «Smoked glass by Gebesa»" width="600" height="1067" loading="lazy"><span class="pl"><i><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg></i>Reproducir</span></button><p class="hp-t">Smoked glass</p></li><li><button class="vid reel" type="button" data-mp4="../Assets/Redes%20video/_web/silla-sky-presentacion.mp4" aria-label="Reproducir el reel Silla Sky"><img src="../Assets/thumbs/silla-sky-presentacion-m.webp" alt="Un asesor de Gebesa presenta la silla Sky en el showroom" width="600" height="1067" loading="lazy"><span class="pl"><i><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg></i>Reproducir</span></button><p class="hp-t">Silla Sky</p></li><li><button class="vid reel" type="button" data-mp4="../Assets/Redes%20video/_web/mayo-hero-product.mp4" aria-label="Reproducir el reel Producto del mes"><img src="../Assets/thumbs/mayo-hero-product-m.webp" alt="Sofá lounge junto a un ventanal, producto destacado de mayo" width="600" height="1067" loading="lazy"><span class="pl"><i><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg></i>Reproducir</span></button><p class="hp-t">Producto del mes</p></li><li><button class="vid reel" type="button" data-mp4="../Assets/Redes%20video/_web/archiveros-horizontales-1.2.mp4" aria-label="Reproducir el reel Archiveros horizontales"><img src="../Assets/thumbs/archiveros-horizontales-1.2-m.webp" alt="Un asesor de Gebesa muestra la línea de archiveros horizontales" width="600" height="1067" loading="lazy"><span class="pl"><i><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg></i>Reproducir</span></button><p class="hp-t">Archiveros horizontales</p></li><li><button class="vid reel" type="button" data-mp4="../Assets/Redes%20video/_web/sistema-de-almacenamiento-3.1.mp4" aria-label="Reproducir el reel Sistema de almacenamiento"><img src="../Assets/thumbs/sistema-de-almacenamiento-3.1-m.webp" alt="Un asesor de Gebesa explica el sistema de almacenamiento de dos y cuatro gavetas" width="600" height="1067" loading="lazy"><span class="pl"><i><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg></i>Reproducir</span></button><p class="hp-t">Sistema de almacenamiento</p></li><li><button class="vid reel" type="button" data-mp4="../Assets/Redes%20video/_web/mueve-tu-dedo-espacio-ideal-14-12-26.mp4" aria-label="Reproducir el reel Construye tu espacio"><img src="../Assets/thumbs/mueve-tu-dedo-espacio-ideal-14-12-26-m.webp" alt="Animación «Mueve tu dedo al ritmo y construye tu espacio ideal» con renders de lounge y recepción" width="600" height="1067" loading="lazy"><span class="pl"><i><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg></i>Reproducir</span></button><p class="hp-t">Construye tu espacio</p></li><li><button class="vid reel" type="button" data-mp4="../Assets/Redes%20video/_web/silla-detalles-oscuro-0415.mp4" aria-label="Reproducir el reel Detalles de silla"><img src="../Assets/thumbs/silla-detalles-oscuro-0415-m.webp" alt="Acercamientos a la base y los brazos de una silla ejecutiva sobre fondo oscuro" width="600" height="1067" loading="lazy"><span class="pl"><i><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg></i>Reproducir</span></button><p class="hp-t">Detalles de silla</p></li><li><button class="vid reel" type="button" data-mp4="../Assets/Redes%20video/_web/silla-siluetas-05-11-26.mp4" aria-label="Reproducir el reel Siluetas"><img src="../Assets/thumbs/silla-siluetas-05-11-26-m.webp" alt="Siluetas de sillas ejecutivas en penumbra" width="600" height="1067" loading="lazy"><span class="pl"><i><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg></i>Reproducir</span></button><p class="hp-t">Siluetas</p></li><li><button class="vid reel" type="button" data-mp4="../Assets/Redes%20video/_web/sesion-de-fotos-showroom-fantasma.mp4" aria-label="Reproducir el reel Sesión de fotos"><img src="../Assets/thumbs/sesion-de-fotos-showroom-fantasma-m.webp" alt="Un fantasma con sábana posa en el showroom: «Hicimos una sesión de fotos en showroom»" width="600" height="1067" loading="lazy"><span class="pl"><i><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg></i>Reproducir</span></button><p class="hp-t">Sesión de fotos</p></li><li><button class="vid reel" type="button" data-mp4="../Assets/Redes%20video/_web/stranger-things-oficina.mp4" aria-label="Reproducir el reel Stranger Things"><img src="../Assets/thumbs/stranger-things-oficina-m.webp" alt="Oficina con nubes rojas de tormenta por la ventana, al estilo de Stranger Things" width="600" height="1067" loading="lazy"><span class="pl"><i><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg></i>Reproducir</span></button><p class="hp-t">Stranger Things</p></li><li><button class="vid reel" type="button" data-mp4="../Assets/Redes%20video/_web/navidad-esfera.mp4" aria-label="Reproducir el reel Navidad"><img src="../Assets/thumbs/navidad-esfera-m.webp" alt="Esfera de nieve con una oficina Gebesa adentro sobre fondo rojo" width="600" height="1067" loading="lazy"><span class="pl"><i><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg></i>Reproducir</span></button><p class="hp-t">Navidad</p></li></ul></div>
+    <div class="dz2"><div class="dz2-h"><h3>Gebesa USA</h3><p class="cs">Mobiliario de oficina · Estados Unidos</p><p class="t">Adapté al inglés piezas de producto y reels del showroom para la cuenta de Estados Unidos.</p></div><ul class="strip reels"><li><button class="vid reel" type="button" data-mp4="../Assets/Redes%20video/_web/ring-great-stories-en-360p.mp4" aria-label="Reproducir el reel Great stories"><img src="../Assets/thumbs/ring-great-stories-en-360p-m.webp" alt="Caja de anillo abierta con una oficina adentro: «Where great stories find their space»" width="600" height="1067" loading="lazy"><span class="pl"><i><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg></i>Reproducir</span></button><p class="hp-t">Great stories</p></li><li><button class="vid reel" type="button" data-mp4="../Assets/Redes%20video/_web/ori-screen-en.mp4" aria-label="Reproducir el reel Ori Screen"><img src="../Assets/thumbs/ori-screen-en-m.webp" alt="Ori Screen: pantalla divisoria hecha con PET reciclado, en inglés" width="600" height="1067" loading="lazy"><span class="pl"><i><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg></i>Reproducir</span></button><p class="hp-t">Ori Screen</p></li><li><button class="vid reel" type="button" data-mp4="../Assets/Redes%20video/_web/photoshoot-showroom-ghost-en.mp4" aria-label="Reproducir el reel Photoshoot"><img src="../Assets/thumbs/photoshoot-showroom-ghost-en-m.webp" alt="Versión en inglés de la sesión de fotos con el fantasma en el showroom" width="600" height="1067" loading="lazy"><span class="pl"><i><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg></i>Reproducir</span></button><p class="hp-t">Photoshoot</p></li></ul></div>
+    <div class="dz2"><div class="dz2-h"><h3>Fichas para showroom</h3><p class="cs">Gebesa · Miami</p><p class="t">Rediseñé fichas en inglés para que las características y variantes de cada producto se pudieran consultar de un vistazo.</p></div><ul class="strip sheets"><li><button class="zoom" type="button" data-full="../Assets/img/fichas/ficha-stool-antes.jpg" data-cap="Fabrizia Bar Stool · ficha original, antes del rediseño" data-g="fichas" aria-label="Ampliar: Fabrizia Bar Stool · ficha original, antes del rediseño"><img src="../Assets/thumbs/ficha-stool-antes-m.webp" alt="Ficha original de Fabrizia Bar Stool con especificaciones, argumentos de venta y accesorios" width="900" height="1389" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/fichas/ficha-stool-despues.jpg" data-cap="Fabrizia Bar Stool · ficha rediseñada" data-g="fichas" aria-label="Ampliar: Fabrizia Bar Stool · ficha rediseñada"><img src="../Assets/thumbs/ficha-stool-despues-m.webp" alt="Ficha rediseñada de Fabrizia Bar Stool con imagen grande, altura del asiento y base cromada" width="900" height="1391" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/fichas/ficha-ori.jpg" data-cap="Ori Screen · ficha final con los acabados Agate Gray y Smoke" data-g="fichas" aria-label="Ampliar: Ori Screen · ficha final con los acabados Agate Gray y Smoke"><img src="../Assets/thumbs/ficha-ori-m.webp" alt="Ficha de Ori Screen con la absorción acústica como apertura y dos renders de acabados lado a lado" width="900" height="1391" loading="lazy"></button></li></ul></div>
+    <p class="dz2-grp"><svg aria-hidden="true"><use href="#spark"/></svg>Agencia FI01</p>
+    <div class="dz2"><div class="dz2-h"><h3>Fumex</h3><p class="cs">Fumigaciones de México</p><p class="t">Diseñé publicaciones para hogares y negocios y produje los reels de la marca.</p></div><ul class="strip "><li><button class="zoom" type="button" data-full="../Assets/img/diseno/fumex-02.jpg" data-cap="Fumex · publicación para redes" data-g="fumex" aria-label="Ampliar: Fumex · publicación para redes"><img src="../Assets/thumbs/fumex-02-m.webp" alt="Publicación de Fumex: «Hogar seguro y libre de plagas»" width="432" height="432" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/diseno/fumex-04.jpg" data-cap="Fumex · publicación para redes" data-g="fumex" aria-label="Ampliar: Fumex · publicación para redes"><img src="../Assets/thumbs/fumex-04-m.webp" alt="Publicación de Fumex con un hombre frente a una cucaracha gigante" width="432" height="432" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/diseno/fumex-09.jpg" data-cap="Fumex · publicación para redes" data-g="fumex" aria-label="Ampliar: Fumex · publicación para redes"><img src="../Assets/thumbs/fumex-09-m.webp" alt="Publicación de Fumex con una cocina industrial: «Tu empresa sin plagas»" width="432" height="432" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/diseno/fumex-01.jpg" data-cap="Fumex · publicación para redes" data-g="fumex" aria-label="Ampliar: Fumex · publicación para redes"><img src="../Assets/thumbs/fumex-01-m.webp" alt="Publicación de Fumex: «Protege a tu familia de plagas»" width="432" height="432" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/diseno/fumex-03.jpg" data-cap="Fumex · publicación para redes" data-g="fumex" aria-label="Ampliar: Fumex · publicación para redes"><img src="../Assets/thumbs/fumex-03-m.webp" alt="Publicación de Fumex para oficinas: «Un ambiente impecable para un trabajo impecable»" width="432" height="432" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/diseno/fumex-05.jpg" data-cap="Fumex · publicación para redes" data-g="fumex" aria-label="Ampliar: Fumex · publicación para redes"><img src="../Assets/thumbs/fumex-05-m.webp" alt="Publicación de Fumex para bodegas: «La protección que tus productos merecen»" width="432" height="432" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/diseno/fumex-06.jpg" data-cap="Fumex · publicación para redes" data-g="fumex" aria-label="Ampliar: Fumex · publicación para redes"><img src="../Assets/thumbs/fumex-06-m.webp" alt="Publicación de Fumex para cocinas: «Encárgate de la cocina, nosotros de los pequeños asuntos»" width="432" height="432" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/diseno/fumex-07.jpg" data-cap="Fumex · publicación para redes" data-g="fumex" aria-label="Ampliar: Fumex · publicación para redes"><img src="../Assets/thumbs/fumex-07-m.webp" alt="Publicación de Fumex sobre control de plagas para restaurantes" width="432" height="432" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/diseno/fumex-08.jpg" data-cap="Fumex · publicación para redes" data-g="fumex" aria-label="Ampliar: Fumex · publicación para redes"><img src="../Assets/thumbs/fumex-08-m.webp" alt="Promoción de Buen Fin de Fumex con descuentos en el primer servicio y el refuerzo" width="432" height="432" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/diseno/fumex-reels-01.jpg" data-cap="Fumex · reel" data-g="fumex" aria-label="Ampliar: Fumex · reel"><img src="../Assets/thumbs/fumex-reels-01-m.webp" alt="Reel de Fumex: un técnico con playera de la marca presenta la primera recomendación" width="406" height="720" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/diseno/fumex-reels-02.jpg" data-cap="Fumex · reel" data-g="fumex" aria-label="Ampliar: Fumex · reel"><img src="../Assets/thumbs/fumex-reels-02-m.webp" alt="Reel de Fumex con el subtítulo «Sé consciente del entorno que te rodea»" width="406" height="720" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/diseno/fumex-reels-03.jpg" data-cap="Fumex · reel" data-g="fumex" aria-label="Ampliar: Fumex · reel"><img src="../Assets/thumbs/fumex-reels-03-m.webp" alt="Reel de Fumex con recomendaciones para mantener la bodega libre de plagas" width="406" height="720" loading="lazy"></button></li></ul></div>
+    <div class="dz2"><div class="dz2-h"><h3>taxID.mx</h3><p class="cs">Servicios fiscales y papeles de trabajo</p><p class="t">Diseñé y construí un sitio bilingüe y preparé piezas para comunicar sus servicios fiscales.</p></div><ul class="strip "><li><button class="zoom" type="button" data-full="../Assets/img/diseno/taxid-01.jpg" data-cap="taxID.mx · publicación para redes" data-g="taxid" aria-label="Ampliar: taxID.mx · publicación para redes"><img src="../Assets/thumbs/taxid-01-m.webp" alt="Promoción de taxID.mx: toda la tienda de $60,000 a $11,999" width="480" height="480" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/diseno/taxid-02.jpg" data-cap="taxID.mx · publicación para redes" data-g="taxid" aria-label="Ampliar: taxID.mx · publicación para redes"><img src="../Assets/thumbs/taxid-02-m.webp" alt="Invitación de taxID.mx a un webinar: «Tu inversión en Odoo vale la pena»" width="480" height="480" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/diseno/taxid-09.jpg" data-cap="taxID.mx · publicación para redes" data-g="taxid" aria-label="Ampliar: taxID.mx · publicación para redes"><img src="../Assets/thumbs/taxid-09-m.webp" alt="Invitación de taxID.mx a un webinar: «¿El SAT te canceló los sellos digitales?»" width="480" height="480" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/diseno/taxid-03.jpg" data-cap="taxID.mx · publicación para redes" data-g="taxid" aria-label="Ampliar: taxID.mx · publicación para redes"><img src="../Assets/thumbs/taxid-03-m.webp" alt="Promoción patria de taxID.mx con una pintura histórica: 15 % de descuento con cupón" width="480" height="480" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/diseno/taxid-04.jpg" data-cap="taxID.mx · publicación para redes" data-g="taxid" aria-label="Ampliar: taxID.mx · publicación para redes"><img src="../Assets/thumbs/taxid-04-m.webp" alt="Publicación de taxID.mx sobre papeles de trabajo en Excel y Word para contadores" width="480" height="480" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/diseno/taxid-05.jpg" data-cap="taxID.mx · publicación para redes" data-g="taxid" aria-label="Ampliar: taxID.mx · publicación para redes"><img src="../Assets/thumbs/taxid-05-m.webp" alt="Publicación de taxID.mx: «El paquete fiscal más completo»" width="480" height="480" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/diseno/taxid-06.jpg" data-cap="taxID.mx · publicación para redes" data-g="taxid" aria-label="Ampliar: taxID.mx · publicación para redes"><img src="../Assets/thumbs/taxid-06-m.webp" alt="Publicación de taxID.mx: «Optimiza tus obligaciones fiscales»" width="480" height="480" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/diseno/taxid-07.jpg" data-cap="taxID.mx · publicación para redes" data-g="taxid" aria-label="Ampliar: taxID.mx · publicación para redes"><img src="../Assets/thumbs/taxid-07-m.webp" alt="Publicación de taxID.mx sobre su especialidad en precios de transferencia" width="480" height="480" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/diseno/taxid-08.jpg" data-cap="taxID.mx · publicación para redes" data-g="taxid" aria-label="Ampliar: taxID.mx · publicación para redes"><img src="../Assets/thumbs/taxid-08-m.webp" alt="Publicación de taxID.mx sobre la solicitud de saldos a favor de IVA" width="480" height="480" loading="lazy"></button></li></ul></div>
+    <div class="dz2"><div class="dz2-h"><h3>Mexhealth</h3><p class="cs">Gastos médicos menores para empresas</p><p class="t">Diseñé piezas para explicar los servicios de salud y los beneficios para equipos de trabajo.</p></div><ul class="strip "><li><button class="zoom" type="button" data-full="../Assets/img/diseno/mexhealth-02.jpg" data-cap="Mexhealth · publicación para redes" data-g="mexhealth" aria-label="Ampliar: Mexhealth · publicación para redes"><img src="../Assets/thumbs/mexhealth-02-m.webp" alt="Publicación de Mexhealth: «¿Cansado de pagar más por menos beneficios?»" width="480" height="480" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/diseno/mexhealth-04.jpg" data-cap="Mexhealth · publicación para redes" data-g="mexhealth" aria-label="Ampliar: Mexhealth · publicación para redes"><img src="../Assets/thumbs/mexhealth-04-m.webp" alt="Publicación de Mexhealth con un corazón rojo: «El bienestar de tu equipo, ahora es tu poder»" width="480" height="480" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/diseno/mexhealth-07.jpg" data-cap="Mexhealth · publicación para redes" data-g="mexhealth" aria-label="Ampliar: Mexhealth · publicación para redes"><img src="../Assets/thumbs/mexhealth-07-m.webp" alt="Publicación de Mexhealth con un médico y la lista de especialidades" width="480" height="480" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/diseno/mexhealth-01.jpg" data-cap="Mexhealth · publicación para redes" data-g="mexhealth" aria-label="Ampliar: Mexhealth · publicación para redes"><img src="../Assets/thumbs/mexhealth-01-m.webp" alt="Publicación de Mexhealth: «Salud para tu empresa sin romper el presupuesto»" width="480" height="480" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/diseno/mexhealth-03.jpg" data-cap="Mexhealth · publicación para redes" data-g="mexhealth" aria-label="Ampliar: Mexhealth · publicación para redes"><img src="../Assets/thumbs/mexhealth-03-m.webp" alt="Publicación de Mexhealth sobre consultas gratis e ilimitadas" width="480" height="480" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/diseno/mexhealth-05.jpg" data-cap="Mexhealth · publicación para redes" data-g="mexhealth" aria-label="Ampliar: Mexhealth · publicación para redes"><img src="../Assets/thumbs/mexhealth-05-m.webp" alt="Publicación de Mexhealth sobre diagnóstico y prevención para equipos de trabajo" width="480" height="480" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/diseno/mexhealth-06.jpg" data-cap="Mexhealth · publicación para redes" data-g="mexhealth" aria-label="Ampliar: Mexhealth · publicación para redes"><img src="../Assets/thumbs/mexhealth-06-m.webp" alt="Publicación de Mexhealth: «Beneficios que retienen talento»" width="480" height="480" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/diseno/mexhealth-08.jpg" data-cap="Mexhealth · publicación para redes" data-g="mexhealth" aria-label="Ampliar: Mexhealth · publicación para redes"><img src="../Assets/thumbs/mexhealth-08-m.webp" alt="Publicación de Mexhealth con una reunión de trabajo: «Bienestar integral para todo tu equipo»" width="480" height="480" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/diseno/mexhealth-09.jpg" data-cap="Mexhealth · publicación para redes" data-g="mexhealth" aria-label="Ampliar: Mexhealth · publicación para redes"><img src="../Assets/thumbs/mexhealth-09-m.webp" alt="Publicación de Mexhealth: «Todo lo que tu equipo necesita para estar saludable»" width="480" height="480" loading="lazy"></button></li></ul></div>
+    <div class="dz2"><div class="dz2-h"><h3>Uva Viva</h3><p class="cs">Viajes enológicos</p><p class="t">Diseñé una serie navideña sobre vinos, regalos y maridajes.</p></div><ul class="strip "><li><button class="zoom" type="button" data-full="../Assets/img/diseno/uvaviva-04.jpg" data-cap="Uva Viva · serie navideña" data-g="uva" aria-label="Ampliar: Uva Viva · serie navideña"><img src="../Assets/thumbs/uvaviva-04-m.webp" alt="Publicación navideña de Uva Viva con un Monte Xanic Cabernet y regalos" width="475" height="477" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/diseno/uvaviva-02.jpg" data-cap="Uva Viva · serie navideña" data-g="uva" aria-label="Ampliar: Uva Viva · serie navideña"><img src="../Assets/thumbs/uvaviva-02-m.webp" alt="Publicación navideña de Uva Viva con notas de cata de un vino Monte Xanic" width="475" height="477" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/diseno/uvaviva-06.jpg" data-cap="Uva Viva · serie navideña" data-g="uva" aria-label="Ampliar: Uva Viva · serie navideña"><img src="../Assets/thumbs/uvaviva-06-m.webp" alt="Publicación de Uva Viva sobre vinos blancos y los quesos que los acompañan" width="475" height="477" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/diseno/uvaviva-03.jpg" data-cap="Uva Viva · serie navideña" data-g="uva" aria-label="Ampliar: Uva Viva · serie navideña"><img src="../Assets/thumbs/uvaviva-03-m.webp" alt="Publicación navideña de Uva Viva con notas de cata del Casa Madero 3V" width="475" height="477" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/diseno/uvaviva-05.jpg" data-cap="Uva Viva · serie navideña" data-g="uva" aria-label="Ampliar: Uva Viva · serie navideña"><img src="../Assets/thumbs/uvaviva-05-m.webp" alt="Publicación de Uva Viva: vinos para regalar esta temporada navideña" width="475" height="477" loading="lazy"></button></li></ul></div>
+    <div class="dz2"><div class="dz2-h"><h3>Eduardo Higareda</h3><p class="cs">Desarrollo personal</p><p class="t">Diseñé piezas para difundir eventos, talleres y viajes en redes sociales.</p></div><ul class="strip "><li><button class="zoom" type="button" data-full="../Assets/img/diseno/higareda-01.jpg" data-cap="Eduardo Higareda · publicación para redes" data-g="higareda" aria-label="Ampliar: Eduardo Higareda · publicación para redes"><img src="../Assets/thumbs/higareda-01-m.webp" alt="Evento de Eduardo Higareda: caminata sobre fuego en Guadalajara, 1 de diciembre de 2024" width="600" height="600" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/diseno/higareda-02.jpg" data-cap="Eduardo Higareda · publicación para redes" data-g="higareda" aria-label="Ampliar: Eduardo Higareda · publicación para redes"><img src="../Assets/thumbs/higareda-02-m.webp" alt="Taller gratuito en línea de Eduardo Higareda: «Despierta tu alma invencible»" width="600" height="600" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/diseno/higareda-03.jpg" data-cap="Eduardo Higareda · publicación para redes" data-g="higareda" aria-label="Ampliar: Eduardo Higareda · publicación para redes"><img src="../Assets/thumbs/higareda-03-m.webp" alt="Viaje holístico a Colombia de Eduardo Higareda: Cartagena, Medellín y Bogotá" width="600" height="600" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/diseno/higareda-04.jpg" data-cap="Eduardo Higareda · formato vertical" data-g="higareda" aria-label="Ampliar: Eduardo Higareda · formato vertical"><img src="../Assets/thumbs/higareda-04-m.webp" alt="Pieza vertical de Eduardo Higareda: «Logra tus metas en Cuaresma»" width="432" height="768" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/diseno/higareda-05.jpg" data-cap="Eduardo Higareda · formato vertical" data-g="higareda" aria-label="Ampliar: Eduardo Higareda · formato vertical"><img src="../Assets/thumbs/higareda-05-m.webp" alt="Pieza vertical de Eduardo Higareda: «¿No te rinde el dinero?»" width="432" height="768" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/diseno/higareda-06.jpg" data-cap="Eduardo Higareda · formato vertical" data-g="higareda" aria-label="Ampliar: Eduardo Higareda · formato vertical"><img src="../Assets/thumbs/higareda-06-m.webp" alt="Pieza vertical de Eduardo Higareda: «Toda enfermedad tiene un origen emocional no sanado»" width="432" height="768" loading="lazy"></button></li><li><button class="zoom" type="button" data-full="../Assets/img/diseno/higareda-07.jpg" data-cap="Eduardo Higareda · formato vertical" data-g="higareda" aria-label="Ampliar: Eduardo Higareda · formato vertical"><img src="../Assets/thumbs/higareda-07-m.webp" alt="Pieza vertical de Eduardo Higareda: «Invierte desde cero con tu propósito»" width="432" height="768" loading="lazy"></button></li></ul></div>
+  </div>
+</section>
+
+<!-- 7.6 · Diseño web y UX -->
+<section class="sec web" id="diseno-web" aria-labelledby="h-web">
+  <div class="sec-in">
+    <div class="sec-head"><h2 id="h-web">Diseño web y UX</h2><p>Estructura, textos y recorrido hacia la cotización. Abre una tarjeta para ver la página completa.</p></div>
+    <ul class="web-grid">
+      <li class="wcard wide">
+        <div class="wvis mix" aria-hidden="true"><span class="wcount">4 páginas</span><span class="brw"><img src="../Assets/thumbs/gebesa-home-mx-portada.webp" alt="" width="800" height="450" loading="lazy"></span><span class="brw b2"><img src="../Assets/thumbs/mamparas-portada.webp" alt="" width="800" height="450" loading="lazy"></span><span class="phn"><img src="../Assets/thumbs/gebesa-guadalajara-movil-top.webp" alt="" width="300" height="600" loading="lazy"></span></div>
+        <span class="wlbl">Gebesa · Landings y páginas del sitio</span>
+        <h3><button type="button" data-wf="gebesa" aria-haspopup="dialog">Gebesa</button></h3>
+        <span class="wrol">Estrategia UX, estructura y textos</span>
+      </li>
+      <li class="wcard">
+        <div class="wvis cielo" aria-hidden="true"><span class="brw"><img src="../Assets/thumbs/wello-portada.webp" alt="" width="800" height="450" loading="lazy"></span><span class="phn"><img src="../Assets/thumbs/wello-movil-top.webp" alt="" width="300" height="600" loading="lazy"></span></div>
+        <span class="wlbl">Landing en inglés · FI01</span>
+        <h3><button type="button" data-wf="wello" aria-haspopup="dialog">Wello</button></h3>
+        <span class="wrol">Diseño y construcción</span>
+      </li>
+      <li class="wcard">
+        <div class="wvis " aria-hidden="true"><span class="brw"><img src="../Assets/thumbs/taxid-portada.webp" alt="" width="800" height="450" loading="lazy"></span><span class="phn"><img src="../Assets/thumbs/taxid-movil-top.webp" alt="" width="300" height="600" loading="lazy"></span></div>
+        <span class="wlbl">Sitio bilingüe · FI01</span>
+        <h3><button type="button" data-wf="taxid" aria-haspopup="dialog">taxID.mx</button></h3>
+        <span class="wrol">Diseño y construcción</span>
+      </li>
+      <li class="wcard">
+        <div class="wvis cielo" aria-hidden="true"><span class="brw"><img src="../Assets/thumbs/cuneta-de-los-pinos-portada.webp" alt="" width="800" height="450" loading="lazy"></span><span class="phn"><img src="../Assets/thumbs/cuneta-de-los-pinos-movil-top.webp" alt="" width="300" height="600" loading="lazy"></span></div>
+        <span class="wlbl">Landing de preventa · FI01</span>
+        <h3><button type="button" data-wf="cuneta" aria-haspopup="dialog">Cuneta de los Pinos</button></h3>
+        <span class="wrol">Diseño y construcción</span>
+      </li>
+      <li class="wcard">
+        <div class="wvis " aria-hidden="true"><span class="brw"><img src="../Assets/thumbs/vitalux-portada.webp" alt="" width="800" height="450" loading="lazy"></span><span class="phn"><img src="../Assets/thumbs/vitalux-movil-top.webp" alt="" width="300" height="600" loading="lazy"></span></div>
+        <span class="wlbl">Sitio en Wix · Independiente</span>
+        <h3><button type="button" data-wf="vitalux" aria-haspopup="dialog">Vitalux Producciones</button></h3>
+        <span class="wrol">Diseño y programación</span>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- 7.7 · Producción audiovisual -->
+<section class="sec av" id="audiovisual" aria-labelledby="h-av">
+  <div class="sec-in">
+    <div class="sec-head"><h2 id="h-av">Producción audiovisual</h2><p>Producción corporativa y comercial, y la formación en animación que sostiene cómo cuento historias.</p></div>
+
+    <div class="av-group">
+      <h3><svg aria-hidden="true"><use href="#spark"/></svg>Corporativo y comercial</h3>
+      <ul class="av-grid two">
+        <li><button class="vid" type="button" data-yt="djLiSgxsAxE" aria-label="Reproducir el video testimonial de Ciudad Judicial de Saltillo"><img src="../Assets/img/casos/cj-video.jpg" alt="Entrevista en video a un representante del Poder Judicial de Coahuila" width="1280" height="720" loading="lazy"><span class="pl"><i><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg></i>Reproducir</span></button><div><b>Ciudad Judicial de Saltillo</b><span class="who">Gebesa · Testimonial</span><p>Coordinación de grabación y fotos, edición del testimonial.</p></div></li>
+        <li><button class="vid" type="button" data-yt="OCtFmYXC3K0" aria-label="Reproducir el video del caso MAHA"><img src="../Assets/img/casos/maha-video.jpg" alt="Portada del video: entrevista en el showroom de MAHA con copas de colores al fondo" width="1280" height="720" loading="lazy"><span class="pl"><i><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg></i>Reproducir</span></button><div><b>MAHA</b><span class="who">Gebesa · Caso de éxito</span><p>Guion, coordinación y edición en horizontal y vertical.</p></div></li>
+        <li><button class="vid" type="button" data-yt="qSKBKmO-CWU" aria-label="Reproducir el video testimonial de Ibero Torreón"><img src="../Assets/img/casos/ibero-video.jpg" alt="Portada del caso de éxito Ibero: letras rojas IBERO frente al edificio de la universidad" width="1280" height="720" loading="lazy"><span class="pl"><i><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg></i>Reproducir</span></button><div><b>Ibero Torreón</b><span class="who">Gebesa · Testimonial y recorrido</span><p>Coordinación, grabación, guion y edición del testimonial y el recorrido.</p></div></li>
+        <li><span class="vid still"><img src="../Assets/img/audiovisual/league-of-latam.jpg" style="object-position:50% 0" alt="Transmisión en vivo del capítulo 5 de League of Latam, con dos conductores en el estudio de Amber" width="557" height="386" loading="lazy"><span class="tag">Programa en vivo</span></span><div><b>League of Latam</b><span class="who">Amber Studios · Programa en vivo y podcast</span><p>Producción del programa en vivo, podcast y contenido para redes e institucional.</p></div></li>
+      </ul>
+    </div>
+
+    <div class="av-group">
+      <h3><svg aria-hidden="true"><use href="#spark"/></svg>Animación y cine</h3>
+      <ul class="av-grid three">
+        <li><a class="vid" href="https://youtu.be/AIWIP6rLD9U" target="_blank" rel="noopener noreferrer" aria-label="Ver el videoclip Call Me What You Like en YouTube (se abre en otra pestaña)"><img src="../Assets/Videos%20-%20Proyectos/Portadas/video-call-me.jpg" alt="Fotograma del videoclip Call Me What You Like" width="1000" height="562" loading="lazy"><span class="pl"><i><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg></i>Ver en YouTube ↗</span></a><div><b>Call Me What You Like</b><span class="who">Videoclip</span><p>Dirección, cinematografía y storyboard. Proyecto de la carrera de Animación y Efectos Visuales.</p></div></li>
+        <li><button class="vid" type="button" data-yt="JNPbOVLYE6o" aria-label="Reproducir el cortometraje Carnival"><img src="../Assets/Videos%20-%20Proyectos/Portadas/video-carnival.jpg" alt="Fotograma del cortometraje stop motion Carnival" width="1000" height="562" loading="lazy"><span class="pl"><i><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg></i>Reproducir</span></button><div><b>Carnival</b><span class="who">Cortometraje stop motion · 2024</span><p>Iluminación, animación 2D y animación stop motion.</p></div></li>
+        <li><button class="vid" type="button" data-yt="uj0kYMqB9R8" aria-label="Reproducir el cortometraje Feels Like Magic"><img src="../Assets/Videos%20-%20Proyectos/Portadas/video-feels.jpg" alt="Fotograma del cortometraje de animación Feels Like Magic" width="1000" height="562" loading="lazy"><span class="pl"><i><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg></i>Reproducir</span></button><div><b>Feels Like Magic</b><span class="who">Cortometraje de animación</span><p>Guion, edición en Final Cut y concept art.</p></div></li>
+      </ul>
+    </div>
+  </div>
+  <svg class="spark" aria-hidden="true"><use href="#spark"/></svg>
+</section>
+</main>
+
+<dialog class="lb" id="lb" aria-label="Imagen ampliada">
+  <div class="lb-in">
+    <button class="lb-x" type="button">Cerrar</button>
+    <div class="lb-sc"><img alt=""></div>
+    <div class="lb-bar"><button class="lb-p" type="button" aria-label="Imagen anterior"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button><p class="lb-cap" aria-live="polite"></p><button class="lb-n" type="button" aria-label="Imagen siguiente"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button></div>
+  </div>
+</dialog>
+
+<dialog class="wf" id="wf" aria-labelledby="wf-t">
+  <div class="wf-in">
+    <div class="wf-shot">
+      <div class="wf-tabs" role="group" aria-label="Vista de la captura"><button type="button" data-v="desk" aria-pressed="true">Escritorio</button><button type="button" data-v="mob" aria-pressed="false">Celular</button></div>
+      <div class="wf-scroll" tabindex="0" aria-label="Captura de la página"><img alt="" decoding="async"></div>
+    </div>
+    <div class="wf-info">
+      <button class="wf-x" type="button">Cerrar</button>
+      <p class="wlbl"></p>
+      <h3 id="wf-t"></h3>
+      <p class="wf-sub"></p>
+      <p class="wf-desc"></p>
+      <dl class="wf-dl"></dl>
+      <p class="wf-note"></p>
+      <a class="btn s wf-open" target="_blank" rel="noopener noreferrer">Abrir la página <span aria-hidden="true">↗</span></a>
+      <div class="wf-nav">
+        <button type="button" class="wf-prev" aria-label="Página anterior"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+        <span class="wf-count" aria-live="polite"></span>
+        <span class="wf-dots" aria-hidden="true"></span>
+        <button type="button" class="wf-next" aria-label="Página siguiente"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<!-- Pie · guía de la paleta -->
+<footer class="foot" aria-labelledby="h-paleta">
+  <div class="foot-in">
+    <h2 id="h-paleta">Paleta del Portafolio continuo</h2>
+    <p class="note">Guía de uso, del color que más se ve al que menos. Los contrastes están medidos contra el fondo rosa niebla; el rosa medio no se usa para texto.</p>
+    <div class="ratio" aria-hidden="true"><i style="flex:60;background:#FFF4F7"></i><i style="flex:12;background:#FFCFDF"></i><i style="flex:10;background:#BEE3F8"></i><i style="flex:8;background:#CC2266"></i><i style="flex:6;background:#2B1838;outline:1px solid #5a4a66"></i><i style="flex:3;background:#2A6FAE"></i><i style="flex:1;background:#F27BA4"></i></div>
+    <ul class="sw">
+      <li><i style="background:#FFF4F7"></i><b>1 · Rosa niebla</b><code>#FFF4F7</code><span>Fondo de la página, cerca del 60 %.</span></li>
+      <li><i style="background:#FFCFDF"></i><b>2 · Rosa pastel</b><code>#FFCFDF</code><span>Formas, tarjetas y bloques de apoyo.</span></li>
+      <li><i style="background:#BEE3F8"></i><b>2 · Azul cielo</b><code>#BEE3F8</code><span>Formas y bloques; equilibra el rosa.</span></li>
+      <li><i style="background:#CC2266"></i><b>3 · Rosa fuerte</b><code>#CC2266</code><span>Protagonista: «PORTAFOLIO», palabras clave y botón principal. 4.9:1; blanco encima 5.3:1.</span></li>
+      <li><i style="background:#2B1838;box-shadow:inset 0 0 0 1px rgba(255,255,255,.35)"></i><b>4 · Ciruela tinta</b><code>#2B1838</code><span>Nombre, titulares y texto principal. 15:1.</span></li>
+      <li><i style="background:#6A5872"></i><b>5 · Ciruela suave</b><code>#6A5872</code><span>Texto secundario y párrafos largos. 6:1.</span></li>
+      <li><i style="background:#2A6FAE"></i><b>6 · Azul profundo</b><code>#2A6FAE</code><span>Acento: rol, etiquetas y enlaces. 4.9:1.</span></li>
+      <li><i style="background:#F27BA4"></i><b>7 · Rosa medio</b><code>#F27BA4</code><span>Solo decoración: contornos y destellos.</span></li>
+    </ul>
+    <p class="copy"><span>© 2027 Michelle Pérez Heredia</span><a href="#inicio">Volver arriba ↑</a></p>
+  </div>
+</footer>
+<script>
+// Videos de YouTube: el reproductor se carga solo al hacer clic
+(function(){
+  [].slice.call(document.querySelectorAll('[data-yt]')).forEach(function(b){
+    b.addEventListener('click',function(){
+      var id=b.dataset.yt;
+      if(location.protocol==='file:'){window.open('https://www.youtube.com/watch?v='+id,'_blank','noopener');return;}
+      var f=document.createElement('iframe');
+      f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';
+      f.referrerPolicy='strict-origin-when-cross-origin';
+      f.title=b.getAttribute('aria-label')||'Video';
+      f.allow='autoplay; encrypted-media; fullscreen; picture-in-picture'; f.allowFullscreen=true;
+      var w=document.createElement('div'); w.className='vid'; w.appendChild(f);
+      b.replaceWith(w); f.focus();
+    },{once:true});
+  });
+})();
+</script>
+<script>
+// Reels propios: el video se carga solo al hacer clic
+(function(){
+  [].slice.call(document.querySelectorAll('[data-mp4]')).forEach(function(b){
+    b.addEventListener('click',function(){
+      var v=document.createElement('video'), im=b.querySelector('img');
+      v.src=b.dataset.mp4; v.controls=true; v.autoplay=true; v.playsInline=true; v.preload='auto';
+      if(im) v.poster=im.currentSrc||im.src;
+      v.setAttribute('aria-label',(b.getAttribute('aria-label')||'Video').replace(/^Reproducir /,''));
+      var w=document.createElement('div'); w.className=b.className+' playing'; w.appendChild(v);
+      b.replaceWith(w); v.focus(); var p=v.play(); if(p&&p.catch)p.catch(function(){});
+    },{once:true});
+  });
+})();
+</script>
+<script>
+// Barra de navegación en celular
+(function(){
+  var n=document.getElementById('nav'), t=n&&n.querySelector('.nav-t'); if(!t)return;
+  t.addEventListener('click',function(){var o=n.classList.toggle('open');t.setAttribute('aria-expanded',String(o));t.textContent=o?'Cerrar':'Menú';});
+  n.querySelectorAll('ul a').forEach(function(a){a.addEventListener('click',function(){n.classList.remove('open');t.setAttribute('aria-expanded','false');t.textContent='Menú';});});
+})();
+// Visor de imágenes: se carga la versión grande solo al abrir
+(function(){
+  var d=document.getElementById('lb'); if(!d||!d.showModal)return;
+  var img=d.querySelector('.lb-sc img'), cap=d.querySelector('.lb-cap'), sc=d.querySelector('.lb-sc'), g=[], i=0, opener=null;
+  function show(){var b=g[i], th=b.querySelector('img'); d.classList.remove('tall'); img.removeAttribute('src'); img.alt=th?th.alt:''; img.src=b.dataset.full; cap.textContent=b.dataset.cap+(g.length>1?'  ·  '+(i+1)+' / '+g.length:''); sc.scrollTop=0;
+    d.querySelector('.lb-p').disabled=i===0; d.querySelector('.lb-n').disabled=i===g.length-1; d.querySelector('.lb-p').hidden=d.querySelector('.lb-n').hidden=g.length<2;}
+  img.addEventListener('load',function(){ if(img.naturalHeight>img.naturalWidth*1.6) d.classList.add('tall'); });
+  document.addEventListener('click',function(ev){var b=ev.target.closest('.zoom'); if(!b)return; opener=b; g=[].slice.call(document.querySelectorAll('.zoom[data-g="'+b.dataset.g+'"]')); i=g.indexOf(b); show(); d.showModal(); document.body.style.overflow='hidden';});
+  d.querySelector('.lb-x').addEventListener('click',function(){d.close();});
+  d.querySelector('.lb-p').addEventListener('click',function(){if(i>0){i--;show();}});
+  d.querySelector('.lb-n').addEventListener('click',function(){if(i<g.length-1){i++;show();}});
+  d.addEventListener('click',function(ev){if(ev.target===d)d.close();});
+  d.addEventListener('keydown',function(ev){if(ev.key==='ArrowRight'&&i<g.length-1){i++;show();}else if(ev.key==='ArrowLeft'&&i>0){i--;show();}});
+  d.addEventListener('close',function(){document.body.style.overflow='';img.removeAttribute('src');if(opener)opener.focus();});
+})();
+</script>
+<script>
+// Diseño web: ficha con carrusel por grupo; las capturas se cargan solo al abrir
+(function(){
+  var DATA={"gebesa": [{"lbl": "Landing de campaña · Gebesa", "t": "Landing de mamparas", "sub": "Mamparas, paneles acústicos y cubículos", "d": "Quien buscaba mamparas llegaba a la ficha de una sola línea. Planteé una página para toda la categoría con la cotización, las instalaciones reales y la comparación de alturas al frente.", "y": "2026", "c": "Gebesa", "r": "Estrategia UX, estructura y textos", "h": "Figma · Google Ads", "desk": "../Assets/img/web/mamparas-landing.jpg", "note": "Captura del primer pantallazo. Publicada en noviembre de 2026."}, {"lbl": "Página principal · Gebesa", "t": "Home de gebesa.com", "sub": "Página principal · México", "d": "Mensaje de entrada, orden de las secciones y textos para que quien llega entienda rápido qué fabrica Gebesa y dónde cotizar o visitar un showroom.", "y": "2026", "c": "Gebesa", "r": "Estrategia UX, estructura y textos", "h": "Figma", "desk": "../Assets/Landings/web/gebesa-home-mx-escritorio.jpg", "mob": "../Assets/Landings/web/gebesa-home-mx-movil.jpg", "url": "https://www.gebesa.com/"}, {"lbl": "Landing de ciudad · Gebesa", "t": "Muebles de oficina en Guadalajara", "sub": "Landing de ciudad para campañas de Google", "d": "Cotización en el primer pantallazo, el equipo del showroom con nombre, empresas que confían y el proceso de la primera visita a la oficina instalada. Pensada primero para celular.", "y": "2026", "c": "Gebesa", "r": "Estrategia UX, estructura y textos", "h": "Figma · Google Ads", "desk": "../Assets/Landings/web/gebesa-guadalajara-escritorio.jpg", "mob": "../Assets/Landings/web/gebesa-guadalajara-movil.jpg", "url": "https://www.gebesa.com/donde-comprar/muebles-de-oficina-guadalajara"}, {"lbl": "Página de servicio · Gebesa", "t": "Proyectos integrales", "sub": "Página de servicio · proyectos llave en mano", "d": "Para quien coordina un proyecto completo: el argumento de reto contra solución, el proceso en cinco pasos, los tipos de espacio y el recorrido hasta el formulario.", "y": "2026", "c": "Gebesa", "r": "Estrategia UX, estructura y textos", "h": "Figma", "desk": "../Assets/Landings/web/gebesa-proyectos-integrales-escritorio.jpg", "mob": "../Assets/Landings/web/gebesa-proyectos-integrales-movil.jpg", "url": "https://www.gebesa.com/proyectos-integrales"}], "wello": [{"lbl": "Landing en inglés · FI01", "t": "Wello", "sub": "Tecnología de salud · Estados Unidos", "d": "Landing en inglés para presentar WelloStationX, de la demostración del kiosco a los datos de campo y la calculadora de retorno de inversión.", "y": "2023 – 2024", "c": "Wello · agencia FI01", "r": "Diseño y construcción", "h": "WordPress", "desk": "../Assets/Landings/web/wello-escritorio.jpg", "mob": "../Assets/Landings/web/wello-movil.jpg", "note": "Captura de archivo · enero de 2026."}], "taxid": [{"lbl": "Sitio bilingüe · FI01", "t": "taxID.mx", "sub": "Asesoría fiscal y contable", "d": "Sitio bilingüe que organiza los servicios y distingue la compra en línea de las solicitudes de asesoría.", "y": "2023 – 2024", "c": "taxID.mx · agencia FI01", "r": "Diseño y construcción", "h": "WordPress", "desk": "../Assets/Landings/web/taxid-escritorio.jpg", "mob": "../Assets/Landings/web/taxid-movil.jpg"}], "cuneta": [{"lbl": "Landing de preventa · FI01", "t": "Cuneta de los Pinos", "sub": "Preventa de terrenos · Tapalpa, Jalisco", "d": "El bosque como protagonista para transmitir cómo se siente el lugar. La página lleva del desarrollo al plano de lotes, la información sobre escrituras y el contacto por WhatsApp.", "y": "2023 – 2024", "c": "Cuneta de los Pinos · agencia FI01", "r": "Diseño y construcción", "h": "WordPress", "desk": "../Assets/Landings/web/cuneta-de-los-pinos-escritorio.jpg", "mob": "../Assets/Landings/web/cuneta-de-los-pinos-movil.jpg"}], "vitalux": [{"lbl": "Sitio en Wix · Independiente", "t": "Vitalux Producciones", "sub": "Teatro con causa perruna · Guadalajara", "d": "Sitio de una productora de teatro cuyos boletos apoyan a perros rescatados: bienvenida, cartelera con venta de boletos, tienda de merch y refugios aliados.", "c": "Vitalux Producciones", "r": "Diseño y programación", "h": "Wix", "desk": "../Assets/Landings/web/vitalux-escritorio.jpg", "mob": "../Assets/Landings/web/vitalux-movil.jpg", "url": "https://www.vitalux.mx/"}]};
+  var d=document.getElementById('wf'); if(!d||!d.showModal)return;
+  var q=function(c){return d.querySelector(c)}, img=q('.wf-scroll img'), sc=q('.wf-scroll');
+  var tabs=[].slice.call(d.querySelectorAll('.wf-tabs button'));
+  var g=[], i=0, view='desk', opener=null;
+  function render(){
+    var it=g[i]; view=(view==='mob'&&it.mob)?'mob':'desk';
+    q('.wlbl').textContent=it.lbl; q('#wf-t').textContent=it.t; q('.wf-sub').textContent=it.sub; q('.wf-desc').textContent=it.d;
+    var dl=q('.wf-dl'); dl.innerHTML='';
+    [['Año',it.y],['Cliente',it.c],['Rol',it.r],['Herramientas',it.h]].forEach(function(p){ if(!p[1])return; var dt=document.createElement('dt'),dd=document.createElement('dd'); dt.textContent=p[0]; dd.textContent=p[1]; dl.append(dt,dd); });
+    var n=q('.wf-note'); n.textContent=it.note||''; n.hidden=!it.note;
+    var a=q('.wf-open'); if(it.url){a.href=it.url;a.hidden=false}else{a.hidden=true;a.removeAttribute('href')}
+    tabs[1].hidden=!it.mob;
+    tabs.forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.v===view))});
+    var src=view==='mob'?it.mob:it.desk; if(img.getAttribute('src')!==src){sc.classList.remove('err'); sc.classList.add('loading'); img.removeAttribute('src'); img.src=src;} img.alt='Captura '+(view==='mob'?'en celular':'en escritorio')+' de '+it.t;
+    sc.classList.toggle('mob',view==='mob'); sc.scrollTop=0;
+    var nav=q('.wf-nav'); nav.hidden=g.length<2;
+    q('.wf-count').textContent=(i+1)+' / '+g.length;
+    q('.wf-prev').disabled=i===0; q('.wf-next').disabled=i===g.length-1;
+    q('.wf-dots').innerHTML=g.map(function(_,k){return '<i'+(k===i?' class="on"':'')+'></i>'}).join('');
+  }
+  [].slice.call(document.querySelectorAll('[data-wf]')).forEach(function(b){
+    b.addEventListener('click',function(){ g=DATA[b.dataset.wf]; i=0; view='desk'; opener=b; render(); d.showModal(); document.body.style.overflow='hidden'; q('.wf-x').focus(); });
+  });
+  img.addEventListener('load',function(){sc.classList.remove('loading')}); img.addEventListener('error',function(){ if(img.getAttribute('src')){sc.classList.remove('loading');sc.classList.add('err')} });
+  tabs.forEach(function(b){ b.addEventListener('click',function(){ view=b.dataset.v; render(); }); });
+  q('.wf-prev').addEventListener('click',function(){ if(i>0){i--;render()} });
+  q('.wf-next').addEventListener('click',function(){ if(i<g.length-1){i++;render()} });
+  q('.wf-x').addEventListener('click',function(){ d.close(); });
+  d.addEventListener('click',function(e){ if(e.target===d)d.close(); });
+  d.addEventListener('keydown',function(e){
+    if(e.key==='ArrowRight'&&i<g.length-1){i++;render();e.preventDefault()}
+    else if(e.key==='ArrowLeft'&&i>0){i--;render();e.preventDefault()}
+  });
+  d.addEventListener('close',function(){ document.body.style.overflow=''; img.removeAttribute('src'); if(opener)opener.focus(); });
+})();
+</script>
+</body>
+</html>
