@@ -87,3 +87,41 @@ Object.assign(window.__EN, {
   "Diseño, video e IA": "Design, video and AI",
   "Video y animación": "Video and animation"
 });
+Object.assign(window.__EN, {
+  "Proceso de selección, autorización y registro de proyectos con el líder nacional de ventas": "A process to select, authorize and record projects, built with the national sales lead",
+  "Guiones de entrevista, grabación y edición de los videos": "Interview scripts, filming and video editing",
+  "Piezas para el blog, redes sociales y el equipo comercial": "Content for the blog, social media and the sales team",
+  "Colección de diseño italiano y fabricación mexicana. El lanzamiento debía presentar los modelos a representantes, distribuidores y profesionales del diseño, y preparar al equipo de ventas.": "A collection of Italian design made in Mexico. The launch had to introduce the models to reps, dealers and design professionals, and get the sales team ready.",
+  "Textos de redes sociales, correos, catálogo y My Resource Library": "Copy for social media, emails, the catalog and My Resource Library",
+  "Mensajes y formatos adaptados a México y Estados Unidos": "Messages and formats adapted for Mexico and the United States",
+  "Video de lanzamiento, teasers y videos de armado": "Launch video, teasers and assembly videos",
+  "Comunicado de prensa para Norteamérica y grabación de la capacitación comercial": "Press release for North America and recorded sales training",
+  "correos de lanzamiento y seguimiento": "launch and follow-up emails",
+  "mercados: México y Estados Unidos": "markets: Mexico and the United States",
+  "modelos, cada uno con su mecanismo": "models, each with its own mechanism",
+  "Planeación de la secuencia: dos teasers y el correo de lanzamiento": "Sequence planning: two teasers and the launch email",
+  "Textos y lemas de cada sillón": "Copy and a tagline for each lounge chair",
+  "Estructura visual en la línea del catálogo": "Visual structure in line with the catalog",
+  "Herramienta propia, hecha con IA, para generar el HTML de envío y los enlaces con UTM": "My own AI-built tool to generate the send-ready HTML and UTM links",
+  "correos enviados en noviembre de 2026": "emails sent in November 2026",
+  "descargas para especificar: catálogo, cut sheet y one pager": "downloads for specifying: catalog, cut sheet and one-pager",
+  "Dirección de piezas con Diseño Gráfico, programación en redes y landings de la campaña": "Creative direction with Graphic Design, social scheduling and campaign landing pages",
+  "Configuración y seguimiento de la pauta en Meta y Google Ads": "Setup and monitoring of Meta and Google Ads campaigns",
+  "Seguimiento de las consultas con asesores en HubSpot": "Inquiry follow-up with sales advisors in HubSpot",
+  "Estructura de las campañas de búsqueda para Mueble de oficina y Hospitality": "Search campaign structure for the Office Furniture and Hospitality accounts",
+  "Mensaje y recorrido hacia la cotización en las landings": "Landing page messaging and the path to a quote",
+  "Reporte semanal y análisis de rentabilidad con el CRM para Dirección": "Weekly reporting and CRM-based profitability analysis for leadership",
+  "Convocatoria con Ventas, invitación y landing de registro con Diseño": "Guest outreach with Sales; invitation and registration page with Design",
+  "Programa con conferencia, recorrido guiado y networking": "Program with a talk, guided tour and networking",
+  "Boletín de prensa, guiones de radio y propuestas para redes": "Press release, radio scripts and social media proposals",
+  "Elite Bike reunió a su red de distribuidores para presentarles la gama de la temporada 2026 y resolver sus dudas antes de llevarla al punto de venta.": "Elite Bike brought its dealer network together to present the 2026 lineup and answer their questions before it reached stores.",
+  "Selección de los distribuidores invitados y seguimiento de las confirmaciones": "Choosing which dealers to invite and following up on RSVPs",
+  "Logística de asistentes: hotel, recepción y alimentos": "Guest logistics: hotel, check-in and catering",
+  "Diseñé publicaciones para comunicar servicios de fumigación a hogares y negocios y produje los reels de la marca.": "I designed posts promoting pest control services for homes and businesses, and produced the brand's Reels.",
+  "Siete páginas y sitios en el portafolio: cuatro de Gebesa, dos de FI01 y uno independiente.": "Seven pages and sites in this portfolio: four for Gebesa, two for FI01 and one independent.",
+  "Gebesa México, Gebesa USA y Gebesa Hospitality": "Gebesa Mexico, Gebesa USA and Gebesa Hospitality",
+  "Produje reels de producto y de temporada, desde el guion hasta la edición y la portada. Adapté piezas al inglés para la cuenta de Estados Unidos y, en Hospitality, definí el tono visual, planeé la parrilla mensual y produje los reels.": "I produced product and seasonal Reels, from script to editing and cover. I adapted pieces into English for the U.S. account and, for Hospitality, set the visual tone, planned the monthly content calendar and produced the Reels."
+});
+Object.assign(window.__EN, {
+  "Diseñé y construí sitios en FI01. Para Gebesa, definí la estructura, los textos y el recorrido hacia la cotización en colaboración con el equipo de UI.": "I designed and built websites at FI01. For Gebesa, I defined the structure, copy and path to a quote in collaboration with the UI team."
+});
