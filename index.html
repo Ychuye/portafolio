@@ -539,6 +539,37 @@ dialog.wf[open]{animation:wfin .25s var(--ease,ease)}
  .nav-t{padding-inline:10px}
  .languages a{min-width:33px}
 }
+.hero{min-height:calc(100svh - 61px);align-content:center;container-type:inline-size}
+.photo img{height:auto;aspect-ratio:1/1;object-position:center top}
+.badge text{font-size:9.3px;letter-spacing:.105em}
+@media(min-width:761px){
+.hero{max-width:1540px;margin-inline:auto;padding:clamp(24px,4vh,52px) 6%;grid-template-columns:55fr 45fr;grid-template-rows:auto auto;column-gap:3%}
+.word{grid-column:1;margin-top:0;font-size:min(13.4cqi,12.8rem, max(135px,calc((100svh - 405px)/2.4)))}
+.photo{width:min(94%,65svh);justify-self:center}
+.photo .dot{left:-10%}
+html[lang="en"] .word{font-size:min(14.7cqi,13.4rem,max(135px,calc((100svh - 405px)/2.4)))}
+.intro{gap:.65rem;padding-top:1.45rem}
+.hero .spark.b{left:49%;top:74%}
+.hero .spark.a{right:8%;top:6%}
+.hero .spark.c{right:5%;bottom:4%}
+}
+@media(max-width:760px){
+.hero{grid-template-rows:auto auto auto;padding-block:1.4rem 2rem}
+.word{font-size:22vw}
+.photo{margin-top:1rem;width:min(72%,300px)}
+.intro{gap:.6rem;padding-top:1.15rem}
+.badge{width:clamp(78px,22vw,96px)}
+.hero .spark.a{right:6%;top:11%}
+.hero .spark.b{bottom:46%}
+}
+.cover-title{grid-column:1;grid-row:1;align-self:end;color:#ae174f;width:95%;margin:0 0 0 -1%;line-height:1}
+.cover-title svg{display:block;width:100%;overflow:visible;fill:currentColor}
+.cover-title text{font:italic 105px "Times New Roman",Times,serif;letter-spacing:-.055em}
+.cover-title .cover-line{font:700 145px "Times New Roman",Times,serif;letter-spacing:-.052em}
+.hero .intro{align-self:start;padding-top:1.25rem}
+.hero .name{font-size:clamp(1.65rem,2.7vw,2.75rem);letter-spacing:-.035em}
+.hero .lead{max-width:41ch}
+@media(max-width:760px){.cover-title{width:min(100%,440px);justify-self:center;margin:0}.hero .spark.a{top:31%;right:9%}.hero .intro{justify-self:center;width:min(100%,440px)}.hero .photo{margin-top:1.6rem}}
 </style>
 <link rel="alternate" hreflang="es" href="./">
 <link rel="alternate" hreflang="en" href="en.html">
@@ -563,7 +594,19 @@ dialog.wf[open]{animation:wfin .25s var(--ease,ease)}
   </nav>
 </header>
 <header class="hero" id="inicio" aria-labelledby="t">
-  <h1 class="word" id="t"><span class="w1">Portafolio</span><span class="w2" aria-hidden="true">Portafolio</span><span class="w3" aria-hidden="true">Portafolio</span></h1>
+  <h1 class="cover-title" id="t" aria-label="Social Media Portafolio">
+    <svg viewBox="0 0 640 312" aria-hidden="true" focusable="false">
+      <g transform="rotate(-8 198 93)">
+        <rect x="11" y="31" width="385" height="135" rx="32" fill="none" stroke="currentColor" stroke-width="2"/>
+        <text x="75" y="134" textLength="218" lengthAdjust="spacingAndGlyphs">Social</text>
+      </g>
+      <g transform="rotate(-1 473 108)">
+        <rect x="314" y="43" width="322" height="136" rx="30" fill="currentColor"/>
+        <text x="357" y="145" textLength="230" lengthAdjust="spacingAndGlyphs" fill="var(--fondo)">Media</text>
+      </g>
+      <text class="cover-line" x="8" y="295" textLength="624" lengthAdjust="spacingAndGlyphs">PORTAFOLIO</text>
+    </svg>
+  </h1>
   <figure class="photo">
     <i class="blob" aria-hidden="true"></i><i class="dot" aria-hidden="true"></i>
     <img src="Assets/img/retrato-michelle-portafolio-2027.png" alt="Retrato de Michelle Pérez Heredia" width="400" height="400">
@@ -574,10 +617,10 @@ dialog.wf[open]{animation:wfin .25s var(--ease,ease)}
   </figure>
   <div class="intro">
     <p class="name">Michelle Pérez Heredia</p>
-    <p class="role">Social Media Manager</p>
+    
     <p class="lead">Planeo campañas, produzco contenidos y uso los datos para decidir qué ajustar.</p>
     <p class="ctas"><a class="btn p" href="#proyectos">Ver proyectos</a><a class="btn s" href="#sobre-mi">Sobre mí</a></p>
-    <ul class="handles"><li><a href="https://www.linkedin.com/in/michelleperezheredia" target="_blank" rel="noopener noreferrer">in/michelleperezheredia</a></li><li><a href="mailto:mipedia@hotmail.com">mipedia@hotmail.com</a></li></ul>
+    
   </div>
   <svg class="spark a" aria-hidden="true"><use href="#spark"/></svg>
   <svg class="spark b" aria-hidden="true"><use href="#spark"/></svg>
