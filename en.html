@@ -98,32 +98,55 @@ a{color:inherit}
 
 /* ---------- 3 · Trayectoria y formación ---------- */
 .cv{position:relative;background:var(--fondo)}
-.cv-top{position:relative;overflow:hidden;background:var(--tinta);color:#fff;padding:clamp(4rem,8vw,6.5rem) var(--pad) clamp(11rem,16vw,14rem)}
-.cv-top-in{position:relative;z-index:1;max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,5vw,5rem)}
-.cv h2{font:800 clamp(2.2rem,4.4vw,3.6rem)/1 var(--hd);letter-spacing:-.025em}
-.cv-top h2{color:var(--rosa-pastel)}
-.cv h3{font:800 1.15rem/1.2 var(--hd);letter-spacing:-.01em}
-.tl{list-style:none;padding:0;margin:1.8rem 0 0;position:relative;display:grid;gap:1.3rem}
-.tl::before{content:"";position:absolute;left:11px;top:.6rem;bottom:.6rem;width:1.5px;background:currentColor;opacity:.3}
-.tl>li{position:relative;margin:0;padding-left:2.4rem}
-.tl>li>svg{position:absolute;left:0;top:.1rem;width:23px;height:23px}
-.cv-top .tl>li>svg{fill:var(--rosa-medio)}
-.edu .yr{display:block;font:800 1.1rem/1.2 var(--hd);color:#fff}
-.edu b{display:block;margin-top:.15rem;font:600 1.02rem/1.35 var(--bd);color:#fff}
-.edu span{display:block;font-size:.92rem;line-height:1.45;color:#d9cbe0}
-.cv-sub{margin-top:2.2rem;color:var(--rosa-pastel)}
-.certs{list-style:none;padding:0;margin:.9rem 0 0;display:grid;gap:.55rem}
-.certs li{margin:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:.2rem .6rem;font-size:.95rem;line-height:1.4;color:#d9cbe0}
-.certs b{font-weight:600;color:#fff}
-.certs a{color:var(--azul-cielo);font-weight:700;font-size:.85rem;text-underline-offset:3px}
-.langs{display:flex;flex-wrap:wrap;gap:1.4rem 2.6rem;margin-top:.9rem}
-.langs b{display:block;font:800 1.15rem/1.1 var(--hd);color:#fff}
-.langs span{font-size:.92rem;color:#d9cbe0}
-.echo{position:relative;align-self:start;display:flex;flex-direction:column;align-items:flex-end;gap:0;user-select:none}
-.echo span{display:block;font:800 clamp(3rem,7.2vw,6.6rem)/.82 var(--hd);font-stretch:75%;font-variation-settings:'wdth' 75,'opsz' 96;text-transform:uppercase;letter-spacing:-.01em;color:var(--tinta);-webkit-text-stroke:2px var(--rosa-medio);paint-order:stroke fill;white-space:nowrap}
-.echo span:nth-child(2){-webkit-text-stroke-color:var(--azul-cielo)}
-.echo span:nth-child(3){opacity:.45}
-.cv-top .spark{width:28px;top:clamp(2rem,5vw,4rem);right:var(--pad);fill:var(--rosa-pastel)}
+.cv-card h2{font:800 clamp(2.2rem,4.4vw,3.6rem)/1 var(--hd);letter-spacing:-.025em}
+.cv-card h3{font:800 1.15rem/1.2 var(--hd);letter-spacing:-.01em}
+.cv-top{position:relative;background:var(--tinta);color:white;padding:clamp(2.8rem,5vw,4.6rem) var(--pad) calc(clamp(8rem,13vw,10rem) + 3rem)}
+.cv-top-in{max-width:1240px;margin:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));row-gap:2.7rem}
+.cv-top h2{font:800 clamp(2.15rem,3.85vw,3rem)/1.08 var(--hd);letter-spacing:-.035em;color:var(--rosa-pastel)}
+.cv-top h3{font:800 1.6rem/1.1 var(--hd);color:var(--rosa-pastel)}
+.edu,.credentials{display:flex;flex-direction:column;gap:2rem;min-width:0}
+.edu{padding-right:3vw}
+.credentials{border-left:1px solid #5b4468;padding-left:3vw;position:relative}
+.credentials h2{padding-right:3.4rem}
+.credentials .spark{height:34px;width:34px;top:6px;right:.5rem;fill:var(--azul-cielo)}
+.credentials .spark.small{height:14px;width:14px;top:0;right:0;fill:var(--rosa-medio)}
+.tl,.certs{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;justify-content:space-between;flex:1}
+.tl{gap:1.6rem}
+.tl li{position:relative;padding-left:2.05rem}
+.tl li:not(:last-child)::before{content:"";position:absolute;left:9px;top:.6rem;height:calc(100% + 1.6rem);width:1px;background:#795c83}
+.certs b{text-wrap:balance}
+.tl svg{position:absolute;left:0;top:0;width:19px;height:19px;fill:var(--rosa-medio)}
+.tl span,.certs small{display:block;font:500 .97rem/1.4 var(--bd);color:#e2d6e8}
+.tl .yr,.certs small{color:var(--azul-cielo);font-weight:600}
+.tl b,.certs b{display:block;font:750 clamp(1.04rem,1.65vw,1.28rem)/1.2 var(--hd)}
+.tl b{margin:.32rem 0}
+.certs li+li{margin-top:1.15rem;border-top:1px solid #5b4468;padding-top:1.15rem}
+.certs a{display:grid;grid-template-columns:1fr 2.25rem;align-items:center;gap:.45rem 1rem;text-decoration:none}
+.certs a:hover b,.certs a:focus-visible b{text-decoration:underline;text-underline-offset:4px}
+.certs a:focus-visible{outline-color:var(--azul-cielo)}
+.certs svg{grid-column:2;grid-row:1/3;width:100%;padding:.55rem;background:#422e50;border-radius:50%;color:var(--azul-cielo)}
+.certs a:hover svg{background:var(--azul-cielo);color:var(--tinta)}
+.langs{grid-column:1/-1;display:grid;grid-template-columns:20% 31% 1fr auto;align-items:center;padding:1.5rem 2rem;background:#422e50;border-radius:20px}
+.langs p{display:flex;align-items:center;gap:.4rem 1rem;flex-wrap:wrap;min-height:2.45rem;padding:0 1rem 0 3vw;border-left:1px solid #82668d}
+.langs b{font:750 1.25rem/1.2 var(--hd)}
+.langs span{color:#e2d6e8}
+.langs svg{height:22px;width:22px;fill:var(--rosa-medio)}
+@media(max-width:860px){
+ .cv-top-in{grid-template-columns:minmax(0,1fr);gap:2.2rem}
+ .credentials,.edu{padding:0;border:none;gap:1.55rem}
+ .credentials h2{padding:0}
+ .credentials .spark{display:none}
+ .edu{position:relative}
+ .edu h2::after{content:"✦";position:absolute;right:.3rem;color:var(--azul-cielo)}
+ .langs{grid-template-columns:40% 60%;padding:1.35rem;row-gap:1.2rem}
+ .langs h3{grid-column:1/-1;font-size:1.45rem}
+ .langs p{display:grid;align-content:start;font-size:.9rem;padding:0 0 0 1.1rem}
+ .langs p:first-of-type{border:0;padding:0}
+ .langs b{font-size:1.08rem}
+ .langs svg{display:none}
+ .tl span,.certs small{font-size:.88rem}
+ .cv-top h2{font-size:clamp(1.8rem,8.8vw,2.4rem)}
+}
 .cv-card{position:relative;z-index:2;max-width:1240px;margin:clamp(-10rem,-13vw,-8rem) auto 0;background:var(--rosa-pastel);border-radius:24px;padding:clamp(1.8rem,4vw,3.4rem);width:calc(100% - 2 * var(--pad))}
 .cv-card h2{color:var(--tinta)}
 .jobs{list-style:none;padding:0;margin:2rem 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.2rem clamp(1.6rem,4vw,3.4rem)}
@@ -141,8 +164,6 @@ a{color:inherit}
 .tags li{margin:0;padding:.6rem 1.05rem;border-radius:99px;background:var(--tinta);color:#fff;font:700 .9rem/1 var(--bd)}
 .cv-after{height:clamp(3.5rem,7vw,6rem)}
 @media (max-width:860px){
-  .cv-top-in{grid-template-columns:1fr}
-  .echo{display:none}
   .jobs{grid-template-columns:1fr}
 }
 
@@ -691,18 +712,23 @@ html[lang="en"] .word{font-size:min(14.7cqi,13.4rem,max(135px,calc((100svh - 405
           <li><svg aria-hidden="true"><use href="#spark"/></svg><span class="yr">2020 – 2024</span><b>Engineering degree in Animation and Visual Effects</b><span>Universidad Politécnica de Gómez Palacio · Concurrent degree</span></li>
           <li><svg aria-hidden="true"><use href="#spark"/></svg><span class="yr">January – June 2023</span><b>Exchange program in Communications and Marketing</b><span>ITESO · Guadalajara, Jalisco</span></li>
         </ol>
-        <h3 class="cv-sub">Certifications</h3>
-        <ul class="certs">
-          <li><b>Digital Marketing Formula diploma</b> Top Learning Online · 2026 <a href="Assets/docs/diplomado-marketing-digital-top-learning.pdf" target="_blank" rel="noopener">View diploma</a></li>
-          <li><b>Foundations of User Experience (UX) Design</b> Google · 2024 <a href="https://www.coursera.org/account/accomplishments/verify/WZ63586F6DUK" target="_blank" rel="noopener noreferrer">View certificate</a></li>
-          <li><b>Foundations of Digital Marketing and E-commerce</b> Google · 2025 <a href="https://www.coursera.org/account/accomplishments/verify/6PUKVV8M4G55" target="_blank" rel="noopener noreferrer">View certificate</a></li>
-        </ul>
-        <h3 class="cv-sub">Languages</h3>
-        <div class="langs"><p><b>Spanish</b><span>Native</span></p><p><b>English</b><span>B2 · Professional working proficiency</span></p></div>
       </div>
-      <div class="echo" aria-hidden="true"><span>Experience</span><span>Experience</span><span>Experience</span></div>
+      <div class="credentials">
+        <h2>Certifications</h2>
+        <svg class="spark" aria-hidden="true"><use href="#spark"/></svg>
+        <svg class="spark small" aria-hidden="true"><use href="#spark"/></svg>
+        <ul class="certs">
+          <li><a href="Assets/docs/diplomado-marketing-digital-top-learning.pdf" target="_blank" rel="noopener"><b>Digital Marketing Formula diploma</b><small>Top Learning Online · 2026</small><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M3 3h10v10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></a></li>
+          <li><a href="https://www.coursera.org/account/accomplishments/verify/6PUKVV8M4G55" target="_blank" rel="noopener noreferrer"><b>Foundations of Digital Marketing and E-commerce</b><small>Google · 2025</small><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M3 3h10v10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></a></li>
+          <li><a href="https://www.coursera.org/account/accomplishments/verify/WZ63586F6DUK" target="_blank" rel="noopener noreferrer"><b>Foundations of User Experience (UX) Design</b><small>Google · 2024</small><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M3 3h10v10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></a></li>
+        </ul>
+      </div>
+      <div class="langs">
+        <h3>Languages</h3>
+        <p><b>Spanish</b><span>Native</span></p><p><b>English</b><span>B2 · Professional working proficiency</span></p>
+        <svg aria-hidden="true"><use href="#spark"/></svg>
+      </div>
     </div>
-    <svg class="spark" aria-hidden="true"><use href="#spark"/></svg>
   </div>
 
   <div class="cv-card">
