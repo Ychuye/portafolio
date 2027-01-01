@@ -517,7 +517,28 @@ dialog.wf[open]{animation:wfin .25s var(--ease,ease)}
   .hero .spark.b{top:auto;bottom:40%;left:6%}
 }
 @media (prefers-reduced-motion:reduce){.badge svg.ring{animation:none}}
+
+.nav-brand{margin-right:auto}
+.languages{display:flex;align-items:center;background:var(--fondo);border:1px solid var(--rosa-pastel);border-radius:99px;padding:3px;gap:2px;flex:none}
+.languages a{display:grid;place-items:center;min-width:38px;min-height:34px;border-radius:99px;color:var(--tinta);font:700 .84rem/1 var(--bd);text-decoration:none}
+.languages a:hover{background:var(--rosa-pastel)}
+.languages a[aria-current]{color:white;background:var(--tinta)}
+.languages a:focus-visible{outline:2px solid var(--rosa);outline-offset:2px}
+@media(max-width:940px){
+ .nav{gap:.55rem}
+ .nav-t{display:inline-flex;align-items:center;order:2}
+ .nav ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:.2rem;padding:.6rem var(--pad) 1rem;background:var(--fondo);border-bottom:1px solid rgba(43,24,56,.1)}
+ .nav.open ul{display:flex}.nav ul a{width:100%}
+}
+@media(max-width:420px){
+ .nav{padding-inline:12px;gap:6px}
+ .nav-brand{font-size:.96rem}
+ .nav-t{padding-inline:10px}
+ .languages a{min-width:33px}
+}
 </style>
+<link rel="alternate" hreflang="es" href="./">
+<link rel="alternate" hreflang="en" href="en.html">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="spark" viewBox="0 0 24 24"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"/></symbol></svg>
@@ -533,6 +554,10 @@ dialog.wf[open]{animation:wfin .25s var(--ease,ease)}
     <li><a href="#proyectos">Proyectos</a></li>
     <li><a class="cta" href="#contacto">Contacto</a></li>
   </ul>
+  <nav class="languages" aria-label="Idioma">
+    <a href="./" lang="es" hreflang="es" aria-label="Español" title="Español" aria-current="page">ES</a>
+    <a href="en.html" lang="en" hreflang="en" aria-label="English" title="English">EN</a>
+  </nav>
 </header>
 <header class="hero" id="inicio" aria-labelledby="t">
   <h1 class="word" id="t"><span class="w1">Portafolio</span><span class="w2" aria-hidden="true">Portafolio</span><span class="w3" aria-hidden="true">Portafolio</span></h1>
@@ -1230,6 +1255,17 @@ dialog.wf[open]{animation:wfin .25s var(--ease,ease)}
     else if(e.key==='ArrowLeft'&&i>0){i--;render();e.preventDefault()}
   });
   d.addEventListener('close',function(){ document.body.style.overflow=''; img.removeAttribute('src'); if(opener)opener.focus(); });
+})();
+</script>
+<script>
+(function(){
+  const links = document.querySelectorAll('.languages a');
+  function updateLinks(){
+    const section = location.hash && document.getElementById(location.hash.slice(1));
+    links.forEach(link => { link.hash = section ? location.hash : ''; });
+  }
+  updateLinks();
+  window.addEventListener('hashchange', updateLinks);
 })();
 </script>
 </body>
