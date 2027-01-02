@@ -1,0 +1,31 @@
+.story{background:white;--edge:0;overflow:clip}
+.story .wrap{width:min(1120px,90%);margin:auto}
+.story-lead,.turn{background:var(--fondo)}
+.story-lead{padding:2rem 0 clamp(2rem,4vw,4rem)}
+.story a.back,.turn a,.story a.ext{color:var(--tinta);font:700 1rem var(--bd);text-decoration:none}
+.story a.back:hover,.turn a:hover,.story a.ext{color:var(--rosa)}
+.duo{display:grid;grid-template-columns:1fr 1.03fr;gap:5%;align-items:center;margin-top:2.3rem}
+.duo>*{min-width:0}
+.category,.turn small{font:700 .9rem var(--bd);letter-spacing:.04em;color:var(--tinta)}
+.story h1{font:800 clamp(2.8rem,5.1vw,4.9rem)/.99 var(--hd);letter-spacing:-.055em;color:var(--rosa);margin:.75rem 0 1.25rem;text-wrap:balance;overflow-wrap:anywhere}
+.brief,.webbody p{font:400 clamp(1rem,1.4vw,1.16rem)/1.55 var(--bd);color:var(--tinta)}
+.cover .workpic{aspect-ratio:1.75}
+.cover .workpic.set{padding:5% 6%;background:#ffd5e3}
+.cover .workpic.set img{height:95%}
+.cover .workpic.set img:nth-child(2){height:100%}
+.story .reader{overflow:visible;padding:2.4rem 0 4rem;overscroll-behavior:auto}
+.story .reader .chapter+.chapter{margin-top:3rem;padding-top:3rem}
+body .story .reader .chapter h3.chaptertitle{color:var(--titulo);font-size:clamp(1.9rem,3vw,2.5rem);letter-spacing:-.035em}
+.story .dossier{margin-bottom:.65rem;padding-bottom:2rem}
+.turn .wrap{display:flex;justify-content:space-between;align-items:center;gap:2rem;padding:3rem 0}
+.turn a:last-child{text-align:right;font:800 clamp(1.5rem,3vw,2.5rem) var(--hd);color:var(--rosa);letter-spacing:-.035em}
+.turn small{display:block;margin-bottom:.5rem}
+.webbody{display:grid;grid-template-columns:1fr 1.9fr;gap:4%}
+.webbody dt,.devices figcaption{font:700 1rem var(--hd);margin:1rem 0 .35rem}
+.devices{display:flex;align-items:start;gap:1rem;min-width:0}
+.devices figure{min-width:0;flex:1;margin:0}
+.devices .mob{max-width:30%}
+.devices figure div{max-height:65vh;overflow:auto;border:1px solid #eadce4;border-radius:12px}
+.devices img{width:100%;height:auto;display:block}
+.story a.ext{display:inline-block;margin-top:1.5rem}
+@media(max-width:760px){.duo,.webbody{grid-template-columns:100%;gap:1.6rem}.story-lead{padding-top:1.4rem}.duo{margin-top:1.8rem}.story h1{font-size:clamp(2.25rem,10vw,3.35rem)}.story .reader{padding-top:1.6rem}.story .reader .chapter+.chapter{margin-top:2rem;padding-top:2rem}.turn .wrap{display:grid;gap:1.5rem}.turn a:last-child{text-align:left}.devices{display:grid;grid-template-columns:100%}.devices .mob{max-width:75%}.cover .workpic.ads{aspect-ratio:1.55}.story .dossier{grid-template-columns:1fr}}
